@@ -1321,6 +1321,156 @@
         "preuve formelle"
       ],
       "added_at": "2026-12-05"
+    },
+    {
+      "id": "2026-09-04-fermat-formalise-entierement-lean",
+      "title": "Le théorème de Fermat entièrement vérifié par ordinateur, preuve écrite par une IA",
+      "date": "2026-09-04",
+      "domains": [
+        "maths-info",
+        "ia"
+      ],
+      "status": "confirme",
+      "status_history": [
+        {
+          "date": "2026-09-04",
+          "status": "confirme",
+          "note": "Preuve acceptée par le vérificateur Lean, sans axiome supplémentaire ; énoncé comparé automatiquement à celui de la bibliothèque Mathlib ; relue par Kevin Buzzard (Imperial College). Code public."
+        }
+      ],
+      "ai_involvement": "centrale",
+      "score": {
+        "total": 7,
+        "breakdown": {
+          "rupture": 2,
+          "ampleur": 2,
+          "solidite": 2,
+          "resonance": 1
+        }
+      },
+      "summary": "Le dernier théorème de Fermat (aucune solution entière à xⁿ + yⁿ = zⁿ pour n > 2) a été démontré par Andrew Wiles en 1994, avec une preuve si longue et technique que peu de gens peuvent la vérifier en entier. Depuis 2024, une équipe menée par Kevin Buzzard tentait de la traduire dans le langage Lean, où un ordinateur contrôle chaque étape. Anthropic annonce que son modèle Claude a produit seul, en 11 jours, une preuve Lean complète : 13 millions de lignes et environ 29 500 résultats intermédiaires, acceptées par le vérificateur.",
+      "why_major": "C'est la première vérification mécanique complète de l'une des preuves les plus difficiles du XXe siècle, et la démonstration qu'une IA peut « traduire » des mathématiques de très haut niveau dans un langage vérifiable, ce qui permettra aussi de contrôler les preuves produites par des IA.",
+      "deep_dive": "**Ce qui a été fait.** Les humains n'ont écrit que l'énoncé du théorème (une ligne) et quelques indications de priorités ; le modèle a écrit tout le reste. La preuve n'utilise que les trois axiomes standard de Lean, et un outil de comparaison a confirmé que l'énoncé prouvé est bien celui du théorème de Fermat tel que défini dans Mathlib, la grande bibliothèque mathématique de Lean.\n\n**Pourquoi c'est utile.** Un assistant de preuve élimine le doute sur la correction logique. Kevin Buzzard souligne que ces techniques serviront à contrôler rigoureusement les mathématiques générées par des modèles de langage, un enjeu majeur vu le nombre croissant de preuves revendiquées par des IA en 2026.\n\nLe travail a été mené par Tianyi Peng et l'équipe scientifique d'Anthropic ; la preuve est publiée sur GitHub.",
+      "caveats": "Il ne s'agit pas d'un nouveau résultat mathématique : le théorème était démontré depuis 1994. La preuve Lean est énorme (plus de cinq fois la taille de Mathlib) et illisible pour un humain ; elle ne remplace pas le projet communautaire de Buzzard, qui vise une formalisation structurée et réutilisable. L'annonce vient de l'entreprise elle-même.",
+      "numbers": [
+        {
+          "label": "Taille de la preuve",
+          "value": "≈ 13 millions de lignes de Lean"
+        },
+        {
+          "label": "Résultats intermédiaires",
+          "value": "≈ 29 500"
+        },
+        {
+          "label": "Durée",
+          "value": "11 jours de travail du modèle"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Formalizing Fermat's Last Theorem (Anthropic)",
+          "url": "https://www.anthropic.com/research/formalizing-fermats-last-theorem",
+          "type": "primaire"
+        },
+        {
+          "title": "Dépôt de la preuve Lean (GitHub)",
+          "url": "https://github.com/anthropics/fermats-last-theorem",
+          "type": "primaire"
+        },
+        {
+          "title": "Anthropic formalizes Fermat's Last Theorem using Claude (TechRadar)",
+          "url": "https://techradar.com/pro/anthropic-formalizes-fermats-last-theorem-like-never-before-using-claude-but-it-still-took-11-days-to-write-out",
+          "type": "presse"
+        }
+      ],
+      "tags": [
+        "Fermat",
+        "Lean",
+        "formalisation",
+        "preuve vérifiée",
+        "Anthropic"
+      ],
+      "added_at": "2026-12-05"
+    },
+    {
+      "id": "2026-09-08-openai-navier-stokes-explosion",
+      "title": "OpenAI revendique la résolution du problème du millénaire de Navier–Stokes",
+      "date": "2026-09-08",
+      "domains": [
+        "maths-info",
+        "ia"
+      ],
+      "status": "revendique",
+      "status_history": [
+        {
+          "date": "2026-09-08",
+          "status": "revendique",
+          "note": "Article et formalisation Lean publiés par OpenAI ; le Clay Mathematics Institute prend acte le 11 septembre sans se prononcer ; une analyse sur arXiv (6 octobre) conteste que la version Lean corresponde à la preuve rédigée."
+        }
+      ],
+      "ai_involvement": "centrale",
+      "score": {
+        "total": 8,
+        "breakdown": {
+          "rupture": 3,
+          "ampleur": 2,
+          "solidite": 1,
+          "resonance": 2
+        }
+      },
+      "summary": "Les équations de Navier–Stokes décrivent l'écoulement des fluides, de l'eau dans un tuyau à l'air autour d'un avion. L'un des sept problèmes du millénaire du Clay Institute demande si, en trois dimensions, une solution partant d'un état parfaitement lisse le reste toujours, ou si elle peut « exploser » (devenir infinie) en un temps fini. Le 8 septembre 2026, OpenAI a annoncé qu'un système interne avait construit un exemple d'explosion : un fluide lisse, soumis à une force extérieure lisse et d'énergie finie, qui développe une singularité en temps fini. La preuve est accompagnée d'une version vérifiée dans Lean.",
+      "why_major": "Si elle est validée, ce serait la première résolution d'un problème du millénaire depuis la conjecture de Poincaré (2003), et elle serait due à une IA.",
+      "deep_dive": "**L'énoncé visé.** Le Clay Institute accepte plusieurs formulations ; OpenAI dit établir les énoncés « C » et « D », qui concernent l'apparition d'une singularité quand on autorise une force extérieure lisse. Ce n'est donc pas une preuve de régularité, mais un contre-exemple à la régularité globale.\n\n**Les moyens.** Selon OpenAI, environ 10 000 agents ont travaillé en parallèle pendant environ 88 heures ; la formalisation Lean a pris 17 heures supplémentaires. OpenAI annonce aussi un résultat voisin sur les équations d'Euler (fluide sans viscosité) et dit ne pas vouloir réclamer le prix.\n\n**La réception.** Le Clay Institute a pris acte d'une résolution « apparente » et rappelé que son processus d'évaluation est volontairement lent. Selon NPR, la communauté juge la vérification Lean encourageante mais la preuve rédigée difficile à lire, et un différend sur la paternité des idées oppose OpenAI à des chercheurs qui travaillaient sur des questions voisines.",
+      "caveats": "Une vérification Lean ne garantit que ce qui a été formalisé : Bastounis, Circelli et Hansen (arXiv, octobre 2026) soutiennent que la preuve Lean ne correspond pas à la preuve rédigée en langage naturel. Le résultat repose sur une force extérieure, et ne dit rien du cas sans force. Aucune publication revue par les pairs ni décision du Clay Institute à ce jour.",
+      "numbers": [
+        {
+          "label": "Agents utilisés (selon OpenAI)",
+          "value": "≈ 10 000, pendant ≈ 88 h"
+        },
+        {
+          "label": "Prix du millénaire",
+          "value": "1 million de dollars (non réclamé)"
+        },
+        {
+          "label": "Problèmes du millénaire résolus auparavant",
+          "value": "1 sur 7 (Poincaré)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "On the Navier–Stokes Millennium Prize Problem (OpenAI)",
+          "url": "https://openai.com/index/navier-stokes-solution/",
+          "type": "primaire"
+        },
+        {
+          "title": "Formalisation Lean (GitHub, OpenAI)",
+          "url": "https://github.com/openai/NavierStokesAndEuler",
+          "type": "primaire"
+        },
+        {
+          "title": "Navier-Stokes Announcement (Clay Mathematics Institute)",
+          "url": "https://www.claymath.org/news/navier-stokes-announcement/",
+          "type": "expert"
+        },
+        {
+          "title": "Navier-Stokes lost in translation (Bastounis, Circelli, Hansen, arXiv 2610.08144)",
+          "url": "https://arxiv.org/abs/2610.08144",
+          "type": "expert"
+        },
+        {
+          "title": "AI solved one of math's hardest problems. Humanity learned nothing (so far) (NPR)",
+          "url": "https://www.npr.org/2026/09/22/nx-s1-5968588/openai-navier-stokes-problem-mathematicians-learn-little",
+          "type": "presse"
+        }
+      ],
+      "tags": [
+        "Navier–Stokes",
+        "problèmes du millénaire",
+        "mécanique des fluides",
+        "OpenAI",
+        "Lean"
+      ],
+      "added_at": "2026-12-05"
     }
   ]
 }

@@ -11,7 +11,7 @@ Pour chaque mois : recherche → notation → vérification sur source primaire 
 - [x] 2026-06 — juin (3)
 - [x] 2026-07 — juillet (2)
 - [x] 2026-08 — août (0)
-- [ ] 2026-09 — septembre
+- [x] 2026-09 — septembre (2)
 - [ ] 2026-10 — octobre
 - [ ] 2026-11 — novembre
 - [ ] 2026-12 — décembre (jusqu'au 5 décembre 2026, date du backfill)

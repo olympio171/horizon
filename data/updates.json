@@ -98,6 +98,17 @@
       "status_changes": [],
       "goals_changed": [],
       "note": "Backfill d'août 2026 : aucune avancée ne franchit le seuil de 7/10. Écartés : lancement du télescope Roman (mission, pas résultat), étoile S301 (Nature, 6/10), essai de phase 1 CTX310 (15 patients), autorisation FDA du daraxonrasib (déjà couvert en mai ; fait reporté dans les objectifs)."
+    },
+    {
+      "date": "2026-12-05",
+      "type": "backfill",
+      "added": [
+        "2026-09-04-fermat-formalise-entierement-lean",
+        "2026-09-08-openai-navier-stokes-explosion"
+      ],
+      "status_changes": [],
+      "goals_changed": [],
+      "note": "Backfill de septembre 2026 : 2 avancées (formalisation complète du théorème de Fermat ; résolution revendiquée de Navier–Stokes). Écartés : rein de porc comme pont de 271 jours (un seul patient), connectome de drosophile mâle (complément de l'entrée de juin), modèles et produits."
     }
   ]
 }
