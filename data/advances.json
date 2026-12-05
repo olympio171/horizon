@@ -611,6 +611,214 @@
         "record"
       ],
       "added_at": "2026-12-05"
+    },
+    {
+      "id": "2026-03-25-ai-scientist-publie-nature",
+      "title": "« The AI Scientist » : un système qui mène seul un cycle de recherche, publié dans Nature",
+      "date": "2026-03-25",
+      "domains": [
+        "ia"
+      ],
+      "status": "confirme",
+      "status_history": [
+        {
+          "date": "2026-03-25",
+          "status": "confirme",
+          "note": "Article revu par les pairs publié dans Nature (Sakana AI, UBC, Vector Institute, Oxford)."
+        }
+      ],
+      "ai_involvement": "centrale",
+      "score": {
+        "total": 7,
+        "breakdown": {
+          "rupture": 2,
+          "ampleur": 2,
+          "solidite": 2,
+          "resonance": 1
+        }
+      },
+      "summary": "Sakana AI et des chercheurs des universités de Colombie-Britannique et d'Oxford décrivent dans Nature « The AI Scientist », une chaîne de modèles de langage qui enchaîne toutes les étapes d'un travail de recherche en apprentissage automatique : trouver une idée, écrire et lancer le code des expériences, analyser les résultats, rédiger l'article et le relire. L'un des articles produits entièrement par le système a passé la relecture d'un atelier (workshop) d'une conférence d'apprentissage automatique. La publication dans Nature soumet pour la première fois ce type de système à une évaluation scientifique formelle.",
+      "why_major": "C'est la démonstration la plus documentée d'une IA qui boucle seule un cycle complet hypothèse → expérience → article accepté, même si la barre franchie reste modeste.",
+      "deep_dive": "Le système génère des idées, vérifie leur nouveauté dans la littérature, écrit le code, lance les expériences, produit des figures puis un manuscrit, et un « relecteur automatique » évalue le résultat. Le test de soumission à un atelier, mené en 2025 avec l'accord des organisateurs, prévoyait de retirer l'article après la relecture : il s'agissait d'une évaluation, pas d'une publication.\n\nLes auteurs (dont Jeff Clune et David Ha) insistent sur les limites : idées souvent naïves, citations parfois inexactes, et un domaine restreint à la recherche en informatique, où les expériences se font entièrement sur ordinateur.",
+      "caveats": "Le niveau d'un atelier est nettement inférieur à celui des grandes conférences ou des revues ; une part notable des expériences échouent à cause d'erreurs de code ; et le système ne touche pas encore aux sciences expérimentales qui demandent un laboratoire.",
+      "numbers": [
+        {
+          "label": "Étapes automatisées",
+          "value": "idée, code, expériences, analyse, rédaction, relecture"
+        },
+        {
+          "label": "Niveau de publication atteint",
+          "value": "atelier d'une conférence d'apprentissage automatique"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Towards end-to-end automation of AI research (Nature, version déposée à Oxford)",
+          "url": "https://ora.ox.ac.uk/objects/uuid:92d16200-fbe1-4564-b4d4-694e96223b39",
+          "type": "primaire"
+        },
+        {
+          "title": "The AI Scientist in Nature (Sakana AI)",
+          "url": "https://sakana.ai/ai-scientist-nature/",
+          "type": "primaire"
+        },
+        {
+          "title": "New AI scientist conducts its own research (Université de Colombie-Britannique)",
+          "url": "https://science.ubc.ca/news/2026-03/new-ai-scientist-conducts-its-own-research",
+          "type": "presse"
+        }
+      ],
+      "tags": [
+        "IA chercheuse",
+        "automatisation de la recherche",
+        "Sakana AI",
+        "agents"
+      ],
+      "added_at": "2026-12-05"
+    },
+    {
+      "id": "2026-04-10-artemis-ii-retour-humains-autour-lune",
+      "title": "Artemis II : des humains retournent autour de la Lune pour la première fois depuis 1972",
+      "date": "2026-04-10",
+      "domains": [
+        "espace"
+      ],
+      "status": "confirme",
+      "status_history": [
+        {
+          "date": "2026-04-10",
+          "status": "confirme",
+          "note": "Fait avéré : lancement le 1er avril, survol lunaire le 6 avril, amerrissage le 10 avril 2026."
+        }
+      ],
+      "ai_involvement": "aucune",
+      "score": {
+        "total": 7,
+        "breakdown": {
+          "rupture": 2,
+          "ampleur": 2,
+          "solidite": 2,
+          "resonance": 1
+        }
+      },
+      "summary": "Le 1er avril 2026, la NASA a lancé quatre astronautes (Reid Wiseman, Victor Glover, Christina Koch et le Canadien Jeremy Hansen) à bord de la capsule Orion, sur la fusée SLS. Le 6 avril, ils ont contourné la Lune et sont allés plus loin de la Terre qu'aucun humain avant eux, battant le record d'Apollo 13. Ils sont revenus le 10 avril par un amerrissage dans le Pacifique. C'était le premier vol habité au-delà de l'orbite basse terrestre depuis Apollo 17, il y a plus de 53 ans.",
+      "why_major": "Ce vol valide, avec un équipage, le système qui doit ramener des humains à la surface de la Lune, et rouvre l'exploration humaine lointaine après un demi-siècle d'interruption.",
+      "deep_dive": "La mission n'a ni atterri ni orbité autour de la Lune : il s'agissait d'un **survol en trajectoire de retour libre**, pour tester en conditions réelles les systèmes de survie, la navigation et le bouclier thermique d'Orion. Après les fissures constatées sur le bouclier lors d'Artemis I (2022, sans équipage), la NASA a choisi une rentrée plus raide pour réduire la durée d'exposition à la chaleur.\n\nPendant le survol, l'équipage a observé des régions de la face cachée jamais vues directement par des humains, ainsi qu'une éclipse totale de Soleil par la Lune. La capsule, baptisée *Integrity*, a parcouru au total environ 1,1 million de kilomètres.\n\nPremière historique au passage : Christina Koch est la première femme, Victor Glover le premier astronaute noir et Jeremy Hansen le premier non-Américain à voyager jusqu'à la Lune.",
+      "caveats": "C'est un jalon d'ingénierie et d'exploration plus qu'un résultat scientifique. Les prochaines étapes (alunissage avec Artemis III, base lunaire) restent dépendantes d'un atterrisseur commercial encore en développement et de choix budgétaires.",
+      "numbers": [
+        {
+          "label": "Distance maximale à la Terre",
+          "value": "≈ 406 770 km (record, devant Apollo 13)"
+        },
+        {
+          "label": "Durée de la mission",
+          "value": "10 jours (1er → 10 avril 2026)"
+        },
+        {
+          "label": "Dernier vol habité vers la Lune",
+          "value": "Apollo 17, décembre 1972"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Page de la mission Artemis II (NASA)",
+          "url": "https://www.nasa.gov/mission/artemis-ii/",
+          "type": "primaire"
+        },
+        {
+          "title": "Splashdown! Artemis 2 astronauts return to Earth (Space.com)",
+          "url": "https://www.space.com/space-exploration/artemis/artemis-2-astronauts-return-to-earth-ending-historic-moon-mission",
+          "type": "presse"
+        }
+      ],
+      "tags": [
+        "Artemis",
+        "NASA",
+        "Lune",
+        "vol habité",
+        "Orion"
+      ],
+      "added_at": "2026-12-05"
+    },
+    {
+      "id": "2026-04-27-edition-genome-in-vivo-phase-3-angioedeme",
+      "title": "Première réussite d'un essai de phase 3 pour une édition du génome directement dans le corps",
+      "date": "2026-04-27",
+      "domains": [
+        "biologie-sante"
+      ],
+      "status": "confirme",
+      "status_history": [
+        {
+          "date": "2026-04-27",
+          "status": "revendique",
+          "note": "Résultats principaux annoncés par Intellia (communiqué, données non publiées)."
+        },
+        {
+          "date": "2026-06-13",
+          "status": "confirme",
+          "note": "Résultats présentés au congrès EAACI et publiés dans le New England Journal of Medicine.",
+          "source": "https://www.healio.com/news/allergy-asthma/20260624/onetime-lonvoz-infusion-lowers-monthly-hereditary-angioedema-attacks-through-week-28"
+        }
+      ],
+      "ai_involvement": "aucune",
+      "score": {
+        "total": 8,
+        "breakdown": {
+          "rupture": 3,
+          "ampleur": 2,
+          "solidite": 2,
+          "resonance": 1
+        }
+      },
+      "summary": "L'angiœdème héréditaire provoque des gonflements brutaux et parfois mortels de la peau et des voies respiratoires. Le traitement d'Intellia, lonvo-z, est une perfusion unique de CRISPR qui va modifier le gène KLKB1 directement dans le foie, pour réduire la production d'une protéine qui déclenche les crises. Dans l'essai HAELO (80 patients, contre placebo), une seule dose a réduit les crises de 87 % sur six mois, et 62 % des patients traités n'ont plus eu ni crise ni traitement de fond. C'est le premier essai de phase 3 positif pour une thérapie d'édition génique administrée « in vivo ».",
+      "why_major": "Jusqu'ici, les thérapies CRISPR approuvées modifiaient des cellules prélevées puis réinjectées ; ce résultat ouvre la voie à des traitements « une fois pour toutes » injectés directement dans le patient, pour de nombreuses maladies du foie.",
+      "deep_dive": "**Le mécanisme.** Des nanoparticules lipidiques transportent l'ARN guide et l'ARN messager de Cas9 jusqu'aux cellules du foie. Cas9 coupe le gène **KLKB1**, qui code la prékallicréine ; moins de kallicréine signifie moins de bradykinine, la molécule responsable des gonflements.\n\n**L'essai HAELO** (NCT06634420) : 80 patients de 16 ans et plus, tirés au sort 2 contre 1 entre une perfusion de 50 mg et un placebo. Sur les semaines 5 à 28, le taux moyen de crises mensuelles est de **0,26 contre 2,10** sous placebo. Aucun effet indésirable grave n'a été observé dans le groupe traité. Les résultats complets ont été publiés dans le NEJM le 13 juin 2026.\n\nUne demande d'autorisation a été déposée auprès de la FDA ; Intellia vise une commercialisation aux États-Unis en 2027.",
+      "caveats": "L'effectif est modeste et le suivi encore court (médiane de 7,5 mois) : la durabilité sur des années et la sécurité à long terme d'une modification génétique permanente restent à documenter. Le taux de crises sous placebo était particulièrement bas, ce que certains analystes relèvent.",
+      "numbers": [
+        {
+          "label": "Réduction des crises",
+          "value": "−87 % vs placebo (semaines 5 à 28)"
+        },
+        {
+          "label": "Patients sans crise ni traitement",
+          "value": "62 % (contre 11 % sous placebo)"
+        },
+        {
+          "label": "Participants",
+          "value": "80 (52 traités, 28 placebo)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "HAELO : fiche de l'essai de phase 3 NTLA-2002 (ClinicalTrials.gov)",
+          "url": "https://clinicaltrials.gov/study/NCT06634420",
+          "type": "primaire"
+        },
+        {
+          "title": "Lonvoguran Ziclumeran — In Vivo CRISPR Gene Editing in Hereditary Angioedema (NEJM)",
+          "url": "https://doi.org/10.1056/NEJMoa2600931",
+          "type": "primaire"
+        },
+        {
+          "title": "Intellia's gene editing results for hereditary angioedema (BioPharma Dive)",
+          "url": "https://biopharmadive.com/news/intellia-gene-editing-hereditary-angioedema-lonvo-z-results/818503",
+          "type": "presse"
+        },
+        {
+          "title": "One-time lonvo-z infusion lowers monthly HAE attacks through week 28 (Healio)",
+          "url": "https://www.healio.com/news/allergy-asthma/20260624/onetime-lonvoz-infusion-lowers-monthly-hereditary-angioedema-attacks-through-week-28",
+          "type": "presse"
+        }
+      ],
+      "tags": [
+        "CRISPR",
+        "édition in vivo",
+        "angiœdème héréditaire",
+        "Intellia",
+        "phase 3"
+      ],
+      "added_at": "2026-12-05"
     }
   ]
 }

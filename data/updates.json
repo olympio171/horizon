@@ -35,6 +35,27 @@
       "status_changes": [],
       "goals_changed": [],
       "note": "Backfill de mars 2026 : 2 avancées retenues (record de supraconductivité à pression ambiante, accélération du réchauffement)."
+    },
+    {
+      "date": "2026-12-05",
+      "type": "backfill",
+      "added": [
+        "2026-03-25-ai-scientist-publie-nature"
+      ],
+      "status_changes": [],
+      "goals_changed": [],
+      "note": "Complément de mars 2026 : publication de « The AI Scientist » dans Nature, repérée lors des recherches d'avril."
+    },
+    {
+      "date": "2026-12-05",
+      "type": "backfill",
+      "added": [
+        "2026-04-10-artemis-ii-retour-humains-autour-lune",
+        "2026-04-27-edition-genome-in-vivo-phase-3-angioedeme"
+      ],
+      "status_changes": [],
+      "goals_changed": [],
+      "note": "Backfill d'avril 2026 : 2 avancées (Artemis II, première phase 3 positive d'édition génique in vivo)."
     }
   ]
 }
