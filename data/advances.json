@@ -68,7 +68,13 @@
         "limite de Greenwald",
         "plasma"
       ],
-      "added_at": "2026-12-05"
+      "added_at": "2026-12-05",
+      "goals_impacted": [
+        {
+          "goal_id": "fusion-gain-centrale",
+          "note": "Dépasser la limite de densité aide à atteindre les conditions d'un réacteur."
+        }
+      ]
     },
     {
       "id": "2026-01-12-ia-resout-probleme-erdos-728",
@@ -140,7 +146,13 @@
         "preuve formelle",
         "théorie des nombres"
       ],
-      "added_at": "2026-12-05"
+      "added_at": "2026-12-05",
+      "goals_impacted": [
+        {
+          "goal_id": "ia-millenaire",
+          "note": "Jalon atteint : Une IA résout un problème ouvert d'Erdős (n° 728)."
+        }
+      ]
     },
     {
       "id": "2026-01-14-petits-points-rouges-trous-noirs-jeunes",
@@ -263,7 +275,13 @@
         "physique nucléaire",
         "neutrons"
       ],
-      "added_at": "2026-12-05"
+      "added_at": "2026-12-05",
+      "goals_impacted": [
+        {
+          "goal_id": "matiere-noire",
+          "note": "L'effet Migdal permet d'étendre la recherche directe aux particules légères."
+        }
+      ]
     },
     {
       "id": "2026-01-28-alphagenome-publie-nature",
@@ -399,7 +417,13 @@
         "post-quantique",
         "Q-Day"
       ],
-      "added_at": "2026-12-05"
+      "added_at": "2026-12-05",
+      "goals_impacted": [
+        {
+          "goal_id": "rsa-2048-casse",
+          "note": "Jalon atteint : Architecture revendiquée sous 100 000 qubits (Pinnacle)."
+        }
+      ]
     },
     {
       "id": "2026-02-12-ribozyme-qt45-se-copie",
@@ -535,7 +559,13 @@
         "1,5 °C",
         "températures mondiales"
       ],
-      "added_at": "2026-12-05"
+      "added_at": "2026-12-05",
+      "goals_impacted": [
+        {
+          "goal_id": "co2-en-baisse",
+          "note": "Rappelle l'urgence : le réchauffement s'accélère tant que le CO₂ augmente."
+        }
+      ]
     },
     {
       "id": "2026-03-09-supraconductivite-151k-pression-ambiante",
@@ -610,7 +640,13 @@
         "trempe en pression",
         "record"
       ],
-      "added_at": "2026-12-05"
+      "added_at": "2026-12-05",
+      "goals_impacted": [
+        {
+          "goal_id": "supraconducteur-ambiant",
+          "note": "Jalon atteint : 151 K à pression ambiante par trempe en pression."
+        }
+      ]
     },
     {
       "id": "2026-03-25-ai-scientist-publie-nature",
@@ -674,7 +710,13 @@
         "Sakana AI",
         "agents"
       ],
-      "added_at": "2026-12-05"
+      "added_at": "2026-12-05",
+      "goals_impacted": [
+        {
+          "goal_id": "ia-chercheuse",
+          "note": "Jalon atteint : Un article entièrement produit par une IA passe la relecture d'un atelier ; le système est publié dans Nature."
+        }
+      ]
     },
     {
       "id": "2026-04-10-artemis-ii-retour-humains-autour-lune",
@@ -738,7 +780,17 @@
         "vol habité",
         "Orion"
       ],
-      "added_at": "2026-12-05"
+      "added_at": "2026-12-05",
+      "goals_impacted": [
+        {
+          "goal_id": "base-lunaire",
+          "note": "Jalon atteint : Retour d'humains autour de la Lune (Artemis II)."
+        },
+        {
+          "goal_id": "humains-mars",
+          "note": "Jalon atteint : Retour d'humains au-delà de l'orbite basse (Artemis II)."
+        }
+      ]
     },
     {
       "id": "2026-04-27-edition-genome-in-vivo-phase-3-angioedeme",
@@ -883,7 +935,13 @@
         "théorie des nombres",
         "OpenAI"
       ],
-      "added_at": "2026-12-05"
+      "added_at": "2026-12-05",
+      "goals_impacted": [
+        {
+          "goal_id": "ia-millenaire",
+          "note": "Jalon atteint : Une IA réfute une conjecture célèbre, vérifiée par des experts (distances unitaires)."
+        }
+      ]
     },
     {
       "id": "2026-05-31-daraxonrasib-double-survie-pancreas",
@@ -957,7 +1015,13 @@
         "oncologie",
         "phase 3"
       ],
-      "added_at": "2026-12-05"
+      "added_at": "2026-12-05",
+      "goals_impacted": [
+        {
+          "goal_id": "cancers-gueris",
+          "note": "Jalon atteint : Un inhibiteur de RAS double la survie dans le cancer du pancréas métastatique (phase 3)."
+        }
+      ]
     },
     {
       "id": "2026-06-03-premiere-horloge-nucleaire-thorium",
@@ -1042,7 +1106,13 @@
         "métrologie",
         "matière noire"
       ],
-      "added_at": "2026-12-05"
+      "added_at": "2026-12-05",
+      "goals_impacted": [
+        {
+          "goal_id": "matiere-noire",
+          "note": "Les horloges nucléaires ouvrent une nouvelle voie de recherche de matière noire ultra-légère."
+        }
+      ]
     },
     {
       "id": "2026-06-08-connectome-cerveau-corps-drosophile",
@@ -1101,7 +1171,17 @@
         "microscopie électronique",
         "FlyWire"
       ],
-      "added_at": "2026-12-05"
+      "added_at": "2026-12-05",
+      "goals_impacted": [
+        {
+          "goal_id": "connectome-humain",
+          "note": "Jalon atteint : Système nerveux central complet d'un animal adulte, cerveau et moelle (drosophile)."
+        },
+        {
+          "goal_id": "telechargement-esprit",
+          "note": "Le connectome cerveau + moelle de la mouche est la base de modèles « incarnés » plus complets."
+        }
+      ]
     },
     {
       "id": "2026-06-10-first-proof-ia-problemes-recherche",
@@ -1175,7 +1255,13 @@
         "mathématiques",
         "raisonnement"
       ],
-      "added_at": "2026-12-05"
+      "added_at": "2026-12-05",
+      "goals_impacted": [
+        {
+          "goal_id": "ia-chercheuse",
+          "note": "Jalon atteint : Des IA résolvent seules des problèmes de recherche inédits, notés par des pairs (First Proof)."
+        }
+      ]
     },
     {
       "id": "2026-07-10-openai-preuve-double-couverture-cycles",
@@ -1245,7 +1331,13 @@
         "OpenAI",
         "preuve par IA"
       ],
-      "added_at": "2026-12-05"
+      "added_at": "2026-12-05",
+      "goals_impacted": [
+        {
+          "goal_id": "ia-millenaire",
+          "note": "Autre conjecture ancienne revendiquée par une IA, sans effet sur la jauge."
+        }
+      ]
     },
     {
       "id": "2026-07-20-contre-exemple-conjecture-jacobienne",
@@ -1320,7 +1412,13 @@
         "Anthropic",
         "preuve formelle"
       ],
-      "added_at": "2026-12-05"
+      "added_at": "2026-12-05",
+      "goals_impacted": [
+        {
+          "goal_id": "ia-millenaire",
+          "note": "Conjecture de 1939 réfutée avec l'aide de Claude : illustre la montée en puissance, sans jalon propre."
+        }
+      ]
     },
     {
       "id": "2026-09-04-fermat-formalise-entierement-lean",
@@ -1390,7 +1488,13 @@
         "preuve vérifiée",
         "Anthropic"
       ],
-      "added_at": "2026-12-05"
+      "added_at": "2026-12-05",
+      "goals_impacted": [
+        {
+          "goal_id": "ia-millenaire",
+          "note": "Montre que les IA peuvent écrire des preuves géantes vérifiables, condition de la vérification de Riemann."
+        }
+      ]
     },
     {
       "id": "2026-09-08-openai-navier-stokes-explosion",
@@ -1470,7 +1574,17 @@
         "OpenAI",
         "Lean"
       ],
-      "added_at": "2026-12-05"
+      "added_at": "2026-12-05",
+      "goals_impacted": [
+        {
+          "goal_id": "ia-millenaire",
+          "note": "Jalon atteint : Première revendication d'un problème du millénaire par une IA (Navier–Stokes)."
+        },
+        {
+          "goal_id": "millenaire-restants",
+          "note": "Jalon atteint : Navier–Stokes : solution revendiquée (pas encore vérifiée)."
+        }
+      ]
     },
     {
       "id": "2026-10-15-google-culture-etats-magiques",
@@ -1534,7 +1648,13 @@
         "Google Quantum AI",
         "tolérance aux fautes"
       ],
-      "added_at": "2026-12-05"
+      "added_at": "2026-12-05",
+      "goals_impacted": [
+        {
+          "goal_id": "ordinateur-quantique-utile",
+          "note": "Jalon atteint : États magiques à 99,99 % de fidélité par culture (Google)."
+        }
+      ]
     },
     {
       "id": "2026-10-26-ia-refute-hypothese-temps-exponentiel",
@@ -1605,7 +1725,17 @@
         "OpenAI",
         "Lean"
       ],
-      "added_at": "2026-12-05"
+      "added_at": "2026-12-05",
+      "goals_impacted": [
+        {
+          "goal_id": "p-vs-np",
+          "note": "Ne tranche pas P vs NP, mais montre que des hypothèses de complexité largement admises peuvent tomber."
+        },
+        {
+          "goal_id": "eth-statut",
+          "note": "Jalon atteint : Réfutation revendiquée avec preuve Lean (OpenAI)."
+        }
+      ]
     },
     {
       "id": "2026-11-20-hypothese-riemann-preuve-verifiee-lean",
@@ -1691,7 +1821,21 @@
         "nombres premiers",
         "Anthropic"
       ],
-      "added_at": "2026-12-05"
+      "added_at": "2026-12-05",
+      "goals_impacted": [
+        {
+          "goal_id": "ia-millenaire",
+          "note": "Jalon atteint : Problème du millénaire résolu avec une IA, preuve vérifiée par des experts indépendants (Riemann, vérification Lean)."
+        },
+        {
+          "goal_id": "riemann",
+          "note": "Jalon atteint : Preuve complète annoncée et certifiée dans Lean par des vérificateurs indépendants."
+        },
+        {
+          "goal_id": "millenaire-restants",
+          "note": "Jalon atteint : Riemann : preuve certifiée dans Lean."
+        }
+      ]
     }
   ]
 }

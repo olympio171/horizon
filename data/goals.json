@@ -1,4 +1,2640 @@
 {
   "schema_version": 1,
-  "goals": []
+  "goals": [
+    {
+      "id": "lev",
+      "name": "Vitesse d'échappement de la longévité (LEV)",
+      "domain": "longevite",
+      "category": "fou",
+      "description": "Le moment où la médecine ajoute chaque année plus d'un an d'espérance de vie restante aux personnes déjà âgées, de sorte que le vieillissement ne « rattrape » plus personne (concept popularisé par Aubrey de Grey).",
+      "progress_mode": "milestones",
+      "progress_percent": 5,
+      "status": "speculatif",
+      "milestones": [
+        {
+          "label": "Un médicament prolonge la vie de souris d'âge mûr dans un programme multicentrique (rapamycine, ITP)",
+          "done": true,
+          "weight": 1,
+          "date": "2009-07-08",
+          "source": "https://www.nature.com/articles/nature08221"
+        },
+        {
+          "label": "Premier médicament approuvé chez l'humain avec le vieillissement comme indication",
+          "done": false,
+          "weight": 2
+        },
+        {
+          "label": "« Robust mouse rejuvenation » : doubler la vie restante de souris déjà âgées",
+          "done": false,
+          "weight": 3
+        },
+        {
+          "label": "+10 ans d'espérance de vie en bonne santé démontrés chez l'humain",
+          "done": false,
+          "weight": 4
+        },
+        {
+          "label": "Gain d'espérance de vie restante ≥ 1 an par an aux âges élevés, durablement",
+          "done": false,
+          "weight": 10
+        }
+      ],
+      "justification": "Seul le premier jalon, chez la souris, est atteint. Aucun traitement n'a encore montré de ralentissement mesurable du vieillissement humain dans un essai randomisé, et l'espérance de vie à 65 ans progresse de l'ordre de quelques semaines par an dans les pays riches.",
+      "eta_estimate": "Estimation subjective : pas avant la seconde moitié du siècle, si c'est possible.",
+      "last_updated": "2026-12-05",
+      "history": [
+        {
+          "date": "2026-01-01",
+          "percent": 5,
+          "reason": "Point de départ au 1er janvier 2026, reconstitué lors du backfill du 5 décembre 2026 à partir des jalons datés."
+        }
+      ]
+    },
+    {
+      "id": "medicament-vieillissement",
+      "name": "Premier médicament approuvé pour traiter le vieillissement",
+      "domain": "longevite",
+      "category": "realiste",
+      "description": "Une autorité sanitaire autorise un médicament dont l'indication officielle est de ralentir le vieillissement ou d'allonger la vie en bonne santé, d'abord chez l'animal de compagnie, puis chez l'humain.",
+      "progress_mode": "milestones",
+      "progress_percent": 25,
+      "status": "en-progres",
+      "milestones": [
+        {
+          "label": "La rapamycine prolonge la vie de souris dans le programme ITP",
+          "done": true,
+          "weight": 1,
+          "date": "2009-07-08",
+          "source": "https://www.nature.com/articles/nature08221"
+        },
+        {
+          "label": "LOY-002 (Loyal, chiens âgés) : la FDA accepte le volet « attente raisonnable d'efficacité »",
+          "done": true,
+          "weight": 1,
+          "date": "2025-02-26",
+          "source": "https://www.businesswire.com/news/home/20250226676005/en/"
+        },
+        {
+          "label": "LOY-002 : la FDA accepte le volet sécurité (Target Animal Safety)",
+          "done": true,
+          "weight": 1,
+          "date": "2026-01-13",
+          "source": "https://loyal.com/posts/loy-002-tas-announcement"
+        },
+        {
+          "label": "Autorisation conditionnelle d'un médicament de longévité pour chiens",
+          "done": false,
+          "weight": 2,
+          "source": "https://loyal.com/posts/what-is-fda-conditional-approval"
+        },
+        {
+          "label": "Une autorité sanitaire accepte le vieillissement comme indication chez l'humain",
+          "done": false,
+          "weight": 3
+        },
+        {
+          "label": "Premier médicament approuvé chez l'humain pour le vieillissement",
+          "done": false,
+          "weight": 4
+        }
+      ],
+      "justification": "Trois jalons sur six (25 % du poids) : le volet sécurité de LOY-002 a été accepté en janvier 2026 et seul le dossier de fabrication manque pour une autorisation conditionnelle chez le chien. Chez l'humain, aucun régulateur ne reconnaît le vieillissement comme une indication.",
+      "eta_estimate": "Estimation subjective : chez le chien vers 2027 ; chez l'humain, pas avant les années 2030.",
+      "last_updated": "2026-12-05",
+      "history": [
+        {
+          "date": "2026-01-01",
+          "percent": 17,
+          "reason": "Point de départ au 1er janvier 2026, reconstitué lors du backfill du 5 décembre 2026 à partir des jalons datés."
+        },
+        {
+          "date": "2026-01-13",
+          "percent": 25,
+          "reason": "Jalon atteint : LOY-002 : la FDA accepte le volet sécurité (Target Animal Safety)."
+        }
+      ]
+    },
+    {
+      "id": "reprogrammation-epigenetique-humain",
+      "name": "Reprogrammation épigénétique partielle en essai humain",
+      "domain": "longevite",
+      "category": "realiste",
+      "description": "Tester chez l'humain une thérapie qui « rajeunit » des cellules en réactivant brièvement des facteurs de Yamanaka, sans les transformer en cellules souches.",
+      "progress_mode": "milestones",
+      "progress_percent": 78,
+      "status": "imminent",
+      "milestones": [
+        {
+          "label": "Facteurs de Yamanaka : des cellules adultes reprogrammées en cellules souches",
+          "done": true,
+          "weight": 1,
+          "date": "2006-08-25",
+          "source": "https://doi.org/10.1016/j.cell.2006.07.024"
+        },
+        {
+          "label": "Reprogrammation partielle in vivo : signes de rajeunissement chez des souris progéroïdes",
+          "done": true,
+          "weight": 1,
+          "date": "2016-12-15",
+          "source": "https://doi.org/10.1016/j.cell.2016.11.052"
+        },
+        {
+          "label": "Restauration de la vision chez des souris âgées par reprogrammation partielle (OSK)",
+          "done": true,
+          "weight": 1,
+          "date": "2020-12-02",
+          "source": "https://www.nature.com/articles/s41586-020-2975-4"
+        },
+        {
+          "label": "La FDA autorise un essai de phase 1 (ER-100, Life Biosciences, neuropathies optiques)",
+          "done": true,
+          "weight": 1,
+          "date": "2026-01-28",
+          "source": "https://longevity.technology/news/cellular-rejuvenation-reaches-a-human-trial/"
+        },
+        {
+          "label": "Premier patient traité dans l'essai ER-100",
+          "done": true,
+          "weight": 3,
+          "date": "2026-06",
+          "source": "https://gizmodo.com/first-human-receives-experimental-therapy-to-reverse-cellular-aging-2000769612"
+        },
+        {
+          "label": "Résultats de sécurité de phase 1 publiés",
+          "done": false,
+          "weight": 2
+        }
+      ],
+      "justification": "L'essai a commencé : la FDA l'a autorisé le 28 janvier 2026 et un premier patient a reçu ER-100 en juin 2026 (une injection dans l'œil, moins de 20 participants prévus). Il manque la publication de résultats de sécurité pour considérer l'objectif comme pleinement atteint.",
+      "eta_estimate": "Estimation subjective : premiers résultats de sécurité en 2027-2028.",
+      "last_updated": "2026-12-05",
+      "history": [
+        {
+          "date": "2026-01-01",
+          "percent": 33,
+          "reason": "Point de départ au 1er janvier 2026, reconstitué lors du backfill du 5 décembre 2026 à partir des jalons datés."
+        },
+        {
+          "date": "2026-01-28",
+          "percent": 44,
+          "reason": "Jalon atteint : La FDA autorise un essai de phase 1 (ER-100, Life Biosciences, neuropathies optiques)."
+        },
+        {
+          "date": "2026-06-01",
+          "percent": 78,
+          "reason": "Jalon atteint : Premier patient traité dans l'essai ER-100."
+        }
+      ]
+    },
+    {
+      "id": "plus-10-ans-sante",
+      "name": "+10 ans d'espérance de vie en bonne santé démontrés chez l'humain",
+      "domain": "longevite",
+      "category": "ambitieux",
+      "description": "Un essai contrôlé montre qu'une intervention ajoute environ dix ans de vie en bonne santé.",
+      "progress_mode": "milestones",
+      "progress_percent": 13,
+      "status": "lointain",
+      "milestones": [
+        {
+          "label": "Un essai randomisé (CALERIE, restriction calorique) ralentit un marqueur du rythme de vieillissement",
+          "done": true,
+          "weight": 1,
+          "date": "2023-02-09",
+          "source": "https://www.nature.com/articles/s43587-022-00357-y"
+        },
+        {
+          "label": "Un médicament réduit la mortalité toutes causes dans un grand essai (sémaglutide, SELECT)",
+          "done": true,
+          "weight": 1,
+          "date": "2023-11-11",
+          "source": "https://www.nejm.org/doi/full/10.1056/NEJMoa2307563"
+        },
+        {
+          "label": "Un essai avec le vieillissement comme critère principal est mené à terme",
+          "done": false,
+          "weight": 2
+        },
+        {
+          "label": "+2 ans de vie en bonne santé démontrés",
+          "done": false,
+          "weight": 3
+        },
+        {
+          "label": "+10 ans de vie en bonne santé démontrés",
+          "done": false,
+          "weight": 8
+        }
+      ],
+      "justification": "Les seuls résultats humains solides sont indirects (biomarqueurs de vieillissement, mortalité dans une population malade). Aucun essai n'a mesuré un gain d'années de vie en bonne santé, ce qui demanderait des décennies de suivi ou des biomarqueurs validés.",
+      "eta_estimate": "Estimation subjective : au mieux dans les années 2040.",
+      "last_updated": "2026-12-05",
+      "history": [
+        {
+          "date": "2026-01-01",
+          "percent": 13,
+          "reason": "Point de départ au 1er janvier 2026, reconstitué lors du backfill du 5 décembre 2026 à partir des jalons datés."
+        }
+      ]
+    },
+    {
+      "id": "rajeunissement-mammifere",
+      "name": "Rajeunissement systémique d'un mammifère",
+      "domain": "longevite",
+      "category": "ambitieux",
+      "description": "Rendre un mammifère âgé biologiquement plus jeune dans tout l'organisme, avec un gain de durée de vie mesurable.",
+      "progress_mode": "milestones",
+      "progress_percent": 23,
+      "status": "en-progres",
+      "milestones": [
+        {
+          "label": "La parabiose avec un jeune animal rajeunit des tissus de souris âgées",
+          "done": true,
+          "weight": 1,
+          "date": "2005-02-17",
+          "source": "https://www.nature.com/articles/nature03260"
+        },
+        {
+          "label": "L'élimination des cellules sénescentes allonge la vie médiane de souris",
+          "done": true,
+          "weight": 1,
+          "date": "2016-02-03",
+          "source": "https://www.nature.com/articles/nature16932"
+        },
+        {
+          "label": "Une reprogrammation partielle par thérapie génique prolonge la vie restante de souris âgées",
+          "done": true,
+          "weight": 1,
+          "date": "2024-01",
+          "source": "https://doi.org/10.1089/cell.2023.0072"
+        },
+        {
+          "label": "Doubler la vie restante de souris très âgées",
+          "done": false,
+          "weight": 4
+        },
+        {
+          "label": "Rajeunissement systémique démontré chez un primate",
+          "done": false,
+          "weight": 6
+        }
+      ],
+      "justification": "Trois jalons chez la souris sont atteints, mais les gains restent modestes (de l'ordre de 10 à 30 % de vie restante) et partiels. Rien n'a encore été démontré chez un primate.",
+      "eta_estimate": "Estimation subjective : un résultat fort chez la souris d'ici 2035 ; le primate plus tard.",
+      "last_updated": "2026-12-05",
+      "history": [
+        {
+          "date": "2026-01-01",
+          "percent": 23,
+          "reason": "Point de départ au 1er janvier 2026, reconstitué lors du backfill du 5 décembre 2026 à partir des jalons datés."
+        }
+      ]
+    },
+    {
+      "id": "immortalite-biologique",
+      "name": "Immortalité biologique de l'humain",
+      "domain": "longevite",
+      "category": "ridicule",
+      "description": "Un humain qui ne vieillit plus : le risque de mourir ne dépend plus de l'âge.",
+      "progress_mode": "milestones",
+      "progress_percent": 3,
+      "status": "speculatif",
+      "milestones": [
+        {
+          "label": "Une méduse capable d'inverser son cycle de vie est décrite (Turritopsis)",
+          "done": true,
+          "weight": 1,
+          "date": "1996-06",
+          "source": "https://doi.org/10.2307/1543022"
+        },
+        {
+          "label": "Rajeunissement systémique démontré chez un mammifère",
+          "done": false,
+          "weight": 5
+        },
+        {
+          "label": "Vitesse d'échappement de la longévité atteinte",
+          "done": false,
+          "weight": 10
+        },
+        {
+          "label": "Réparation complète des dommages liés à l'âge chez l'humain",
+          "done": false,
+          "weight": 20
+        }
+      ],
+      "justification": "Certains animaux échappent au vieillissement, mais rien ne permet aujourd'hui de transposer cela à l'humain. On le suit pour le plaisir.",
+      "eta_estimate": "Estimation subjective : inconnue, peut-être jamais.",
+      "last_updated": "2026-12-05",
+      "history": [
+        {
+          "date": "2026-01-01",
+          "percent": 3,
+          "reason": "Point de départ au 1er janvier 2026, reconstitué lors du backfill du 5 décembre 2026 à partir des jalons datés."
+        }
+      ]
+    },
+    {
+      "id": "cancers-gueris",
+      "name": "Guérir la majorité des cancers",
+      "domain": "sante",
+      "category": "ambitieux",
+      "description": "La plupart des cancers, y compris métastatiques, deviennent guérissables ou contrôlables durablement.",
+      "progress_mode": "milestones",
+      "progress_percent": 27,
+      "status": "en-progres",
+      "milestones": [
+        {
+          "label": "Première thérapie ciblée approuvée (imatinib, leucémie myéloïde chronique)",
+          "done": true,
+          "weight": 1,
+          "date": "2001-05",
+          "source": "https://en.wikipedia.org/wiki/Imatinib"
+        },
+        {
+          "label": "Premier inhibiteur de point de contrôle immunitaire approuvé (ipilimumab)",
+          "done": true,
+          "weight": 1,
+          "date": "2011-03",
+          "source": "https://en.wikipedia.org/wiki/Ipilimumab"
+        },
+        {
+          "label": "Première thérapie CAR-T approuvée",
+          "done": true,
+          "weight": 1,
+          "date": "2017-08-30",
+          "source": "https://en.wikipedia.org/wiki/Tisagenlecleucel"
+        },
+        {
+          "label": "Un inhibiteur de RAS double la survie dans le cancer du pancréas métastatique (phase 3)",
+          "done": true,
+          "weight": 1,
+          "date": "2026-05-31",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/42223072/"
+        },
+        {
+          "label": "Mortalité par cancer divisée par deux par rapport au pic de 1991 (États-Unis)",
+          "done": false,
+          "weight": 3,
+          "source": "https://www.cancer.org/research/cancer-facts-statistics/all-cancer-facts-figures.html"
+        },
+        {
+          "label": "La majorité des cancers métastatiques guérissables",
+          "done": false,
+          "weight": 8
+        }
+      ],
+      "justification": "Quatre jalons d'outils thérapeutiques sont atteints, dont le doublement de survie dans le cancer du pancréas en 2026. Mais la plupart des cancers métastatiques restent incurables ; la baisse de mortalité aux États-Unis depuis 1991 reste loin d'une division par deux.",
+      "eta_estimate": "Estimation subjective : pas avant la seconde moitié du siècle pour la majorité des cancers.",
+      "last_updated": "2026-12-05",
+      "history": [
+        {
+          "date": "2026-01-01",
+          "percent": 20,
+          "reason": "Point de départ au 1er janvier 2026, reconstitué lors du backfill du 5 décembre 2026 à partir des jalons datés."
+        },
+        {
+          "date": "2026-05-31",
+          "percent": 27,
+          "reason": "Jalon atteint : Un inhibiteur de RAS double la survie dans le cancer du pancréas métastatique (phase 3).",
+          "advance_id": "2026-05-31-daraxonrasib-double-survie-pancreas"
+        }
+      ]
+    },
+    {
+      "id": "vih-guerison",
+      "name": "Guérison fonctionnelle du VIH à grande échelle",
+      "domain": "sante",
+      "category": "ambitieux",
+      "description": "Un traitement permet à la plupart des personnes vivant avec le VIH d'arrêter leurs médicaments sans rebond du virus.",
+      "progress_mode": "milestones",
+      "progress_percent": 13,
+      "status": "lointain",
+      "milestones": [
+        {
+          "label": "Premier patient guéri après une greffe de cellules souches (« patient de Berlin »)",
+          "done": true,
+          "weight": 1,
+          "date": "2009-02-12",
+          "source": "https://www.nejm.org/doi/full/10.1056/NEJMoa0802905"
+        },
+        {
+          "label": "Deuxième guérison confirmée (« patient de Londres »)",
+          "done": true,
+          "weight": 1,
+          "date": "2019-03-05",
+          "source": "https://www.nature.com/articles/s41586-019-1027-4"
+        },
+        {
+          "label": "Rémission durable sans greffe chez plusieurs patients d'un même essai",
+          "done": false,
+          "weight": 3
+        },
+        {
+          "label": "Premier traitement curatif approuvé",
+          "done": false,
+          "weight": 4
+        },
+        {
+          "label": "Déploiement à grande échelle",
+          "done": false,
+          "weight": 6
+        }
+      ],
+      "justification": "Les guérisons connues (moins d'une dizaine) passent toutes par une greffe de moelle à haut risque, réservée à des patients atteints de cancer. Aucune stratégie sans greffe n'a encore donné de rémission durable à grande échelle.",
+      "eta_estimate": "Estimation subjective : pas avant les années 2040.",
+      "last_updated": "2026-12-05",
+      "history": [
+        {
+          "date": "2026-01-01",
+          "percent": 13,
+          "reason": "Point de départ au 1er janvier 2026, reconstitué lors du backfill du 5 décembre 2026 à partir des jalons datés."
+        }
+      ]
+    },
+    {
+      "id": "alzheimer-stoppe",
+      "name": "Alzheimer stoppé ou inversé",
+      "domain": "sante",
+      "category": "ambitieux",
+      "description": "Un traitement arrête la progression de la maladie d'Alzheimer, voire restaure les fonctions perdues.",
+      "progress_mode": "milestones",
+      "progress_percent": 19,
+      "status": "en-progres",
+      "milestones": [
+        {
+          "label": "Premier anticorps anti-amyloïde en autorisation complète (lécanémab, ralentissement d'environ 27 %)",
+          "done": true,
+          "weight": 1,
+          "date": "2023-07-06",
+          "source": "https://en.wikipedia.org/wiki/Lecanemab"
+        },
+        {
+          "label": "Deuxième anticorps approuvé (donanémab)",
+          "done": true,
+          "weight": 1,
+          "date": "2024-07-02",
+          "source": "https://en.wikipedia.org/wiki/Donanemab"
+        },
+        {
+          "label": "Premier test sanguin autorisé pour le diagnostic",
+          "done": true,
+          "weight": 1,
+          "date": "2025-05-16",
+          "source": "https://www.fiercebiotech.com/medtech/fda-clears-fujirebios-blood-test-diagnosing-alzheimers-disease"
+        },
+        {
+          "label": "Un traitement arrête la progression (pas seulement la ralentit)",
+          "done": false,
+          "weight": 4
+        },
+        {
+          "label": "Prévention démontrée chez des personnes à risque sans symptômes",
+          "done": false,
+          "weight": 4
+        },
+        {
+          "label": "Récupération des fonctions cognitives perdues",
+          "done": false,
+          "weight": 5
+        }
+      ],
+      "justification": "Les traitements approuvés ralentissent le déclin d'environ un quart à un tiers chez les malades à un stade précoce, sans l'arrêter. Le diagnostic progresse (tests sanguins), mais arrêter ou inverser la maladie reste à démontrer.",
+      "eta_estimate": "Estimation subjective : arrêt de la progression peut-être dans les années 2030 ; inversion beaucoup plus tard.",
+      "last_updated": "2026-12-05",
+      "history": [
+        {
+          "date": "2026-01-01",
+          "percent": 19,
+          "reason": "Point de départ au 1er janvier 2026, reconstitué lors du backfill du 5 décembre 2026 à partir des jalons datés."
+        }
+      ]
+    },
+    {
+      "id": "xenogreffes-routine",
+      "name": "Xénogreffes ou organes bio-imprimés de routine",
+      "domain": "sante",
+      "category": "ambitieux",
+      "description": "Des organes de porc modifiés ou des organes imprimés deviennent une option courante pour les patients en attente de greffe.",
+      "progress_mode": "milestones",
+      "progress_percent": 20,
+      "status": "en-progres",
+      "milestones": [
+        {
+          "label": "Premier cœur de porc greffé chez un patient vivant",
+          "done": true,
+          "weight": 1,
+          "date": "2022-01-07",
+          "source": "https://en.wikipedia.org/wiki/Xenotransplantation"
+        },
+        {
+          "label": "Premier rein de porc génétiquement modifié greffé chez un patient vivant",
+          "done": true,
+          "weight": 1,
+          "date": "2024-03-16",
+          "source": "https://www.massgeneral.org/news/press-release/worlds-first-genetically-edited-pig-kidney-transplant-into-living-recipient"
+        },
+        {
+          "label": "Premiers essais cliniques autorisés par la FDA pour des reins de porc",
+          "done": true,
+          "weight": 1,
+          "date": "2025",
+          "source": "https://nyulangone.org/news/first-gene-edited-pig-kidney-transplant-clinical-trial-begins-nyu-langone-health"
+        },
+        {
+          "label": "Un rein de porc fonctionne plus d'un an chez un patient",
+          "done": false,
+          "weight": 2
+        },
+        {
+          "label": "Première autorisation de mise sur le marché d'un organe de porc",
+          "done": false,
+          "weight": 4
+        },
+        {
+          "label": "Plus de 1 000 xénogreffes par an",
+          "done": false,
+          "weight": 6
+        }
+      ],
+      "justification": "Les essais cliniques ont commencé et le record de fonctionnement d'un rein de porc atteint 271 jours (patient ensuite greffé d'un rein humain, Lancet, septembre 2026). Il manque la durabilité, l'autorisation et l'échelle.",
+      "eta_estimate": "Estimation subjective : autorisation vers 2030-2035 ; routine plus tard.",
+      "last_updated": "2026-12-05",
+      "history": [
+        {
+          "date": "2026-01-01",
+          "percent": 20,
+          "reason": "Point de départ au 1er janvier 2026, reconstitué lors du backfill du 5 décembre 2026 à partir des jalons datés."
+        }
+      ]
+    },
+    {
+      "id": "paludisme-eradique",
+      "name": "Éradication du paludisme",
+      "domain": "sante",
+      "category": "ambitieux",
+      "description": "Plus aucune transmission du paludisme humain dans le monde.",
+      "progress_mode": "milestones",
+      "progress_percent": 17,
+      "status": "en-progres",
+      "milestones": [
+        {
+          "label": "La Chine est certifiée exempte de paludisme",
+          "done": true,
+          "weight": 1,
+          "date": "2021-06-30",
+          "source": "https://www.who.int/news/item/30-06-2021-from-30-million-cases-to-zero-china-is-certified-malaria-free-by-who"
+        },
+        {
+          "label": "Premier vaccin antipaludique recommandé par l'OMS (RTS,S)",
+          "done": true,
+          "weight": 1,
+          "date": "2021-10-06",
+          "source": "https://en.wikipedia.org/wiki/RTS,S"
+        },
+        {
+          "label": "47 pays certifiés exempts de paludisme par l'OMS",
+          "done": true,
+          "weight": 1,
+          "date": "2025",
+          "source": "https://www.who.int/teams/global-malaria-programme/elimination/countries-and-territories-certified-malaria-free-by-who"
+        },
+        {
+          "label": "Lâcher en milieu naturel de moustiques à forçage génétique",
+          "done": false,
+          "weight": 3
+        },
+        {
+          "label": "Moins de 100 millions de cas par an dans le monde",
+          "done": false,
+          "weight": 4
+        },
+        {
+          "label": "Éradication mondiale certifiée",
+          "done": false,
+          "weight": 8
+        }
+      ],
+      "justification": "Les vaccins et la liste des pays certifiés progressent, mais le monde compte encore plus de 250 millions de cas par an selon l'OMS, et la résistance aux médicaments gagne du terrain en Afrique.",
+      "eta_estimate": "Estimation subjective : pas avant 2050.",
+      "last_updated": "2026-12-05",
+      "history": [
+        {
+          "date": "2026-01-01",
+          "percent": 17,
+          "reason": "Point de départ au 1er janvier 2026, reconstitué lors du backfill du 5 décembre 2026 à partir des jalons datés."
+        }
+      ]
+    },
+    {
+      "id": "agi",
+      "name": "Intelligence artificielle générale (AGI)",
+      "domain": "ia",
+      "category": "ambitieux",
+      "description": "Définition opérationnelle retenue : une IA qui égale ou dépasse la polyvalence et la compétence cognitives d'un adulte bien instruit, mesurée par le « score AGI » de Hendrycks et al. (2025), fondé sur dix domaines de la théorie CHC de l'intelligence ; 100 % = AGI.",
+      "progress_mode": "metric",
+      "metric": {
+        "current_value": 57,
+        "target_value": 100,
+        "unit": "% du score AGI",
+        "source": "https://arxiv.org/abs/2510.18212",
+        "formula": "Moyenne de 10 domaines cognitifs (théorie CHC), chacun noté sur 10 %",
+        "extra": "Dernière évaluation publiée : GPT-5, octobre 2025. Les modèles plus récents n'ont pas été notés publiquement."
+      },
+      "progress_percent": 57,
+      "status": "en-progres",
+      "milestones": [
+        {
+          "label": "GPT-4 évalué à 27 % du score AGI",
+          "done": true,
+          "weight": 1,
+          "date": "2023",
+          "source": "https://arxiv.org/abs/2510.18212"
+        },
+        {
+          "label": "GPT-5 évalué à 57 % du score AGI",
+          "done": true,
+          "weight": 1,
+          "date": "2025-10",
+          "source": "https://arxiv.org/abs/2510.18212"
+        },
+        {
+          "label": "Score AGI de 100 %",
+          "done": false,
+          "weight": 2
+        }
+      ],
+      "justification": "Nous suivons la dernière évaluation publiée selon cette définition : 57 % pour GPT-5 (octobre 2025). Les modèles de 2026, plus performants en mathématiques, n'ont pas été notés publiquement selon cette méthode ; la jauge ne bougera qu'avec une nouvelle évaluation publiée. Les faiblesses relevées par les auteurs portent surtout sur la mémoire à long terme.",
+      "eta_estimate": "Estimation subjective et très incertaine : 2028-2040.",
+      "last_updated": "2026-12-05",
+      "history": [
+        {
+          "date": "2026-01-01",
+          "percent": 57,
+          "reason": "Point de départ au 1er janvier 2026, reconstitué lors du backfill du 5 décembre 2026 à partir des jalons datés."
+        }
+      ]
+    },
+    {
+      "id": "ia-millenaire",
+      "name": "Une IA résout un problème du millénaire",
+      "domain": "ia",
+      "category": "ambitieux",
+      "description": "Une IA joue un rôle central dans la résolution, vérifiée, de l'un des sept problèmes du millénaire du Clay Institute.",
+      "progress_mode": "milestones",
+      "progress_percent": 78,
+      "status": "imminent",
+      "milestones": [
+        {
+          "label": "Une IA résout un problème ouvert d'Erdős (n° 728)",
+          "done": true,
+          "weight": 1,
+          "date": "2026-01-12",
+          "source": "https://arxiv.org/abs/2601.07421"
+        },
+        {
+          "label": "Une IA réfute une conjecture célèbre, vérifiée par des experts (distances unitaires)",
+          "done": true,
+          "weight": 1,
+          "date": "2026-05-20",
+          "source": "https://openai.com/index/model-disproves-discrete-geometry-conjecture/"
+        },
+        {
+          "label": "Première revendication d'un problème du millénaire par une IA (Navier–Stokes)",
+          "done": true,
+          "weight": 1,
+          "date": "2026-09-08",
+          "source": "https://openai.com/index/navier-stokes-solution/"
+        },
+        {
+          "label": "Problème du millénaire résolu avec une IA, preuve vérifiée par des experts indépendants (Riemann, vérification Lean)",
+          "done": true,
+          "weight": 4,
+          "date": "2026-11-21",
+          "source": "https://alpo.ge/remark.pdf"
+        },
+        {
+          "label": "Preuve comprise et acceptée par la communauté, prix du Clay attribué",
+          "done": false,
+          "weight": 2,
+          "source": "https://www.claymath.org/millennium-problems/"
+        }
+      ],
+      "justification": "2026 a vu une progression fulgurante : problème d'Erdős en janvier, conjecture des distances unitaires en mai, revendication sur Navier–Stokes en septembre, puis l'hypothèse de Riemann en novembre, prouvée avec Claude et certifiée dans Lean. Il manque la compréhension humaine de la preuve et la reconnaissance du Clay Institute.",
+      "eta_estimate": "Estimation subjective : reconnaissance officielle possible dans les années qui viennent.",
+      "last_updated": "2026-12-05",
+      "history": [
+        {
+          "date": "2026-01-01",
+          "percent": 0,
+          "reason": "Point de départ au 1er janvier 2026, reconstitué lors du backfill du 5 décembre 2026 à partir des jalons datés."
+        },
+        {
+          "date": "2026-01-12",
+          "percent": 11,
+          "reason": "Jalon atteint : Une IA résout un problème ouvert d'Erdős (n° 728).",
+          "advance_id": "2026-01-12-ia-resout-probleme-erdos-728"
+        },
+        {
+          "date": "2026-05-20",
+          "percent": 22,
+          "reason": "Jalon atteint : Une IA réfute une conjecture célèbre, vérifiée par des experts (distances unitaires).",
+          "advance_id": "2026-05-20-ia-refute-conjecture-distances-unitaires"
+        },
+        {
+          "date": "2026-09-08",
+          "percent": 33,
+          "reason": "Jalon atteint : Première revendication d'un problème du millénaire par une IA (Navier–Stokes).",
+          "advance_id": "2026-09-08-openai-navier-stokes-explosion"
+        },
+        {
+          "date": "2026-11-21",
+          "percent": 78,
+          "reason": "Jalon atteint : Problème du millénaire résolu avec une IA, preuve vérifiée par des experts indépendants (Riemann, vérification Lean).",
+          "advance_id": "2026-11-20-hypothese-riemann-preuve-verifiee-lean"
+        }
+      ]
+    },
+    {
+      "id": "ia-chercheuse",
+      "name": "IA chercheuse autonome sur un cycle complet",
+      "domain": "ia",
+      "category": "realiste",
+      "description": "Une IA mène seule un cycle de recherche complet, de l'hypothèse à l'expérience puis à une publication acceptée dans une revue ou une grande conférence.",
+      "progress_mode": "milestones",
+      "progress_percent": 25,
+      "status": "en-progres",
+      "milestones": [
+        {
+          "label": "Un article entièrement produit par une IA passe la relecture d'un atelier ; le système est publié dans Nature",
+          "done": true,
+          "weight": 1,
+          "date": "2026-03-25",
+          "source": "https://ora.ox.ac.uk/objects/uuid:92d16200-fbe1-4564-b4d4-694e96223b39"
+        },
+        {
+          "label": "Des IA résolvent seules des problèmes de recherche inédits, notés par des pairs (First Proof)",
+          "done": true,
+          "weight": 1,
+          "date": "2026-06-10",
+          "source": "https://arxiv.org/abs/2606.18119"
+        },
+        {
+          "label": "Article produit de bout en bout par une IA accepté dans une revue ou une grande conférence",
+          "done": false,
+          "weight": 3
+        },
+        {
+          "label": "Cycle complet en science expérimentale (laboratoire automatisé), publication acceptée",
+          "done": false,
+          "weight": 3
+        }
+      ],
+      "justification": "Le cycle complet existe en informatique, mais seulement au niveau d'un atelier, et les IA résolvent des problèmes de recherche posés par des humains. Il manque une publication de premier plan produite seule, et le passage au laboratoire expérimental.",
+      "eta_estimate": "Estimation subjective : 2027-2030.",
+      "last_updated": "2026-12-05",
+      "history": [
+        {
+          "date": "2026-01-01",
+          "percent": 0,
+          "reason": "Point de départ au 1er janvier 2026, reconstitué lors du backfill du 5 décembre 2026 à partir des jalons datés."
+        },
+        {
+          "date": "2026-03-25",
+          "percent": 12,
+          "reason": "Jalon atteint : Un article entièrement produit par une IA passe la relecture d'un atelier ; le système est publié dans Nature.",
+          "advance_id": "2026-03-25-ai-scientist-publie-nature"
+        },
+        {
+          "date": "2026-06-10",
+          "percent": 25,
+          "reason": "Jalon atteint : Des IA résolvent seules des problèmes de recherche inédits, notés par des pairs (First Proof).",
+          "advance_id": "2026-06-10-first-proof-ia-problemes-recherche"
+        }
+      ]
+    },
+    {
+      "id": "superintelligence",
+      "name": "Superintelligence",
+      "domain": "ia",
+      "category": "fou",
+      "description": "Une IA qui dépasse nettement les meilleurs humains dans pratiquement tous les domaines cognitifs.",
+      "progress_mode": "milestones",
+      "progress_percent": 17,
+      "status": "speculatif",
+      "milestones": [
+        {
+          "label": "Une IA bat un champion de go (AlphaGo)",
+          "done": true,
+          "weight": 1,
+          "date": "2016-01-27",
+          "source": "https://www.nature.com/articles/nature16961"
+        },
+        {
+          "label": "Une IA prédit la structure des protéines au niveau expérimental (AlphaFold 2)",
+          "done": true,
+          "weight": 1,
+          "date": "2021-07-15",
+          "source": "https://www.nature.com/articles/s41586-021-03819-2"
+        },
+        {
+          "label": "Une IA atteint le niveau médaille d'or aux Olympiades internationales de mathématiques",
+          "done": true,
+          "weight": 1,
+          "date": "2025-07-21",
+          "source": "https://deepmind.google/discover/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/"
+        },
+        {
+          "label": "AGI atteinte (score AGI de 100 %)",
+          "done": false,
+          "weight": 5
+        },
+        {
+          "label": "IA supérieure aux meilleurs humains dans tous les domaines cognitifs",
+          "done": false,
+          "weight": 10
+        }
+      ],
+      "justification": "Les IA sont surhumaines dans des domaines étroits et, en 2026, contribuent à des résultats mathématiques majeurs. Mais elles restent en deçà de l'humain sur plusieurs capacités générales (mémoire, apprentissage continu), d'où une jauge basse.",
+      "eta_estimate": "Estimation subjective et très incertaine : inconnue.",
+      "last_updated": "2026-12-05",
+      "history": [
+        {
+          "date": "2026-01-01",
+          "percent": 17,
+          "reason": "Point de départ au 1er janvier 2026, reconstitué lors du backfill du 5 décembre 2026 à partir des jalons datés."
+        }
+      ]
+    },
+    {
+      "id": "p-vs-np",
+      "name": "P vs NP résolu",
+      "domain": "maths-info",
+      "category": "fou",
+      "description": "Démontrer si tout problème dont la solution se vérifie vite peut aussi se résoudre vite (problème du millénaire).",
+      "progress_mode": "milestones",
+      "progress_percent": 10,
+      "status": "lointain",
+      "milestones": [
+        {
+          "label": "Formulation du problème (Cook, théorème de Cook-Levin)",
+          "done": true,
+          "weight": 1,
+          "date": "1971-05",
+          "source": "https://dl.acm.org/doi/10.1145/800157.805047"
+        },
+        {
+          "label": "Identification des grandes barrières (relativisation, preuves naturelles, algébrisation)",
+          "done": true,
+          "weight": 1,
+          "date": "1997-08",
+          "source": "https://doi.org/10.1006/jcss.1997.1494"
+        },
+        {
+          "label": "Borne inférieure de circuits superlinéaire pour un problème explicite",
+          "done": false,
+          "weight": 4
+        },
+        {
+          "label": "Preuve de P ≠ NP (ou P = NP) acceptée",
+          "done": false,
+          "weight": 14,
+          "source": "https://www.claymath.org/millennium-problems/"
+        }
+      ],
+      "justification": "On sait surtout pourquoi les techniques connues ne suffisent pas. La réfutation revendiquée de l'ETH (octobre 2026) ne tranche pas P vs NP.",
+      "eta_estimate": "Estimation subjective : inconnue.",
+      "last_updated": "2026-12-05",
+      "history": [
+        {
+          "date": "2026-01-01",
+          "percent": 10,
+          "reason": "Point de départ au 1er janvier 2026, reconstitué lors du backfill du 5 décembre 2026 à partir des jalons datés."
+        }
+      ]
+    },
+    {
+      "id": "riemann",
+      "name": "Hypothèse de Riemann",
+      "domain": "maths-info",
+      "category": "ambitieux",
+      "description": "Démontrer que tous les zéros non triviaux de la fonction zêta de Riemann ont une partie réelle égale à 1/2 (problème du millénaire).",
+      "progress_mode": "milestones",
+      "progress_percent": 75,
+      "status": "imminent",
+      "milestones": [
+        {
+          "label": "Énoncé de l'hypothèse (Riemann)",
+          "done": true,
+          "weight": 1,
+          "date": "1859",
+          "source": "https://en.wikipedia.org/wiki/Riemann_hypothesis"
+        },
+        {
+          "label": "Plus de 40 % des zéros prouvés sur la droite critique (Conrey)",
+          "done": true,
+          "weight": 1,
+          "date": "1989",
+          "source": "https://doi.org/10.1515/crll.1989.399.1"
+        },
+        {
+          "label": "Les 10¹³ premiers zéros vérifiés numériquement",
+          "done": true,
+          "weight": 1,
+          "date": "2004",
+          "source": "https://en.wikipedia.org/wiki/Riemann_hypothesis"
+        },
+        {
+          "label": "Preuve complète annoncée et certifiée dans Lean par des vérificateurs indépendants",
+          "done": true,
+          "weight": 6,
+          "date": "2026-11-21",
+          "source": "https://alpo.ge/remark.pdf"
+        },
+        {
+          "label": "Preuve lisible et comprise par les mathématiciens",
+          "done": false,
+          "weight": 2
+        },
+        {
+          "label": "Publication revue par les pairs et prix du Clay attribué",
+          "done": false,
+          "weight": 1,
+          "source": "https://www.claymath.org/news/millennium-prize-problems-update/"
+        }
+      ],
+      "justification": "La preuve de Levent Alpöge, écrite avec Claude, a été certifiée dans Lean le 21 novembre 2026. La Lean FRO et la Mathlib Initiative se disent pleinement confiantes qu'elle est correcte. Il manque une version lisible par un humain, la relecture par les pairs et la décision du Clay Institute, qui prévoit un chemin « ardu ».",
+      "eta_estimate": "Estimation subjective : compréhension humaine et reconnaissance officielle dans les prochaines années.",
+      "last_updated": "2026-12-05",
+      "history": [
+        {
+          "date": "2026-01-01",
+          "percent": 25,
+          "reason": "Point de départ au 1er janvier 2026, reconstitué lors du backfill du 5 décembre 2026 à partir des jalons datés."
+        },
+        {
+          "date": "2026-11-21",
+          "percent": 75,
+          "reason": "Jalon atteint : Preuve complète annoncée et certifiée dans Lean par des vérificateurs indépendants.",
+          "advance_id": "2026-11-20-hypothese-riemann-preuve-verifiee-lean"
+        }
+      ]
+    },
+    {
+      "id": "millenaire-restants",
+      "name": "Les 6 problèmes du millénaire restants",
+      "domain": "maths-info",
+      "category": "fou",
+      "description": "Résoudre les six problèmes du millénaire encore ouverts après la conjecture de Poincaré (2003) : P vs NP, Riemann, Navier–Stokes, Yang–Mills, Hodge, Birch et Swinnerton-Dyer.",
+      "progress_mode": "metric",
+      "metric": {
+        "current_value": 1,
+        "target_value": 6,
+        "unit": "problèmes résolus",
+        "source": "https://www.claymath.org/millennium-problems/",
+        "formula": "n résolus (statut confirmé) / 6",
+        "extra": "Riemann confirmé par vérification formelle (novembre 2026) ; Navier–Stokes revendiqué (septembre 2026) ; aucun prix attribué par le Clay Institute."
+      },
+      "progress_percent": 17,
+      "status": "en-progres",
+      "milestones": [
+        {
+          "label": "Conjecture de Poincaré démontrée (le 7e problème, hors de cette jauge)",
+          "done": true,
+          "weight": 1,
+          "date": "2003",
+          "source": "https://www.claymath.org/millennium-problems/"
+        },
+        {
+          "label": "Riemann : preuve certifiée dans Lean",
+          "done": true,
+          "weight": 1,
+          "date": "2026-11-21",
+          "source": "https://alpo.ge/remark.pdf"
+        },
+        {
+          "label": "Navier–Stokes : solution revendiquée (pas encore vérifiée)",
+          "done": true,
+          "weight": 1,
+          "date": "2026-09-08",
+          "source": "https://openai.com/index/navier-stokes-solution/"
+        }
+      ],
+      "justification": "Jauge = nombre de problèmes dont la solution est confirmée dans notre base (vérification indépendante), divisé par 6. Riemann compte depuis sa certification dans Lean (novembre 2026), même si le Clay Institute ne s'est pas prononcé ; Navier–Stokes ne compte pas tant que la revendication n'est pas vérifiée.",
+      "eta_estimate": "Estimation subjective : inconnue pour les quatre autres.",
+      "last_updated": "2026-12-05",
+      "history": [
+        {
+          "date": "2026-01-01",
+          "percent": 0,
+          "reason": "Point de départ au 1er janvier 2026, reconstitué lors du backfill du 5 décembre 2026 à partir des jalons datés."
+        },
+        {
+          "date": "2026-11-21",
+          "percent": 17,
+          "reason": "Jalon atteint : Riemann : preuve certifiée dans Lean.",
+          "advance_id": "2026-11-20-hypothese-riemann-preuve-verifiee-lean"
+        }
+      ]
+    },
+    {
+      "id": "eth-statut",
+      "name": "Statut de l'hypothèse du temps exponentiel (ETH) tranché",
+      "domain": "maths-info",
+      "category": "realiste",
+      "description": "Savoir si 3-SAT exige vraiment un temps exponentiel : l'ETH sert de fondation à une grande partie de la complexité « fine ».",
+      "progress_mode": "milestones",
+      "progress_percent": 40,
+      "status": "imminent",
+      "milestones": [
+        {
+          "label": "Formulation de l'ETH (Impagliazzo et Paturi)",
+          "done": true,
+          "weight": 1,
+          "date": "1999",
+          "source": "https://doi.org/10.1006/jcss.2000.1727"
+        },
+        {
+          "label": "Réfutation revendiquée avec preuve Lean (OpenAI)",
+          "done": true,
+          "weight": 3,
+          "date": "2026-10-26",
+          "source": "https://openai.com/index/building-scientific-understanding-with-academic-communities/"
+        },
+        {
+          "label": "Vérification par le groupe Impagliazzo, Paturi et Williams",
+          "done": false,
+          "weight": 4
+        },
+        {
+          "label": "Publication revue par les pairs",
+          "done": false,
+          "weight": 2
+        }
+      ],
+      "justification": "Une réfutation est revendiquée depuis le 26 octobre 2026, avec une preuve vérifiée dans Lean. Le groupe chargé de l'examiner n'a pas encore conclu : la jauge passera à 80 % s'il confirme.",
+      "eta_estimate": "Estimation subjective : verdict probable en 2027.",
+      "last_updated": "2026-12-05",
+      "history": [
+        {
+          "date": "2026-01-01",
+          "percent": 10,
+          "reason": "Point de départ au 1er janvier 2026, reconstitué lors du backfill du 5 décembre 2026 à partir des jalons datés."
+        },
+        {
+          "date": "2026-10-26",
+          "percent": 40,
+          "reason": "Jalon atteint : Réfutation revendiquée avec preuve Lean (OpenAI).",
+          "advance_id": "2026-10-26-ia-refute-hypothese-temps-exponentiel"
+        }
+      ]
+    },
+    {
+      "id": "ordinateur-quantique-utile",
+      "name": "Ordinateur quantique tolérant aux fautes et utile",
+      "domain": "quantique",
+      "category": "ambitieux",
+      "description": "Une machine quantique à correction d'erreurs qui exécute un calcul utile hors de portée des supercalculateurs.",
+      "progress_mode": "milestones",
+      "progress_percent": 20,
+      "status": "en-progres",
+      "milestones": [
+        {
+          "label": "Correction d'erreurs sous le seuil : les erreurs baissent quand le code grandit (Google Willow)",
+          "done": true,
+          "weight": 1,
+          "date": "2024-12-09",
+          "source": "https://www.nature.com/articles/s41586-024-08449-y"
+        },
+        {
+          "label": "États magiques à 99,99 % de fidélité par culture (Google)",
+          "done": true,
+          "weight": 1,
+          "date": "2026-10-15",
+          "source": "https://www.science.org/doi/10.1126/science.aee7961"
+        },
+        {
+          "label": "Une centaine de qubits logiques avec un taux d'erreur ≤ 10⁻⁶",
+          "done": false,
+          "weight": 3
+        },
+        {
+          "label": "Calcul utile, corrigé des erreurs, hors de portée classique",
+          "done": false,
+          "weight": 5
+        }
+      ],
+      "justification": "Les briques de base (correction sous le seuil, états magiques fiables) sont démontrées à petite échelle. Il manque l'échelle : des centaines de qubits logiques très fiables, puis un calcul utile.",
+      "eta_estimate": "Estimation subjective : début des années 2030.",
+      "last_updated": "2026-12-05",
+      "history": [
+        {
+          "date": "2026-01-01",
+          "percent": 10,
+          "reason": "Point de départ au 1er janvier 2026, reconstitué lors du backfill du 5 décembre 2026 à partir des jalons datés."
+        },
+        {
+          "date": "2026-10-15",
+          "percent": 20,
+          "reason": "Jalon atteint : États magiques à 99,99 % de fidélité par culture (Google).",
+          "advance_id": "2026-10-15-google-culture-etats-magiques"
+        }
+      ]
+    },
+    {
+      "id": "rsa-2048-casse",
+      "name": "RSA-2048 cassé en pratique",
+      "domain": "crypto-securite",
+      "category": "ambitieux",
+      "description": "Factoriser réellement une clé RSA de 2048 bits, par n'importe quel moyen.",
+      "progress_mode": "milestones",
+      "progress_percent": 20,
+      "status": "lointain",
+      "milestones": [
+        {
+          "label": "Algorithme de Shor : un ordinateur quantique pourrait factoriser efficacement",
+          "done": true,
+          "weight": 1,
+          "date": "1994-11",
+          "source": "https://doi.org/10.1109/SFCS.1994.365700"
+        },
+        {
+          "label": "Record de factorisation classique : RSA-250 (829 bits)",
+          "done": true,
+          "weight": 1,
+          "date": "2020-02",
+          "source": "https://en.wikipedia.org/wiki/RSA_Factoring_Challenge"
+        },
+        {
+          "label": "Estimation : moins d'un million de qubits bruités suffiraient (Gidney)",
+          "done": true,
+          "weight": 1,
+          "date": "2025-05",
+          "source": "https://arxiv.org/abs/2505.15917"
+        },
+        {
+          "label": "Architecture revendiquée sous 100 000 qubits (Pinnacle)",
+          "done": true,
+          "weight": 1,
+          "date": "2026-02-12",
+          "source": "https://arxiv.org/abs/2602.11457"
+        },
+        {
+          "label": "Factorisation quantique d'un nombre d'au moins 1 024 bits",
+          "done": false,
+          "weight": 6
+        },
+        {
+          "label": "RSA-2048 factorisé",
+          "done": false,
+          "weight": 10
+        }
+      ],
+      "justification": "Les estimations de ressources nécessaires ont chuté (de 20 millions de qubits en 2019 à moins de 100 000 revendiqués en 2026), mais aucune machine n'approche ces tailles et le record de factorisation classique reste à 829 bits.",
+      "eta_estimate": "Estimation subjective : pas avant le milieu des années 2030.",
+      "last_updated": "2026-12-05",
+      "history": [
+        {
+          "date": "2026-01-01",
+          "percent": 15,
+          "reason": "Point de départ au 1er janvier 2026, reconstitué lors du backfill du 5 décembre 2026 à partir des jalons datés."
+        },
+        {
+          "date": "2026-02-12",
+          "percent": 20,
+          "reason": "Jalon atteint : Architecture revendiquée sous 100 000 qubits (Pinnacle).",
+          "advance_id": "2026-02-12-pinnacle-rsa-2048-100000-qubits"
+        }
+      ]
+    },
+    {
+      "id": "migration-post-quantique",
+      "name": "Migration mondiale vers la cryptographie post-quantique",
+      "domain": "crypto-securite",
+      "category": "realiste",
+      "description": "Remplacer partout RSA et les courbes elliptiques par des algorithmes résistants aux ordinateurs quantiques.",
+      "progress_mode": "milestones",
+      "progress_percent": 33,
+      "status": "en-progres",
+      "milestones": [
+        {
+          "label": "Messagerie grand public en post-quantique (iMessage PQ3)",
+          "done": true,
+          "weight": 1,
+          "date": "2024-02-21",
+          "source": "https://security.apple.com/blog/imessage-pq3/"
+        },
+        {
+          "label": "Le NIST publie les trois premières normes post-quantiques (FIPS 203, 204, 205)",
+          "done": true,
+          "weight": 1,
+          "date": "2024-08-13",
+          "source": "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards"
+        },
+        {
+          "label": "Échange de clés post-quantique hybride activé par défaut dans les grands navigateurs",
+          "done": true,
+          "weight": 1,
+          "date": "2024",
+          "source": "https://blog.cloudflare.com/pq-2024/"
+        },
+        {
+          "label": "Le NIST publie un calendrier de retrait de RSA et ECC (2030-2035)",
+          "done": true,
+          "weight": 1,
+          "date": "2024-11",
+          "source": "https://csrc.nist.gov/pubs/ir/8547/ipd"
+        },
+        {
+          "label": "Majorité du trafic web protégée en post-quantique",
+          "done": false,
+          "weight": 2
+        },
+        {
+          "label": "RSA et ECC dépréciés dans les normes fédérales américaines (2030)",
+          "done": false,
+          "weight": 2
+        },
+        {
+          "label": "Migration achevée (retrait prévu en 2035)",
+          "done": false,
+          "weight": 4
+        }
+      ],
+      "justification": "Les normes existent et le web a commencé à migrer pour l'échange de clés, mais les signatures, les certificats et les systèmes industriels restent largement à convertir.",
+      "eta_estimate": "Estimation subjective : 2035 pour l'essentiel, au plus tôt.",
+      "last_updated": "2026-12-05",
+      "history": [
+        {
+          "date": "2026-01-01",
+          "percent": 33,
+          "reason": "Point de départ au 1er janvier 2026, reconstitué lors du backfill du 5 décembre 2026 à partir des jalons datés."
+        }
+      ]
+    },
+    {
+      "id": "matiere-noire",
+      "name": "Nature de la matière noire identifiée",
+      "domain": "physique",
+      "category": "ambitieux",
+      "description": "Savoir de quoi est faite la matière invisible qui représente environ 85 % de la matière de l'Univers.",
+      "progress_mode": "milestones",
+      "progress_percent": 18,
+      "status": "lointain",
+      "milestones": [
+        {
+          "label": "Preuve directe par l'amas de la Balle (séparation masse/gaz)",
+          "done": true,
+          "weight": 1,
+          "date": "2006-08",
+          "source": "https://arxiv.org/abs/astro-ph/0608407"
+        },
+        {
+          "label": "Quantité mesurée avec précision par le satellite Planck",
+          "done": true,
+          "weight": 1,
+          "date": "2018-07",
+          "source": "https://arxiv.org/abs/1807.06209"
+        },
+        {
+          "label": "Détecteurs directs à plusieurs tonnes atteignant les limites record (LZ)",
+          "done": true,
+          "weight": 1,
+          "date": "2024-08",
+          "source": "https://arxiv.org/abs/2410.17036"
+        },
+        {
+          "label": "Signal de détection directe ou indirecte confirmé par deux expériences",
+          "done": false,
+          "weight": 6
+        },
+        {
+          "label": "Particule ou mécanisme identifié",
+          "done": false,
+          "weight": 8
+        }
+      ],
+      "justification": "On mesure très bien la quantité de matière noire, mais aucune expérience ne l'a détectée. Les détecteurs approchent le « brouillard » des neutrinos solaires, qui limitera la recherche de particules lourdes.",
+      "eta_estimate": "Estimation subjective : inconnue.",
+      "last_updated": "2026-12-05",
+      "history": [
+        {
+          "date": "2026-01-01",
+          "percent": 18,
+          "reason": "Point de départ au 1er janvier 2026, reconstitué lors du backfill du 5 décembre 2026 à partir des jalons datés."
+        }
+      ]
+    },
+    {
+      "id": "gravite-quantique",
+      "name": "Gravité quantique confirmée expérimentalement",
+      "domain": "physique",
+      "category": "fou",
+      "description": "Observer un effet qui exige que la gravité soit quantique.",
+      "progress_mode": "milestones",
+      "progress_percent": 14,
+      "status": "speculatif",
+      "milestones": [
+        {
+          "label": "Interférence quantique de neutrons dans le champ de gravité terrestre (COW)",
+          "done": true,
+          "weight": 1,
+          "date": "1975-06",
+          "source": "https://doi.org/10.1103/PhysRevLett.34.1472"
+        },
+        {
+          "label": "Première détection d'ondes gravitationnelles (LIGO)",
+          "done": true,
+          "weight": 1,
+          "date": "2016-02-11",
+          "source": "https://doi.org/10.1103/PhysRevLett.116.061102"
+        },
+        {
+          "label": "Gravité mesurée entre masses millimétriques",
+          "done": true,
+          "weight": 1,
+          "date": "2021-03-10",
+          "source": "https://www.nature.com/articles/s41586-021-03250-7"
+        },
+        {
+          "label": "Intrication induite par la gravité entre deux masses",
+          "done": false,
+          "weight": 6,
+          "source": "https://doi.org/10.1103/PhysRevLett.119.240401"
+        },
+        {
+          "label": "Prédiction propre à une théorie de gravité quantique confirmée",
+          "done": false,
+          "weight": 12
+        }
+      ],
+      "justification": "Les expériences testent la gravité à des échelles de plus en plus petites, mais l'intrication par la gravité, proposée en 2017, reste hors de portée de plusieurs ordres de grandeur.",
+      "eta_estimate": "Estimation subjective : pas avant les années 2040.",
+      "last_updated": "2026-12-05",
+      "history": [
+        {
+          "date": "2026-01-01",
+          "percent": 14,
+          "reason": "Point de départ au 1er janvier 2026, reconstitué lors du backfill du 5 décembre 2026 à partir des jalons datés."
+        }
+      ]
+    },
+    {
+      "id": "theorie-du-tout",
+      "name": "Théorie du tout",
+      "domain": "physique",
+      "category": "fou",
+      "description": "Une théorie unique et confirmée qui décrit toutes les forces et particules, gravité comprise.",
+      "progress_mode": "milestones",
+      "progress_percent": 10,
+      "status": "speculatif",
+      "milestones": [
+        {
+          "label": "Unification électrofaible confirmée (bosons W et Z)",
+          "done": true,
+          "weight": 1,
+          "date": "1983",
+          "source": "https://www.nobelprize.org/prizes/physics/1984/summary/"
+        },
+        {
+          "label": "Modèle standard complété par la découverte du boson de Higgs",
+          "done": true,
+          "weight": 1,
+          "date": "2012-07-04",
+          "source": "https://home.cern/science/physics/higgs-boson"
+        },
+        {
+          "label": "Indice expérimental de grande unification (désintégration du proton)",
+          "done": false,
+          "weight": 4
+        },
+        {
+          "label": "Gravité quantique confirmée",
+          "done": false,
+          "weight": 6
+        },
+        {
+          "label": "Théorie unifiée testée et confirmée",
+          "done": false,
+          "weight": 8
+        }
+      ],
+      "justification": "Le modèle standard est complet et confirmé, mais il laisse de côté la gravité, la matière noire et l'énergie noire. Aucune théorie candidate n'a de prédiction testée.",
+      "eta_estimate": "Estimation subjective : inconnue.",
+      "last_updated": "2026-12-05",
+      "history": [
+        {
+          "date": "2026-01-01",
+          "percent": 10,
+          "reason": "Point de départ au 1er janvier 2026, reconstitué lors du backfill du 5 décembre 2026 à partir des jalons datés."
+        }
+      ]
+    },
+    {
+      "id": "fusion-gain-centrale",
+      "name": "Fusion avec gain net à l'échelle d'une centrale",
+      "domain": "energie",
+      "category": "ambitieux",
+      "description": "Une installation de fusion produit nettement plus d'énergie qu'elle n'en consomme au total, à une échelle utile.",
+      "progress_mode": "milestones",
+      "progress_percent": 20,
+      "status": "en-progres",
+      "milestones": [
+        {
+          "label": "Ignition au NIF : plus d'énergie de fusion que d'énergie laser déposée",
+          "done": true,
+          "weight": 1,
+          "date": "2022-12-05",
+          "source": "https://en.wikipedia.org/wiki/National_Ignition_Facility"
+        },
+        {
+          "label": "Record d'énergie de fusion soutenue dans un tokamak (JET, 69 MJ)",
+          "done": true,
+          "weight": 1,
+          "date": "2023-10",
+          "source": "https://en.wikipedia.org/wiki/Joint_European_Torus"
+        },
+        {
+          "label": "Record du NIF : 8,6 MJ produits, gain de cible ≈ 4,1",
+          "done": true,
+          "weight": 1,
+          "date": "2025-04",
+          "source": "https://en.wikipedia.org/wiki/National_Ignition_Facility"
+        },
+        {
+          "label": "Gain Q > 1 en confinement magnétique (objectif de SPARC)",
+          "done": false,
+          "weight": 3
+        },
+        {
+          "label": "Gain net en énergie à la prise (« wall-plug »)",
+          "done": false,
+          "weight": 4
+        },
+        {
+          "label": "Gain Q ≥ 10 à l'échelle d'une centrale",
+          "done": false,
+          "weight": 5
+        }
+      ],
+      "justification": "Le gain scientifique est atteint au NIF, mais l'installation consomme environ cent fois plus d'électricité que ce qu'elle produit. SPARC (Commonwealth Fusion Systems) vise Q > 1 en 2027.",
+      "eta_estimate": "Estimation subjective : années 2030.",
+      "last_updated": "2026-12-05",
+      "history": [
+        {
+          "date": "2026-01-01",
+          "percent": 20,
+          "reason": "Point de départ au 1er janvier 2026, reconstitué lors du backfill du 5 décembre 2026 à partir des jalons datés."
+        }
+      ]
+    },
+    {
+      "id": "fusion-reseau",
+      "name": "Première centrale à fusion raccordée au réseau",
+      "domain": "energie",
+      "category": "ambitieux",
+      "description": "De l'électricité produite par fusion injectée sur un réseau électrique.",
+      "progress_mode": "milestones",
+      "progress_percent": 17,
+      "status": "en-progres",
+      "milestones": [
+        {
+          "label": "Début de construction d'une première centrale commerciale (Helion, Orion)",
+          "done": true,
+          "weight": 1,
+          "date": "2025-07",
+          "source": "https://en.wikipedia.org/wiki/Helion_Energy"
+        },
+        {
+          "label": "Combustible deutérium-tritium dans une machine privée (Helion Polaris)",
+          "done": true,
+          "weight": 1,
+          "date": "2026-02",
+          "source": "https://www.ans.org/news/2026-02-18/article-7765/fusion-roundup-helion-sets-temperature-record-inertia-raises-450m/"
+        },
+        {
+          "label": "Première électricité produite par fusion, même en petite quantité",
+          "done": false,
+          "weight": 4
+        },
+        {
+          "label": "Électricité injectée sur un réseau",
+          "done": false,
+          "weight": 6
+        }
+      ],
+      "justification": "Des entreprises construisent des centrales et ont signé des contrats de vente d'électricité, mais aucune machine n'a encore produit d'électricité de fusion.",
+      "eta_estimate": "Estimation subjective : fin des années 2020 à 2030s selon les promoteurs ; plus tard selon nous.",
+      "last_updated": "2026-12-05",
+      "history": [
+        {
+          "date": "2026-01-01",
+          "percent": 8,
+          "reason": "Point de départ au 1er janvier 2026, reconstitué lors du backfill du 5 décembre 2026 à partir des jalons datés."
+        },
+        {
+          "date": "2026-02-01",
+          "percent": 17,
+          "reason": "Jalon atteint : Combustible deutérium-tritium dans une machine privée (Helion Polaris)."
+        }
+      ]
+    },
+    {
+      "id": "supraconducteur-ambiant",
+      "name": "Supraconducteur à température et pression ambiantes",
+      "domain": "energie",
+      "category": "ambitieux",
+      "description": "Un matériau qui conduit sans perte à température ordinaire, sans être comprimé.",
+      "progress_mode": "milestones",
+      "progress_percent": 25,
+      "status": "lointain",
+      "milestones": [
+        {
+          "label": "Supraconductivité à haute température dans les cuprates",
+          "done": true,
+          "weight": 1,
+          "date": "1986",
+          "source": "https://www.nobelprize.org/prizes/physics/1987/summary/"
+        },
+        {
+          "label": "Record de 133 K à pression ambiante (Hg-1223)",
+          "done": true,
+          "weight": 1,
+          "date": "1993",
+          "source": "https://en.wikipedia.org/wiki/High-temperature_superconductivity"
+        },
+        {
+          "label": "203 K dans l'hydrure de soufre, mais sous très haute pression",
+          "done": true,
+          "weight": 1,
+          "date": "2015-08-17",
+          "source": "https://www.nature.com/articles/nature14964"
+        },
+        {
+          "label": "151 K à pression ambiante par trempe en pression",
+          "done": true,
+          "weight": 1,
+          "date": "2026-03-09",
+          "source": "https://doi.org/10.1073/pnas.2536178123"
+        },
+        {
+          "label": "Plus de 200 K à pression ambiante",
+          "done": false,
+          "weight": 4
+        },
+        {
+          "label": "Température ambiante (≈ 293 K) à pression ambiante",
+          "done": false,
+          "weight": 8
+        }
+      ],
+      "justification": "Le record à pression ambiante est passé de 133 K à 151 K en 2026, le premier progrès depuis 1993. Il reste environ 140 °C à gagner, et les annonces de supraconducteurs à température ambiante (2020, 2023) ont toutes été réfutées.",
+      "eta_estimate": "Estimation subjective : inconnue.",
+      "last_updated": "2026-12-05",
+      "history": [
+        {
+          "date": "2026-01-01",
+          "percent": 19,
+          "reason": "Point de départ au 1er janvier 2026, reconstitué lors du backfill du 5 décembre 2026 à partir des jalons datés."
+        },
+        {
+          "date": "2026-03-09",
+          "percent": 25,
+          "reason": "Jalon atteint : 151 K à pression ambiante par trempe en pression.",
+          "advance_id": "2026-03-09-supraconductivite-151k-pression-ambiante"
+        }
+      ]
+    },
+    {
+      "id": "electricite-bas-carbone-90",
+      "name": "Électricité mondiale à 90 % bas carbone",
+      "domain": "energie",
+      "category": "ambitieux",
+      "description": "Au moins 90 % de l'électricité mondiale produite par des sources bas carbone (renouvelables et nucléaire).",
+      "progress_mode": "metric",
+      "metric": {
+        "current_value": 42.6,
+        "target_value": 90,
+        "unit": "% de l'électricité mondiale",
+        "source": "https://ember-energy.org/latest-insights/global-electricity-review-2026/",
+        "formula": "part bas carbone / 90 %",
+        "remaining": "≈ 47 points à gagner",
+        "extra": "Données 2025 (Ember, Global Electricity Review 2026) : renouvelables 33,8 %, charbon 33,0 %."
+      },
+      "progress_percent": 47,
+      "status": "en-progres",
+      "milestones": [
+        {
+          "label": "33,5 % d'électricité bas carbone dans le monde",
+          "done": true,
+          "weight": 1,
+          "date": "2015",
+          "source": "https://ember-energy.org/latest-insights/global-electricity-review-2026/"
+        },
+        {
+          "label": "Les renouvelables dépassent le charbon dans la production mondiale",
+          "done": true,
+          "weight": 1,
+          "date": "2025",
+          "source": "https://ember-energy.org/latest-insights/global-electricity-review-2026/"
+        },
+        {
+          "label": "90 % d'électricité bas carbone",
+          "done": false,
+          "weight": 4
+        }
+      ],
+      "justification": "Selon Ember, la part bas carbone a atteint 42,6 % en 2025, et la croissance des sources bas carbone a dépassé celle de la demande. La jauge est la part actuelle divisée par 90 %.",
+      "eta_estimate": "Estimation subjective : après 2050 au rythme actuel (environ +1 point par an).",
+      "last_updated": "2026-12-05",
+      "history": [
+        {
+          "date": "2026-01-01",
+          "percent": 47,
+          "reason": "Point de départ au 1er janvier 2026, reconstitué lors du backfill du 5 décembre 2026 à partir des jalons datés."
+        }
+      ]
+    },
+    {
+      "id": "base-lunaire",
+      "name": "Base lunaire habitée en permanence",
+      "domain": "espace",
+      "category": "ambitieux",
+      "description": "Des humains vivent sur la Lune sans interruption.",
+      "progress_mode": "milestones",
+      "progress_percent": 19,
+      "status": "en-progres",
+      "milestones": [
+        {
+          "label": "Premiers humains sur la Lune (Apollo 11)",
+          "done": true,
+          "weight": 1,
+          "date": "1969-07-20",
+          "source": "https://www.nasa.gov/mission/apollo-11/"
+        },
+        {
+          "label": "Vol test sans équipage autour de la Lune (Artemis I)",
+          "done": true,
+          "weight": 1,
+          "date": "2022-12-11",
+          "source": "https://www.nasa.gov/mission/artemis-i/"
+        },
+        {
+          "label": "Retour d'humains autour de la Lune (Artemis II)",
+          "done": true,
+          "weight": 1,
+          "date": "2026-04-10",
+          "source": "https://www.nasa.gov/mission/artemis-ii/"
+        },
+        {
+          "label": "Retour d'humains à la surface (Artemis III)",
+          "done": false,
+          "weight": 3
+        },
+        {
+          "label": "Premier habitat de surface occupé",
+          "done": false,
+          "weight": 4
+        },
+        {
+          "label": "Présence humaine permanente",
+          "done": false,
+          "weight": 6
+        }
+      ],
+      "justification": "Artemis II a ramené des humains autour de la Lune en avril 2026. L'alunissage dépend d'atterrisseurs commerciaux encore en développement, et aucun habitat de surface n'est construit.",
+      "eta_estimate": "Estimation subjective : présence permanente pas avant les années 2040.",
+      "last_updated": "2026-12-05",
+      "history": [
+        {
+          "date": "2026-01-01",
+          "percent": 12,
+          "reason": "Point de départ au 1er janvier 2026, reconstitué lors du backfill du 5 décembre 2026 à partir des jalons datés."
+        },
+        {
+          "date": "2026-04-10",
+          "percent": 19,
+          "reason": "Jalon atteint : Retour d'humains autour de la Lune (Artemis II).",
+          "advance_id": "2026-04-10-artemis-ii-retour-humains-autour-lune"
+        }
+      ]
+    },
+    {
+      "id": "humains-mars",
+      "name": "Premiers humains sur Mars",
+      "domain": "espace",
+      "category": "ambitieux",
+      "description": "Un équipage se pose sur Mars.",
+      "progress_mode": "milestones",
+      "progress_percent": 19,
+      "status": "lointain",
+      "milestones": [
+        {
+          "label": "Premier atterrissage réussi sur Mars (Viking 1)",
+          "done": true,
+          "weight": 1,
+          "date": "1976-07-20",
+          "source": "https://en.wikipedia.org/wiki/Viking_1"
+        },
+        {
+          "label": "Production d'oxygène sur Mars (MOXIE, Perseverance)",
+          "done": true,
+          "weight": 1,
+          "date": "2021-04-20",
+          "source": "https://en.wikipedia.org/wiki/MOXIE"
+        },
+        {
+          "label": "Retour d'humains au-delà de l'orbite basse (Artemis II)",
+          "done": true,
+          "weight": 1,
+          "date": "2026-04-10",
+          "source": "https://www.nasa.gov/mission/artemis-ii/"
+        },
+        {
+          "label": "Vaisseau sans équipage capable d'emmener des humains posé sur Mars",
+          "done": false,
+          "weight": 3
+        },
+        {
+          "label": "Équipage posé sur Mars",
+          "done": false,
+          "weight": 10
+        }
+      ],
+      "justification": "Aucun vaisseau habitable n'a encore volé vers Mars ; SpaceX a renoncé à la fenêtre de tir de 2026, et la suivante s'ouvre fin 2028.",
+      "eta_estimate": "Estimation subjective : années 2030 au plus tôt.",
+      "last_updated": "2026-12-05",
+      "history": [
+        {
+          "date": "2026-01-01",
+          "percent": 12,
+          "reason": "Point de départ au 1er janvier 2026, reconstitué lors du backfill du 5 décembre 2026 à partir des jalons datés."
+        },
+        {
+          "date": "2026-04-10",
+          "percent": 19,
+          "reason": "Jalon atteint : Retour d'humains au-delà de l'orbite basse (Artemis II).",
+          "advance_id": "2026-04-10-artemis-ii-retour-humains-autour-lune"
+        }
+      ]
+    },
+    {
+      "id": "colonie-mars",
+      "name": "Colonie autosuffisante sur Mars",
+      "domain": "espace",
+      "category": "fou",
+      "description": "Une colonie martienne qui survit sans ravitaillement depuis la Terre.",
+      "progress_mode": "milestones",
+      "progress_percent": 5,
+      "status": "speculatif",
+      "milestones": [
+        {
+          "label": "Production d'oxygène sur Mars (MOXIE)",
+          "done": true,
+          "weight": 1,
+          "date": "2021-04-20",
+          "source": "https://en.wikipedia.org/wiki/MOXIE"
+        },
+        {
+          "label": "Premiers humains sur Mars",
+          "done": false,
+          "weight": 3
+        },
+        {
+          "label": "Base martienne occupée en permanence",
+          "done": false,
+          "weight": 4
+        },
+        {
+          "label": "Nourriture et carburant produits sur place à grande échelle",
+          "done": false,
+          "weight": 4
+        },
+        {
+          "label": "Autosuffisance",
+          "done": false,
+          "weight": 8
+        }
+      ],
+      "justification": "Seule une démonstration de production d'oxygène existe. L'autosuffisance demanderait une industrie complète sur place.",
+      "eta_estimate": "Estimation subjective : pas avant la fin du siècle.",
+      "last_updated": "2026-12-05",
+      "history": [
+        {
+          "date": "2026-01-01",
+          "percent": 5,
+          "reason": "Point de départ au 1er janvier 2026, reconstitué lors du backfill du 5 décembre 2026 à partir des jalons datés."
+        }
+      ]
+    },
+    {
+      "id": "sonde-interstellaire",
+      "name": "Sonde interstellaire lancée",
+      "domain": "espace",
+      "category": "ambitieux",
+      "description": "Lancer une sonde conçue pour explorer le milieu interstellaire, bien plus vite que les Voyager.",
+      "progress_mode": "milestones",
+      "progress_percent": 25,
+      "status": "lointain",
+      "milestones": [
+        {
+          "label": "Voyager 1 franchit l'héliopause (sonde non conçue pour cela)",
+          "done": true,
+          "weight": 1,
+          "date": "2012-08-25",
+          "source": "https://en.wikipedia.org/wiki/Voyager_1"
+        },
+        {
+          "label": "Lancement de Breakthrough Starshot (voiles laser vers Alpha du Centaure)",
+          "done": true,
+          "weight": 1,
+          "date": "2016-04-12",
+          "source": "https://breakthroughinitiatives.org/initiative/3"
+        },
+        {
+          "label": "Étude de mission « Interstellar Probe » remise à la NASA",
+          "done": true,
+          "weight": 1,
+          "date": "2021",
+          "source": "https://interstellarprobe.jhuapl.edu/"
+        },
+        {
+          "label": "Mission interstellaire approuvée et financée",
+          "done": false,
+          "weight": 3
+        },
+        {
+          "label": "Lancement",
+          "done": false,
+          "weight": 6
+        }
+      ],
+      "justification": "Les Voyager sont dans l'espace interstellaire par accident. Une mission dédiée a été étudiée mais n'est ni approuvée ni financée.",
+      "eta_estimate": "Estimation subjective : pas avant le milieu des années 2030.",
+      "last_updated": "2026-12-05",
+      "history": [
+        {
+          "date": "2026-01-01",
+          "percent": 25,
+          "reason": "Point de départ au 1er janvier 2026, reconstitué lors du backfill du 5 décembre 2026 à partir des jalons datés."
+        }
+      ]
+    },
+    {
+      "id": "biosignature",
+      "name": "Biosignature extraterrestre confirmée",
+      "domain": "espace",
+      "category": "ambitieux",
+      "description": "Une trace de vie hors de la Terre détectée et confirmée par des mesures indépendantes.",
+      "progress_mode": "milestones",
+      "progress_percent": 29,
+      "status": "en-progres",
+      "milestones": [
+        {
+          "label": "Première exoplanète autour d'une étoile comme le Soleil",
+          "done": true,
+          "weight": 1,
+          "date": "1995-10-06",
+          "source": "https://www.nobelprize.org/prizes/physics/2019/summary/"
+        },
+        {
+          "label": "Lancement du télescope spatial James-Webb",
+          "done": true,
+          "weight": 1,
+          "date": "2021-12-25",
+          "source": "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope"
+        },
+        {
+          "label": "Signal candidat dans l'atmosphère de K2-18 b (contesté)",
+          "done": true,
+          "weight": 1,
+          "date": "2025-04",
+          "source": "https://en.wikipedia.org/wiki/K2-18b"
+        },
+        {
+          "label": "« Biosignature potentielle » dans une roche martienne (Perseverance)",
+          "done": true,
+          "weight": 1,
+          "date": "2025-09-10",
+          "source": "https://www.nasa.gov/news-release/nasa-says-mars-rover-discovered-potential-biosignature-last-year/"
+        },
+        {
+          "label": "Biosignature confirmée par des mesures indépendantes",
+          "done": false,
+          "weight": 10
+        }
+      ],
+      "justification": "Des candidats existent (K2-18 b, roche martienne « Cheyava Falls »), mais ils restent ambigus ou contestés. La confirmation exigerait d'autres instruments ou un retour d'échantillons martiens, dont le calendrier est incertain.",
+      "eta_estimate": "Estimation subjective : années 2030-2040.",
+      "last_updated": "2026-12-05",
+      "history": [
+        {
+          "date": "2026-01-01",
+          "percent": 29,
+          "reason": "Point de départ au 1er janvier 2026, reconstitué lors du backfill du 5 décembre 2026 à partir des jalons datés."
+        }
+      ]
+    },
+    {
+      "id": "premier-contact",
+      "name": "Premier contact avec une civilisation extraterrestre",
+      "domain": "espace",
+      "category": "ridicule",
+      "description": "Recevoir un signal artificiel venu d'ailleurs, ou plus.",
+      "progress_mode": "milestones",
+      "progress_percent": 6,
+      "status": "speculatif",
+      "milestones": [
+        {
+          "label": "Première recherche radio de signaux extraterrestres (projet Ozma)",
+          "done": true,
+          "weight": 1,
+          "date": "1960",
+          "source": "https://en.wikipedia.org/wiki/Project_Ozma"
+        },
+        {
+          "label": "Lancement de Breakthrough Listen",
+          "done": true,
+          "weight": 1,
+          "date": "2015-07-20",
+          "source": "https://breakthroughinitiatives.org/initiative/1"
+        },
+        {
+          "label": "Technosignature candidate confirmée",
+          "done": false,
+          "weight": 10
+        },
+        {
+          "label": "Contact",
+          "done": false,
+          "weight": 20
+        }
+      ],
+      "justification": "Aucun signal artificiel n'a jamais été confirmé. On le suit pour le plaisir.",
+      "eta_estimate": "Estimation subjective : inconnue.",
+      "last_updated": "2026-12-05",
+      "history": [
+        {
+          "date": "2026-01-01",
+          "percent": 6,
+          "reason": "Point de départ au 1er janvier 2026, reconstitué lors du backfill du 5 décembre 2026 à partir des jalons datés."
+        }
+      ]
+    },
+    {
+      "id": "plus-vite-que-lumiere",
+      "name": "Voyage plus rapide que la lumière",
+      "domain": "espace",
+      "category": "ridicule",
+      "description": "Voyager plus vite que la lumière, par exemple en déformant l'espace-temps.",
+      "progress_mode": "milestones",
+      "progress_percent": 4,
+      "status": "speculatif",
+      "milestones": [
+        {
+          "label": "Métrique d'Alcubierre : une « bulle de distorsion » compatible avec la relativité générale",
+          "done": true,
+          "weight": 1,
+          "date": "1994",
+          "source": "https://arxiv.org/abs/gr-qc/0009013"
+        },
+        {
+          "label": "Solutions de distorsion sans énergie négative proposées (Lentz)",
+          "done": true,
+          "weight": 1,
+          "date": "2021",
+          "source": "https://arxiv.org/abs/2006.07125"
+        },
+        {
+          "label": "Preuve expérimentale d'une manipulation de l'espace-temps utilisable",
+          "done": false,
+          "weight": 20
+        },
+        {
+          "label": "Voyage plus rapide que la lumière",
+          "done": false,
+          "weight": 30
+        }
+      ],
+      "justification": "Les solutions théoriques demandent des quantités d'énergie irréalistes ou de la matière exotique dont l'existence n'est pas établie.",
+      "eta_estimate": "Estimation subjective : peut-être jamais.",
+      "last_updated": "2026-12-05",
+      "history": [
+        {
+          "date": "2026-01-01",
+          "percent": 4,
+          "reason": "Point de départ au 1er janvier 2026, reconstitué lors du backfill du 5 décembre 2026 à partir des jalons datés."
+        }
+      ]
+    },
+    {
+      "id": "bci-grand-public",
+      "name": "Interface cerveau-machine haut débit grand public",
+      "domain": "neuro",
+      "category": "ambitieux",
+      "description": "Une interface cerveau-machine à haut débit vendue au grand public, pas seulement en essai clinique.",
+      "progress_mode": "milestones",
+      "progress_percent": 23,
+      "status": "en-progres",
+      "milestones": [
+        {
+          "label": "Un patient paralysé contrôle un curseur par implant cérébral (BrainGate)",
+          "done": true,
+          "weight": 1,
+          "date": "2006-07-13",
+          "source": "https://www.nature.com/articles/nature04970"
+        },
+        {
+          "label": "Neuroprothèse de parole à 62 mots par minute",
+          "done": true,
+          "weight": 1,
+          "date": "2023-08-23",
+          "source": "https://www.nature.com/articles/s41586-023-06377-x"
+        },
+        {
+          "label": "Premier implant Neuralink chez un humain",
+          "done": true,
+          "weight": 1,
+          "date": "2024-01",
+          "source": "https://en.wikipedia.org/wiki/Neuralink"
+        },
+        {
+          "label": "Première autorisation de mise sur le marché d'un implant cérébral à haut débit",
+          "done": false,
+          "weight": 4
+        },
+        {
+          "label": "Produit grand public à haut débit en vente",
+          "done": false,
+          "weight": 6
+        }
+      ],
+      "justification": "Les implants fonctionnent chez quelques dizaines de patients en essai, mais aucun n'est autorisé à la vente, et les interfaces non invasives restent à bas débit.",
+      "eta_estimate": "Estimation subjective : autorisation médicale vers 2030 ; grand public bien plus tard.",
+      "last_updated": "2026-12-05",
+      "history": [
+        {
+          "date": "2026-01-01",
+          "percent": 23,
+          "reason": "Point de départ au 1er janvier 2026, reconstitué lors du backfill du 5 décembre 2026 à partir des jalons datés."
+        }
+      ]
+    },
+    {
+      "id": "connectome-humain",
+      "name": "Connectome humain complet",
+      "domain": "neuro",
+      "category": "fou",
+      "description": "Cartographier toutes les connexions des quelque 86 milliards de neurones d'un cerveau humain.",
+      "progress_mode": "milestones",
+      "progress_percent": 12,
+      "status": "lointain",
+      "milestones": [
+        {
+          "label": "Connectome complet du ver C. elegans (302 neurones)",
+          "done": true,
+          "weight": 1,
+          "date": "1986",
+          "source": "https://doi.org/10.1098/rstb.1986.0056"
+        },
+        {
+          "label": "Un millimètre cube de cortex humain cartographié",
+          "done": true,
+          "weight": 1,
+          "date": "2024-05-10",
+          "source": "https://doi.org/10.1126/science.adk4858"
+        },
+        {
+          "label": "Cerveau entier de la drosophile (FlyWire)",
+          "done": true,
+          "weight": 1,
+          "date": "2024-10-02",
+          "source": "https://www.nature.com/articles/s41586-024-07558-y"
+        },
+        {
+          "label": "Un millimètre cube de cortex de souris, structure et activité (MICrONS)",
+          "done": true,
+          "weight": 1,
+          "date": "2025-04-09",
+          "source": "https://www.nature.com/articles/s41586-025-08790-w"
+        },
+        {
+          "label": "Système nerveux central complet d'un animal adulte, cerveau et moelle (drosophile)",
+          "done": true,
+          "weight": 1,
+          "date": "2026-06-08",
+          "source": "https://www.nature.com/articles/s41586-026-10735-w"
+        },
+        {
+          "label": "Cerveau entier de souris",
+          "done": false,
+          "weight": 10
+        },
+        {
+          "label": "Cerveau humain entier",
+          "done": false,
+          "weight": 25
+        }
+      ],
+      "justification": "On sait cartographier une mouche entière et un millimètre cube de cerveau de mammifère. Le cerveau de souris est environ 500 fois plus gros que le millimètre cube déjà fait, et le cerveau humain environ mille fois plus gros que celui de la souris.",
+      "eta_estimate": "Estimation subjective : souris dans les années 2030 ; humain pas avant 2050.",
+      "last_updated": "2026-12-05",
+      "history": [
+        {
+          "date": "2026-01-01",
+          "percent": 10,
+          "reason": "Point de départ au 1er janvier 2026, reconstitué lors du backfill du 5 décembre 2026 à partir des jalons datés."
+        },
+        {
+          "date": "2026-06-08",
+          "percent": 12,
+          "reason": "Jalon atteint : Système nerveux central complet d'un animal adulte, cerveau et moelle (drosophile).",
+          "advance_id": "2026-06-08-connectome-cerveau-corps-drosophile"
+        }
+      ]
+    },
+    {
+      "id": "telechargement-esprit",
+      "name": "Téléchargement de l'esprit (mind uploading)",
+      "domain": "neuro",
+      "category": "ridicule",
+      "description": "Copier un esprit humain dans un ordinateur et le faire fonctionner.",
+      "progress_mode": "milestones",
+      "progress_percent": 4,
+      "status": "speculatif",
+      "milestones": [
+        {
+          "label": "Connectome complet d'un animal (C. elegans)",
+          "done": true,
+          "weight": 1,
+          "date": "1986",
+          "source": "https://doi.org/10.1098/rstb.1986.0056"
+        },
+        {
+          "label": "Un modèle du cerveau entier de la mouche prédit des comportements",
+          "done": true,
+          "weight": 1,
+          "date": "2024-10-02",
+          "source": "https://www.nature.com/articles/s41586-024-07763-9"
+        },
+        {
+          "label": "Connectome humain complet",
+          "done": false,
+          "weight": 10
+        },
+        {
+          "label": "Émulation fidèle d'un cerveau de mammifère",
+          "done": false,
+          "weight": 10
+        },
+        {
+          "label": "Émulation d'un esprit humain",
+          "done": false,
+          "weight": 30
+        }
+      ],
+      "justification": "Même pour le ver C. elegans, dont on connaît le câblage depuis 1986, aucune simulation ne reproduit tout le comportement. On le suit pour le plaisir.",
+      "eta_estimate": "Estimation subjective : peut-être jamais.",
+      "last_updated": "2026-12-05",
+      "history": [
+        {
+          "date": "2026-01-01",
+          "percent": 4,
+          "reason": "Point de départ au 1er janvier 2026, reconstitué lors du backfill du 5 décembre 2026 à partir des jalons datés."
+        }
+      ]
+    },
+    {
+      "id": "humanoide-domestique",
+      "name": "Robot humanoïde domestique généraliste en vente",
+      "domain": "robotique",
+      "category": "realiste",
+      "description": "Un robot humanoïde capable de faire la plupart des tâches ménagères, vendu aux particuliers et autonome.",
+      "progress_mode": "milestones",
+      "progress_percent": 25,
+      "status": "en-progres",
+      "milestones": [
+        {
+          "label": "Premier humanoïde marchant de façon autonome (ASIMO)",
+          "done": true,
+          "weight": 1,
+          "date": "2000-10",
+          "source": "https://en.wikipedia.org/wiki/ASIMO"
+        },
+        {
+          "label": "Précommandes ouvertes d'un humanoïde domestique (1X NEO, 20 000 $)",
+          "done": true,
+          "weight": 1,
+          "date": "2025-10-27",
+          "source": "https://www.businesswire.com/news/home/20251027434628/en/1X-Launches-NEO-The-Robot-Redefining-Life-at-Home"
+        },
+        {
+          "label": "Ouverture d'une usine d'humanoïdes domestiques (1X, Hayward)",
+          "done": true,
+          "weight": 1,
+          "date": "2026-04-30",
+          "source": "https://www.globenewswire.com/news-release/2026/04/30/3285118/0/en/1X-Opens-NEO-Factory.html"
+        },
+        {
+          "label": "Livraisons vérifiées à des clients particuliers",
+          "done": false,
+          "weight": 2
+        },
+        {
+          "label": "Tâches ménagères courantes réalisées sans téléopération",
+          "done": false,
+          "weight": 4
+        },
+        {
+          "label": "Plus de 100 000 unités vendues",
+          "done": false,
+          "weight": 3
+        }
+      ],
+      "justification": "Un humanoïde domestique est en précommande et son usine a ouvert en avril 2026, mais les livraisons à des clients n'étaient pas vérifiées de façon indépendante lors de notre relevé, et le robot s'appuie encore sur la téléopération pour beaucoup de tâches.",
+      "eta_estimate": "Estimation subjective : un produit réellement autonome vers 2030.",
+      "last_updated": "2026-12-05",
+      "history": [
+        {
+          "date": "2026-01-01",
+          "percent": 17,
+          "reason": "Point de départ au 1er janvier 2026, reconstitué lors du backfill du 5 décembre 2026 à partir des jalons datés."
+        },
+        {
+          "date": "2026-04-30",
+          "percent": 25,
+          "reason": "Jalon atteint : Ouverture d'une usine d'humanoïdes domestiques (1X, Hayward)."
+        }
+      ]
+    },
+    {
+      "id": "conduite-niveau-5",
+      "name": "Conduite autonome de niveau 5",
+      "domain": "robotique",
+      "category": "ambitieux",
+      "description": "Un véhicule qui conduit seul partout et par tous les temps, sans volant ni supervision.",
+      "progress_mode": "milestones",
+      "progress_percent": 25,
+      "status": "en-progres",
+      "milestones": [
+        {
+          "label": "Véhicules autonomes terminent le DARPA Grand Challenge",
+          "done": true,
+          "weight": 1,
+          "date": "2005-10-08",
+          "source": "https://en.wikipedia.org/wiki/DARPA_Grand_Challenge"
+        },
+        {
+          "label": "Service de taxis sans conducteur ouvert au public (Waymo, Phoenix)",
+          "done": true,
+          "weight": 1,
+          "date": "2020-10",
+          "source": "https://en.wikipedia.org/wiki/Waymo"
+        },
+        {
+          "label": "Niveau 4 commercial dans plusieurs grandes villes",
+          "done": true,
+          "weight": 2,
+          "date": "2024",
+          "source": "https://en.wikipedia.org/wiki/Waymo"
+        },
+        {
+          "label": "Niveau 4 sur autoroute et par neige ou forte pluie",
+          "done": false,
+          "weight": 4
+        },
+        {
+          "label": "Niveau 5 (partout, toutes conditions)",
+          "done": false,
+          "weight": 8
+        }
+      ],
+      "justification": "Le niveau 4 fonctionne commercialement dans des zones délimitées et par beau temps. Le niveau 5 suppose de gérer tous les environnements, ce qu'aucun système ne revendique.",
+      "eta_estimate": "Estimation subjective : années 2030 pour un niveau proche du 5.",
+      "last_updated": "2026-12-05",
+      "history": [
+        {
+          "date": "2026-01-01",
+          "percent": 25,
+          "reason": "Point de départ au 1er janvier 2026, reconstitué lors du backfill du 5 décembre 2026 à partir des jalons datés."
+        }
+      ]
+    },
+    {
+      "id": "co2-en-baisse",
+      "name": "CO₂ atmosphérique en baisse durable",
+      "domain": "climat-environnement",
+      "category": "ambitieux",
+      "description": "La concentration de CO₂ dans l'atmosphère baisse plusieurs années de suite.",
+      "progress_mode": "milestones",
+      "progress_percent": 11,
+      "status": "lointain",
+      "milestones": [
+        {
+          "label": "Accord de Paris signé",
+          "done": true,
+          "weight": 1,
+          "date": "2015-12-12",
+          "source": "https://unfccc.int/process-and-meetings/the-paris-agreement"
+        },
+        {
+          "label": "Les renouvelables dépassent le charbon dans la production mondiale d'électricité",
+          "done": true,
+          "weight": 1,
+          "date": "2025",
+          "source": "https://ember-energy.org/latest-insights/global-electricity-review-2026/"
+        },
+        {
+          "label": "Pic des émissions mondiales de CO₂ fossile",
+          "done": false,
+          "weight": 3
+        },
+        {
+          "label": "Hausse annuelle de la concentration sous 1 ppm",
+          "done": false,
+          "weight": 3
+        },
+        {
+          "label": "Première baisse annuelle de la concentration",
+          "done": false,
+          "weight": 4
+        },
+        {
+          "label": "Baisse sur cinq années consécutives",
+          "done": false,
+          "weight": 6,
+          "source": "https://gml.noaa.gov/ccgg/trends/"
+        }
+      ],
+      "justification": "La concentration dépasse 430 ppm et augmente encore d'environ 2,5 ppm par an (NOAA, Met Office). Les émissions fossiles n'ont pas encore clairement atteint leur pic, et une étude de 2026 confirme même l'accélération du réchauffement.",
+      "eta_estimate": "Estimation subjective : pas avant les années 2050.",
+      "last_updated": "2026-12-05",
+      "history": [
+        {
+          "date": "2026-01-01",
+          "percent": 11,
+          "reason": "Point de départ au 1er janvier 2026, reconstitué lors du backfill du 5 décembre 2026 à partir des jalons datés."
+        }
+      ]
+    },
+    {
+      "id": "dac-gigatonne",
+      "name": "Capture directe du CO₂ à la gigatonne par an",
+      "domain": "climat-environnement",
+      "category": "ambitieux",
+      "description": "Retirer de l'air un milliard de tonnes de CO₂ par an par capture directe.",
+      "progress_mode": "milestones",
+      "progress_percent": 10,
+      "status": "lointain",
+      "milestones": [
+        {
+          "label": "Première usine commerciale de capture et stockage (Orca, ≈ 4 000 t/an)",
+          "done": true,
+          "weight": 1,
+          "date": "2021-09",
+          "source": "https://en.wikipedia.org/wiki/Climeworks"
+        },
+        {
+          "label": "Usine de 36 000 t/an de capacité (Mammoth)",
+          "done": true,
+          "weight": 1,
+          "date": "2024-05",
+          "source": "https://en.wikipedia.org/wiki/Climeworks"
+        },
+        {
+          "label": "Usine de 500 000 t/an en service (Stratos)",
+          "done": false,
+          "weight": 2,
+          "source": "https://www.1pointfive.com/projects/stratos"
+        },
+        {
+          "label": "Capacité mondiale de 1 million de tonnes par an",
+          "done": false,
+          "weight": 3
+        },
+        {
+          "label": "Capacité mondiale de 100 millions de tonnes par an",
+          "done": false,
+          "weight": 5
+        },
+        {
+          "label": "Capacité mondiale de 1 milliard de tonnes par an",
+          "done": false,
+          "weight": 8
+        }
+      ],
+      "justification": "La capacité mondiale en service se compte en dizaines de milliers de tonnes, soit environ 30 000 fois moins que l'objectif. La plus grande usine en construction (Stratos) a été retardée à fin 2026.",
+      "eta_estimate": "Estimation subjective : pas avant 2050.",
+      "last_updated": "2026-12-05",
+      "history": [
+        {
+          "date": "2026-01-01",
+          "percent": 10,
+          "reason": "Point de départ au 1er janvier 2026, reconstitué lors du backfill du 5 décembre 2026 à partir des jalons datés."
+        }
+      ]
+    },
+    {
+      "id": "kardashev-1",
+      "name": "Civilisation de type I (Kardashev)",
+      "domain": "civilisation",
+      "category": "fou",
+      "description": "Maîtriser une puissance d'environ 10¹⁶ W, de l'ordre de l'énergie solaire reçue par la Terre.",
+      "progress_mode": "metric",
+      "metric": {
+        "current_value": 0.73,
+        "target_value": 1,
+        "unit": "K (échelle de Sagan)",
+        "source": "https://ourworldindata.org/energy-production-consumption",
+        "formula": "K = (log10(P en watts) − 6) / 10",
+        "remaining": "≈ ×500 en puissance",
+        "extra": "Consommation mondiale d'énergie primaire ≈ 19–20 TW."
+      },
+      "progress_percent": 73,
+      "status": "lointain",
+      "milestones": [
+        {
+          "label": "Échelle proposée par Nikolaï Kardachev",
+          "done": true,
+          "weight": 1,
+          "date": "1964",
+          "source": "https://adsabs.harvard.edu/full/1964SvA.....8..217K"
+        },
+        {
+          "label": "Formule continue de Carl Sagan",
+          "done": true,
+          "weight": 1,
+          "date": "1973",
+          "source": "https://en.wikipedia.org/wiki/Kardashev_scale"
+        },
+        {
+          "label": "K = 1",
+          "done": false,
+          "weight": 10
+        }
+      ],
+      "justification": "L'humanité consomme environ 19 à 20 TW (toutes énergies primaires), soit K ≈ 0,73 sur l'échelle de Sagan. La jauge (K / 1) peut faire croire qu'on est proches : en puissance, il faut encore multiplier par environ 500.",
+      "eta_estimate": "Estimation subjective : plusieurs siècles.",
+      "last_updated": "2026-12-05",
+      "history": [
+        {
+          "date": "2026-01-01",
+          "percent": 73,
+          "reason": "Point de départ au 1er janvier 2026, reconstitué lors du backfill du 5 décembre 2026 à partir des jalons datés."
+        }
+      ]
+    },
+    {
+      "id": "kardashev-2",
+      "name": "Civilisation de type II (Kardashev)",
+      "domain": "civilisation",
+      "category": "fou",
+      "description": "Maîtriser une puissance d'environ 10²⁶ W, celle de toute l'énergie émise par le Soleil.",
+      "progress_mode": "metric",
+      "metric": {
+        "current_value": 0.73,
+        "target_value": 2,
+        "unit": "K (échelle de Sagan)",
+        "source": "https://ourworldindata.org/energy-production-consumption",
+        "formula": "K = (log10(P en watts) − 6) / 10",
+        "remaining": "≈ ×5·10¹² en puissance",
+        "extra": "La jauge suit K / 2 ; l'écart réel en puissance est gigantesque."
+      },
+      "progress_percent": 36,
+      "status": "speculatif",
+      "milestones": [
+        {
+          "label": "Échelle proposée par Nikolaï Kardachev",
+          "done": true,
+          "weight": 1,
+          "date": "1964",
+          "source": "https://adsabs.harvard.edu/full/1964SvA.....8..217K"
+        },
+        {
+          "label": "Type I atteint",
+          "done": false,
+          "weight": 5
+        },
+        {
+          "label": "K = 2",
+          "done": false,
+          "weight": 20
+        }
+      ],
+      "justification": "Avec K ≈ 0,73, la jauge (K / 2) affiche 36 %, mais l'échelle est logarithmique : il faudrait multiplier la puissance maîtrisée par environ 5 000 milliards.",
+      "eta_estimate": "Estimation subjective : des milliers d'années, si c'est possible.",
+      "last_updated": "2026-12-05",
+      "history": [
+        {
+          "date": "2026-01-01",
+          "percent": 36,
+          "reason": "Point de départ au 1er janvier 2026, reconstitué lors du backfill du 5 décembre 2026 à partir des jalons datés."
+        }
+      ]
+    },
+    {
+      "id": "kardashev-3",
+      "name": "Civilisation de type III (Kardashev)",
+      "domain": "civilisation",
+      "category": "ridicule",
+      "description": "Maîtriser une puissance d'environ 10³⁶ W, celle d'une galaxie entière.",
+      "progress_mode": "metric",
+      "metric": {
+        "current_value": 0.73,
+        "target_value": 3,
+        "unit": "K (échelle de Sagan)",
+        "source": "https://ourworldindata.org/energy-production-consumption",
+        "formula": "K = (log10(P en watts) − 6) / 10",
+        "remaining": "≈ ×5·10²² en puissance",
+        "extra": "La jauge suit K / 3 ; l'écart réel en puissance est astronomique."
+      },
+      "progress_percent": 24,
+      "status": "speculatif",
+      "milestones": [
+        {
+          "label": "Échelle proposée par Nikolaï Kardachev",
+          "done": true,
+          "weight": 1,
+          "date": "1964",
+          "source": "https://adsabs.harvard.edu/full/1964SvA.....8..217K"
+        },
+        {
+          "label": "Type II atteint",
+          "done": false,
+          "weight": 10
+        },
+        {
+          "label": "K = 3",
+          "done": false,
+          "weight": 30
+        }
+      ],
+      "justification": "Avec K ≈ 0,73, la jauge (K / 3) affiche 24 %, mais il faudrait multiplier la puissance maîtrisée par environ 5·10²² et coloniser une galaxie. On le suit pour le plaisir.",
+      "eta_estimate": "Estimation subjective : peut-être jamais.",
+      "last_updated": "2026-12-05",
+      "history": [
+        {
+          "date": "2026-01-01",
+          "percent": 24,
+          "reason": "Point de départ au 1er janvier 2026, reconstitué lors du backfill du 5 décembre 2026 à partir des jalons datés."
+        }
+      ]
+    },
+    {
+      "id": "sphere-dyson",
+      "name": "Sphère (ou essaim) de Dyson",
+      "domain": "civilisation",
+      "category": "ridicule",
+      "description": "Entourer le Soleil de capteurs pour récupérer une grande partie de son énergie.",
+      "progress_mode": "milestones",
+      "progress_percent": 2,
+      "status": "speculatif",
+      "milestones": [
+        {
+          "label": "Concept publié par Freeman Dyson",
+          "done": true,
+          "weight": 1,
+          "date": "1960-06-03",
+          "source": "https://doi.org/10.1126/science.131.3414.1667"
+        },
+        {
+          "label": "Première transmission d'énergie solaire sans fil dans l'espace (Caltech, MAPLE)",
+          "done": true,
+          "weight": 1,
+          "date": "2023-06-01",
+          "source": "https://www.caltech.edu/about/news/in-a-first-caltechs-space-solar-power-demonstrator-wirelessly-transmits-power-in-space"
+        },
+        {
+          "label": "Centrale solaire orbitale de l'ordre du mégawatt",
+          "done": false,
+          "weight": 5
+        },
+        {
+          "label": "Exploitation minière industrielle d'astéroïdes",
+          "done": false,
+          "weight": 10
+        },
+        {
+          "label": "Début d'un essaim de collecteurs autour du Soleil",
+          "done": false,
+          "weight": 30
+        },
+        {
+          "label": "Essaim captant une fraction notable de la puissance solaire",
+          "done": false,
+          "weight": 50
+        }
+      ],
+      "justification": "Seules des démonstrations de laboratoire d'énergie solaire spatiale existent. On le suit pour le plaisir.",
+      "eta_estimate": "Estimation subjective : peut-être jamais.",
+      "last_updated": "2026-12-05",
+      "history": [
+        {
+          "date": "2026-01-01",
+          "percent": 2,
+          "reason": "Point de départ au 1er janvier 2026, reconstitué lors du backfill du 5 décembre 2026 à partir des jalons datés."
+        }
+      ]
+    }
+  ]
 }

@@ -18,4 +18,4 @@ Pour chaque mois : recherche → notation → vérification sur source primaire 
 
 ## Après le dernier mois
 
-- [ ] `data/goals.json` construit avec jalons sourcés, avancées reliées aux objectifs, validation OK.
+- [x] `data/goals.json` construit avec jalons sourcés, avancées reliées aux objectifs, validation OK.

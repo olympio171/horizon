@@ -48,6 +48,7 @@ GOAL_REQUIRED = [
 
 errors: list[str] = []
 warnings: list[str] = []
+unsourced_pending: list[str] = []  # jalons non atteints sans source : simple information, résumée en une ligne
 
 
 def err(where: str, msg: str) -> None:
@@ -312,7 +313,7 @@ def check_goals(goal_doc, today: str) -> set[str]:
                 if "source" in m and not empty(m.get("source")):
                     check_url(mw, m["source"])
                 elif not m.get("done"):
-                    warn(mw, "jalon non atteint sans source (définition ou critère non sourcé)")
+                    unsourced_pending.append(mw)
                 d = m.get("date")
                 if m.get("done") and isinstance(d, str) and d[:10] > today:
                     err(mw, "jalon marqué atteint avec une date future")
@@ -456,6 +457,8 @@ def main() -> int:
     upd_doc = load("updates.json")
 
     goal_ids = check_goals(goal_doc, today) if goal_doc is not None else set()
+    if unsourced_pending:
+        warn("goals.json", f"{len(unsourced_pending)} jalon(s) non atteint(s) sans source (critères futurs ; normal, mais à sourcer si possible)")
     advances = check_advances(adv_doc, goal_ids, today) if adv_doc is not None else []
     adv_ids = {a.get("id") for a in advances if isinstance(a, dict)}
     if goal_doc is not None:
