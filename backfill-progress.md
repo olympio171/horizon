@@ -4,7 +4,7 @@ Remplissage initial mois par mois (SPEC.md §7). Après une interruption, repren
 Pour chaque mois : recherche → notation → vérification sur source primaire → écriture → `python scripts/validate.py` → commit `backfill: 2026-MM (+N)` → push → cocher ici.
 
 - [x] 2026-01 — janvier (5)
-- [ ] 2026-02 — février
+- [x] 2026-02 — février (2)
 - [ ] 2026-03 — mars
 - [ ] 2026-04 — avril
 - [ ] 2026-05 — mai

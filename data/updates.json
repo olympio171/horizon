@@ -13,6 +13,17 @@
       "status_changes": [],
       "goals_changed": [],
       "note": "Backfill de janvier 2026 : 5 avancées retenues après recherche par domaine et vérification sur sources primaires."
+    },
+    {
+      "date": "2026-12-05",
+      "type": "backfill",
+      "added": [
+        "2026-02-12-ribozyme-qt45-se-copie",
+        "2026-02-12-pinnacle-rsa-2048-100000-qubits"
+      ],
+      "status_changes": [],
+      "goals_changed": [],
+      "note": "Backfill de février 2026 : 2 avancées seulement ont passé le filtre (mois pauvre en résultats majeurs vérifiables)."
     }
   ]
 }

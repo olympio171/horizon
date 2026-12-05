@@ -325,6 +325,149 @@
         "apprentissage profond"
       ],
       "added_at": "2026-12-05"
+    },
+    {
+      "id": "2026-02-12-pinnacle-rsa-2048-100000-qubits",
+      "title": "Casser RSA-2048 avec moins de 100 000 qubits : une estimation dix fois plus basse",
+      "date": "2026-02-12",
+      "domains": [
+        "crypto-securite",
+        "quantique"
+      ],
+      "status": "revendique",
+      "status_history": [
+        {
+          "date": "2026-02-12",
+          "status": "revendique",
+          "note": "Preprint arXiv d'Iceberg Quantum ; hypothèses matérielles discutées par des spécialistes (Gidney, Aaronson), pas de revue par les pairs connue."
+        }
+      ],
+      "ai_involvement": "aucune",
+      "score": {
+        "total": 7,
+        "breakdown": {
+          "rupture": 2,
+          "ampleur": 2,
+          "solidite": 1,
+          "resonance": 2
+        }
+      },
+      "summary": "Le chiffrement RSA, qui protège une grande partie d'Internet, tomberait face à un ordinateur quantique assez grand. Toute la question est : combien de qubits faut-il ? En 2025, Craig Gidney (Google) avait ramené l'estimation sous le million de qubits physiques. La société Iceberg Quantum propose une architecture, « Pinnacle », fondée sur des codes correcteurs d'erreurs plus économes (codes qLDPC), qui ferait le travail avec moins de 100 000 qubits, soit environ dix fois moins.",
+      "why_major": "Une baisse d'un ordre de grandeur du matériel nécessaire rapproche d'autant le « Q-Day » et renforce l'urgence de migrer vers la cryptographie post-quantique.",
+      "deep_dive": "L'estimation suppose un taux d'erreur physique de **10⁻³**, un cycle de correction de **1 µs** et un temps de réaction de **10 µs**. Le gain vient des **codes quantiques LDPC**, qui encodent plus de qubits logiques par qubit physique que le code de surface classique, au prix d'une connectivité plus complexe entre qubits.\n\nAvec du matériel plus lent (cycles de l'ordre de la milliseconde), l'article estime qu'il faudrait environ un mois et plusieurs millions de qubits. Une variante à connectivité fixe, plus adaptée aux puces supraconductrices, a été publiée plus tard dans l'année (environ 120 000 qubits).\n\nPour comparaison, les plus grandes machines de 2026 comptent de l'ordre de quelques centaines à un millier de qubits physiques, avec des taux d'erreur proches du seuil supposé.",
+      "caveats": "C'est une estimation théorique, pas une expérience. Elle suppose que 100 000 qubits puissent être contrôlés aussi bien que les meilleurs systèmes actuels d'une centaine de qubits, et un décodage en temps réel très exigeant ; plusieurs experts jugent ces hypothèses optimistes.",
+      "numbers": [
+        {
+          "label": "Qubits physiques nécessaires",
+          "value": "< 100 000 (contre < 1 million en 2025)"
+        },
+        {
+          "label": "Taux d'erreur physique supposé",
+          "value": "10⁻³"
+        },
+        {
+          "label": "Cycle de correction supposé",
+          "value": "1 µs"
+        }
+      ],
+      "sources": [
+        {
+          "title": "The Pinnacle Architecture: Reducing the cost of breaking RSA-2048 to 100 000 physical qubits (arXiv 2602.11457)",
+          "url": "https://arxiv.org/abs/2602.11457",
+          "type": "primaire"
+        },
+        {
+          "title": "How to factor 2048 bit RSA integers with less than a million noisy qubits (Gidney, 2025, référence antérieure)",
+          "url": "https://arxiv.org/abs/2505.15917",
+          "type": "primaire"
+        },
+        {
+          "title": "Breaking encryption with a quantum computer just got 10 times easier (New Scientist)",
+          "url": "https://www.newscientist.com/article/2516404-breaking-encryption-with-a-quantum-computer-just-got-10-times-easier/",
+          "type": "presse"
+        },
+        {
+          "title": "New architecture could cut quantum hardware needed to break RSA-2048 by tenfold (The Quantum Insider)",
+          "url": "https://thequantuminsider.com/2026/02/13/new-architecture-could-cut-quantum-hardware-needed-to-break-rsa-2048-by-tenfold-study-finds/",
+          "type": "presse"
+        }
+      ],
+      "tags": [
+        "RSA-2048",
+        "algorithme de Shor",
+        "qLDPC",
+        "post-quantique",
+        "Q-Day"
+      ],
+      "added_at": "2026-12-05"
+    },
+    {
+      "id": "2026-02-12-ribozyme-qt45-se-copie",
+      "title": "Une petite molécule d'ARN capable de fabriquer sa propre copie",
+      "date": "2026-02-12",
+      "domains": [
+        "biologie-sante"
+      ],
+      "status": "confirme",
+      "status_history": [
+        {
+          "date": "2026-02-12",
+          "status": "confirme",
+          "note": "Article revu par les pairs publié dans Science (laboratoire MRC LMB, Cambridge)."
+        }
+      ],
+      "ai_involvement": "aucune",
+      "score": {
+        "total": 8,
+        "breakdown": {
+          "rupture": 3,
+          "ampleur": 1,
+          "solidite": 2,
+          "resonance": 2
+        }
+      },
+      "summary": "Selon l'hypothèse du « monde à ARN », la vie aurait commencé avec des molécules d'ARN capables à la fois de porter l'information et de se recopier. Depuis des décennies, les chimistes cherchent une telle molécule, mais les meilleures « polymérases à ARN » connues étaient trop grandes pour se copier elles-mêmes. L'équipe de Philipp Holliger a découvert, dans un mélange de séquences aléatoires, un ribozyme de seulement 45 lettres, QT45, qui sait fabriquer son brin complémentaire et une copie de lui-même. Sa petite taille rend plausible qu'une telle molécule soit apparue spontanément sur la Terre primitive.",
+      "why_major": "C'est la première fois qu'un ARN catalytique synthétise à la fois lui-même et son complément, les deux moitiés d'un cycle d'auto-réplication : un jalon recherché depuis l'énoncé de l'hypothèse du monde à ARN.",
+      "deep_dive": "QT45 travaille dans de la **glace eutectique légèrement basique** : en gelant, l'eau concentre l'ARN et ses briques dans de minuscules poches liquides. Il assemble des **triplets** de nucléotides plutôt que des lettres isolées, ce qui l'aide à ouvrir les structures repliées de son modèle.\n\nAvec un mélange des 64 triplets possibles, il produit le brin complémentaire avec une fidélité de **94,1 % par nucléotide** ; il fabrique aussi une copie de lui-même à partir de briques définies. Les rendements restent minuscules : environ 0,2 % en 72 jours.\n\nLes polymérases ribozymes antérieures (par exemple celles du laboratoire Joyce) dépassaient 150 nucléotides et ne pouvaient pas se copier en entier.",
+      "caveats": "Les deux réactions (copie du brin complémentaire et copie de soi) ont été montrées séparément ; un cycle d'auto-réplication continu et auto-entretenu n'est pas encore démontré, et les rendements sont très faibles. L'équipe dit travailler à boucler ce cycle.",
+      "numbers": [
+        {
+          "label": "Taille du ribozyme",
+          "value": "45 nucléotides"
+        },
+        {
+          "label": "Fidélité de copie",
+          "value": "94,1 % par nucléotide"
+        },
+        {
+          "label": "Rendement",
+          "value": "≈ 0,2 % en 72 jours"
+        }
+      ],
+      "sources": [
+        {
+          "title": "A small polymerase ribozyme that can synthesize itself and its complementary strand (Science, texte sur PMC)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7618777/",
+          "type": "primaire"
+        },
+        {
+          "title": "Bridging the gap from chemistry to life (MRC Laboratory of Molecular Biology)",
+          "url": "https://mrclmb.ac.uk/?p=14716",
+          "type": "presse"
+        },
+        {
+          "title": "Scientists' chemical breakthrough sheds light on origins of life (UKRI)",
+          "url": "https://www.ukri.org/news/scientists-chemical-breakthrough-sheds-light-on-origins-of-life",
+          "type": "presse"
+        }
+      ],
+      "tags": [
+        "origine de la vie",
+        "monde à ARN",
+        "ribozyme",
+        "auto-réplication"
+      ],
+      "added_at": "2026-12-05"
     }
   ]
 }
