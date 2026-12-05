@@ -79,6 +79,17 @@
       "status_changes": [],
       "goals_changed": [],
       "note": "Backfill de juin 2026 : 3 avancées (première horloge nucléaire, connectome cerveau-corps de la drosophile, évaluation First Proof)."
+    },
+    {
+      "date": "2026-12-05",
+      "type": "backfill",
+      "added": [
+        "2026-07-10-openai-preuve-double-couverture-cycles",
+        "2026-07-20-contre-exemple-conjecture-jacobienne"
+      ],
+      "status_changes": [],
+      "goals_changed": [],
+      "note": "Backfill de juillet 2026 : 2 avancées retenues (conjecture jacobienne réfutée ; preuve revendiquée de la double couverture par cycles). Écartés : interface « double pontage neuronal » (un seul patient), revendications d'avantage quantique d'IBM (non tranchées), produits et prix."
     }
   ]
 }

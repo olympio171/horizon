@@ -1176,6 +1176,151 @@
         "raisonnement"
       ],
       "added_at": "2026-12-05"
+    },
+    {
+      "id": "2026-07-10-openai-preuve-double-couverture-cycles",
+      "title": "OpenAI revendique une preuve de la conjecture de la double couverture par cycles",
+      "date": "2026-07-10",
+      "domains": [
+        "maths-info",
+        "ia"
+      ],
+      "status": "revendique",
+      "status_history": [
+        {
+          "date": "2026-07-10",
+          "status": "revendique",
+          "note": "Manuscrit de trois pages publié par OpenAI ; des exposés détaillés par des spécialistes de théorie des graphes paraissent sur arXiv, mais aucune vérification formelle ni publication revue par les pairs à ce jour."
+        }
+      ],
+      "ai_involvement": "centrale",
+      "score": {
+        "total": 7,
+        "breakdown": {
+          "rupture": 3,
+          "ampleur": 1,
+          "solidite": 1,
+          "resonance": 2
+        }
+      },
+      "summary": "En théorie des graphes, la conjecture de la double couverture par cycles, posée dans les années 1970 par George Szekeres puis Paul Seymour, affirme que tout réseau sans « pont » (une arête dont la suppression le couperait en deux) peut être recouvert par des boucles de sorte que chaque arête soit parcourue exactement deux fois. Le 10 juillet 2026, OpenAI a publié une preuve courte qu'il attribue à son modèle GPT-5.6 Sol, lancé le même jour. La preuve ramène le problème aux graphes où chaque sommet a trois voisins et utilise de l'algèbre linéaire.",
+      "why_major": "Si elle tient, c'est la résolution par une IA d'un problème ouvert depuis environ cinquante ans, central dans son domaine, après la réfutation de la conjecture des distances unitaires en mai.",
+      "deep_dive": "**La méthode.** L'argument part d'un « flot nulle part nul » (une façon d'orienter et de pondérer les arêtes sans jamais mettre de poids zéro), dont l'existence est garantie par des théorèmes classiques, puis en déduit par de l'algèbre linéaire une coloration des arêtes qui donne la couverture cherchée.\n\n**La réception.** Deux spécialistes reconnus, Jim Geelen (Waterloo) et Sang-il Oum (IBS, Corée), ont mis en ligne dans la semaine des exposés de la preuve pour la rendre plus lisible ; la version révisée d'Oum en tire des conséquences pour d'autres conjectures. Noga Alon a souligné la brièveté de la preuve ; Thomas Bloom a salué le résultat tout en reprochant l'absence de références aux travaux antérieurs dont elle s'inspire probablement.\n\nOpenAI a aussi publié la consigne donnée au modèle, qui lui demandait de supposer qu'une preuve complète existait.",
+      "caveats": "Aucune preuve formelle (Lean, Coq) ni publication revue par les pairs n'existe encore, et OpenAI n'a pas publié de validation par des experts extérieurs : le statut reste « revendiqué » tant que la communauté n'a pas tranché. Les exposés d'arXiv présentent la preuve sans affirmer explicitement l'avoir vérifiée.",
+      "numbers": [
+        {
+          "label": "Âge du problème",
+          "value": "≈ 50 ans (Szekeres 1973, Seymour 1979)"
+        },
+        {
+          "label": "Longueur du manuscrit d'OpenAI",
+          "value": "3 pages"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Manuscrit de la preuve (OpenAI, PDF)",
+          "url": "https://cdn.openai.com/pdf/04d1d1e4-bc75-476a-97cf-49055cd98d31/cdc_proof.pdf",
+          "type": "primaire"
+        },
+        {
+          "title": "OpenAI's proof of the Cycle Double Cover Theorem (J. Geelen, arXiv 2607.15399)",
+          "url": "https://arxiv.org/abs/2607.15399",
+          "type": "expert"
+        },
+        {
+          "title": "A proof of the cycle double cover conjecture by OpenAI: An exposition (S. Oum, arXiv 2607.16356)",
+          "url": "https://arxiv.org/abs/2607.16356",
+          "type": "expert"
+        },
+        {
+          "title": "ChatGPT just proved another 50-year-old math conjecture (Scientific American)",
+          "url": "https://www.scientificamerican.com/article/chatgpt-just-proved-another-50-year-old-math-conjecture/",
+          "type": "presse"
+        }
+      ],
+      "tags": [
+        "théorie des graphes",
+        "double couverture par cycles",
+        "OpenAI",
+        "preuve par IA"
+      ],
+      "added_at": "2026-12-05"
+    },
+    {
+      "id": "2026-07-20-contre-exemple-conjecture-jacobienne",
+      "title": "La conjecture jacobienne, ouverte depuis 1939, réfutée grâce à une IA",
+      "date": "2026-07-20",
+      "domains": [
+        "maths-info",
+        "ia"
+      ],
+      "status": "confirme",
+      "status_history": [
+        {
+          "date": "2026-07-20",
+          "status": "confirme",
+          "note": "Contre-exemple explicite, vérifiable par calcul ; vérification formelle dans l'assistant de preuve Isabelle/HOL publiée le jour même, analyse de Terence Tao le 21 juillet."
+        }
+      ],
+      "ai_involvement": "centrale",
+      "score": {
+        "total": 9,
+        "breakdown": {
+          "rupture": 3,
+          "ampleur": 2,
+          "solidite": 2,
+          "resonance": 2
+        }
+      },
+      "summary": "La conjecture jacobienne, formulée par Ott-Heinrich Keller en 1939, affirmait qu'une transformation polynomiale de l'espace dont le « jacobien » (une mesure de la déformation locale) est une constante non nulle peut toujours être inversée par une autre transformation polynomiale. C'est l'un des problèmes ouverts les plus connus de l'algèbre, sur lequel de nombreuses fausses preuves ont été publiées. Le mathématicien Levent Alpöge (Anthropic) a annoncé un contre-exemple explicite en trois dimensions, trouvé avec l'aide du modèle Claude Fable : une transformation de jacobien constant égal à −2 qui envoie trois points distincts sur le même point, donc impossible à inverser.",
+      "why_major": "Une conjecture vieille de 87 ans, figurant dans la liste des grands problèmes de Smale, tombe avec un contre-exemple que chacun peut vérifier, et une IA a joué un rôle central dans sa découverte.",
+      "deep_dive": "**Pourquoi c'est solide.** Un contre-exemple explicite se vérifie par un calcul direct, sans avoir à suivre un long raisonnement. Il a été vérifié dans l'assistant de preuve Isabelle/HOL (Archive of Formal Proofs, entrée du 20 juillet) : le jacobien vaut bien −2 partout, trois points rationnels distincts ont la même image, et l'application n'a pas d'inverse polynomial. En ajoutant des coordonnées inchangées, on obtient des contre-exemples dans toutes les dimensions à partir de 3.\n\n**La suite.** Dès le 20 juillet, Gallagher a donné une famille infinie de contre-exemples, et le 23 juillet Speyer une explication géométrique. Terence Tao a publié le 21 juillet une « digestion » du contre-exemple. Fin juillet, Shuhong Gao a proposé un mécanisme général donnant des contre-exemples de degré arbitraire en toute dimension supérieure à deux.\n\nSelon l'annonce, la question avait été suggérée par Akhil Mathew et le modèle Claude Fable a mené le travail aboutissant à la formule.",
+      "caveats": "La conjecture reste ouverte en dimension 2, la version la plus étudiée historiquement. La date de l'annonce varie selon les sources (19 ou 20 juillet). Les articles détaillant la découverte n'étaient pas encore publiés dans une revue à comité de lecture lors de notre relevé.",
+      "numbers": [
+        {
+          "label": "Âge de la conjecture",
+          "value": "87 ans (Keller, 1939)"
+        },
+        {
+          "label": "Dimension du contre-exemple",
+          "value": "3 (et toute dimension ≥ 3)"
+        },
+        {
+          "label": "Jacobien du contre-exemple",
+          "value": "−2 (constant)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Formal Verification of an Explicit Counterexample to the Jacobian Conjecture (Archive of Formal Proofs)",
+          "url": "https://isa-afp.org/entries/Jacobian_Counterexample.html",
+          "type": "primaire"
+        },
+        {
+          "title": "A digestion of the Jacobian conjecture counterexample (blog de Terence Tao)",
+          "url": "https://terrytao.wordpress.com/2026/07/21/a-digestion-of-the-jacobian-conjecture-counterexample/",
+          "type": "expert"
+        },
+        {
+          "title": "Counterexamples to the Jacobian conjecture in dimensions greater than two (S. Gao, arXiv 2608.00222)",
+          "url": "https://arxiv.org/abs/2608.00222",
+          "type": "primaire"
+        },
+        {
+          "title": "Article de Fortune sur la découverte (21 juillet 2026)",
+          "url": "https://fortune.com/2026/07/21/ai-solves-jacobian-conjecture-levant-alpoge-claude-fable-5/",
+          "type": "presse"
+        }
+      ],
+      "tags": [
+        "conjecture jacobienne",
+        "algèbre",
+        "contre-exemple",
+        "Anthropic",
+        "preuve formelle"
+      ],
+      "added_at": "2026-12-05"
     }
   ]
 }
