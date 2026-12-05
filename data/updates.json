@@ -90,6 +90,14 @@
       "status_changes": [],
       "goals_changed": [],
       "note": "Backfill de juillet 2026 : 2 avancées retenues (conjecture jacobienne réfutée ; preuve revendiquée de la double couverture par cycles). Écartés : interface « double pontage neuronal » (un seul patient), revendications d'avantage quantique d'IBM (non tranchées), produits et prix."
+    },
+    {
+      "date": "2026-12-05",
+      "type": "backfill",
+      "added": [],
+      "status_changes": [],
+      "goals_changed": [],
+      "note": "Backfill d'août 2026 : aucune avancée ne franchit le seuil de 7/10. Écartés : lancement du télescope Roman (mission, pas résultat), étoile S301 (Nature, 6/10), essai de phase 1 CTX310 (15 patients), autorisation FDA du daraxonrasib (déjà couvert en mai ; fait reporté dans les objectifs)."
     }
   ]
 }
