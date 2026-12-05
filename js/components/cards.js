@@ -1,5 +1,5 @@
 // AdvanceCard et GoalCard.
-import { esc, fmtDate } from '../util.js';
+import { esc, fmtDate, etaYear } from '../util.js';
 import { StatusBadge, DomainChip, AiChip, ScoreChip, CategoryTag, GoalStatusTag } from './badges.js';
 import { gaugeRing, gaugeBar, toneFor } from './gauge.js';
 import { GOAL_DOMAINS } from '../data.js';
@@ -38,6 +38,7 @@ export function GoalCard(g, { recentDelta = null } = {}) {
       </div>
     </div>
     ${metric}
+    ${etaYear(g.eta_estimate) ? `<p class="goal-eta">Pronostic : <b>${esc(etaYear(g.eta_estimate))}</b></p>` : ''}
     <p class="goal-domain"><span class="chip-dot" style="background:${d ? d.color : '#888'}" aria-hidden="true"></span>${esc(d ? d.short : g.domain)}</p>
   </article>`;
 }

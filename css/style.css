@@ -196,6 +196,10 @@ a.chip:hover { color: var(--text); border-color: var(--line-2); }
 .goal-metric { font-size: .82rem; color: var(--text-2); margin: 0; }
 .goal-metric b { color: var(--text); font-variant-numeric: tabular-nums; }
 .remaining { color: var(--accent); }
+.goal-eta { font-size: .8rem; color: var(--text-2); margin: 0; }
+.goal-eta b { color: var(--accent); font-variant-numeric: tabular-nums; }
+.eta-text { font-size: 1rem; }
+.eta-year { font-family: 'Fraunces', serif; font-size: 1.5rem; color: var(--accent); margin-right: 4px; }
 .goal-domain { display: flex; align-items: center; gap: 6px; font-size: .75rem; color: var(--muted); margin: 0; }
 .cat, .gstatus { font-size: .7rem; letter-spacing: .06em; text-transform: uppercase; padding: 2px 7px; border-radius: 5px; border: 1px solid var(--line-2); color: var(--text-2); white-space: nowrap; }
 .cat-realiste { color: #8fe3b9; border-color: rgba(143, 227, 185, .35); }

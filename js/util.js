@@ -82,3 +82,12 @@ export function hostOf(url) {
 
 // Normalise pour la recherche (minuscules, sans accents).
 export const norm = (s) => String(s ?? '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+
+// Partie « année cible » d'un pronostic : tout ce qui précède la fourchette « ( » ou l'explication « — ».
+// Ex. « 2032 chez l'humain (2030–2036) ; … » → « 2032 chez l'humain ».
+export function etaYear(s) {
+  if (!s) return '';
+  const cut = s.search(/\s[(—]|\s;/);
+  const head = (cut === -1 ? s : s.slice(0, cut)).trim();
+  return /\d/.test(head) && head.length <= 40 ? head : '';
+}

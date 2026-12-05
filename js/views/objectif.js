@@ -1,5 +1,11 @@
 // Fiche objectif.
-import { esc, fmtDate, md, todayParis, hostOf } from '../util.js';
+import { esc, fmtDate, md, todayParis, hostOf, etaYear } from '../util.js';
+
+// Met en valeur l'année cible (le début du pronostic), le reste en texte courant.
+function etaHtml(s) {
+  const y = etaYear(s);
+  return y ? `<b class="eta-year">${esc(y)}</b>${esc(s.slice(y.length))}` : esc(s);
+}
 import { GOAL_DOMAINS, GOAL_CATEGORIES } from '../data.js';
 import { CategoryTag, GoalStatusTag } from '../components/badges.js';
 import { gaugeRing, toneFor } from '../components/gauge.js';
@@ -67,8 +73,8 @@ export function renderObjectif(root, data, { arg }) {
     </section>
 
     <section class="eta">
-      <h2 class="h-small">Échéance estimée <span class="subjective">estimation subjective</span></h2>
-      <p>${esc(g.eta_estimate)}</p>
+      <h2 class="h-small">Notre pronostic <span class="subjective">techno-optimiste</span></h2>
+      <p class="eta-text">${etaHtml(g.eta_estimate)}</p>
     </section>
 
     <section aria-labelledby="h-hist">

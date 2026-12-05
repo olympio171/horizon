@@ -54,7 +54,7 @@ export function renderMethode(root) {
         <li>La notation reste un jugement, même encadré par une grille ; elle est affichée pour être discutée.</li>
         <li>Un résumé peut simplifier à l'excès ou contenir une erreur : les sources primaires font foi, elles sont toujours liées.</li>
         <li>Les domaines où l'IA est elle-même acteur (IA, maths assistées par IA) demandent une vigilance particulière : le site n'est pas neutre par construction.</li>
-        <li>Les échéances des objectifs sont des fourchettes subjectives, présentées comme telles.</li>
+        <li>Chaque objectif porte <strong>notre pronostic</strong> : une année cible, assumée et techno-optimiste, fondée sur les faits connus. Quand l'incertitude est grande, une fourchette plus large est donnée entre parenthèses. C'est un pari, pas une certitude.</li>
       </ul>
     </section>
   </article>`;

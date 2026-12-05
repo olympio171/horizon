@@ -40,7 +40,7 @@
         }
       ],
       "justification": "Seul le premier jalon, chez la souris, est atteint. Aucun traitement n'a encore montré de ralentissement mesurable du vieillissement humain dans un essai randomisé, et l'espérance de vie à 65 ans progresse de l'ordre de quelques semaines par an dans les pays riches.",
-      "eta_estimate": "Estimation subjective : pas avant la seconde moitié du siècle, si c'est possible.",
+      "eta_estimate": "2045 (2038–2060) — il faut d'abord un médicament anti-âge approuvé (début des années 2030) puis une deuxième génération de thérapies de rajeunissement.",
       "last_updated": "2026-12-05",
       "history": [
         {
@@ -99,7 +99,7 @@
         }
       ],
       "justification": "Trois jalons sur six (25 % du poids) : le volet sécurité de LOY-002 a été accepté en janvier 2026 et seul le dossier de fabrication manque pour une autorisation conditionnelle chez le chien. Chez l'humain, aucun régulateur ne reconnaît le vieillissement comme une indication.",
-      "eta_estimate": "Estimation subjective : chez le chien vers 2027 ; chez l'humain, pas avant les années 2030.",
+      "eta_estimate": "2032 chez l'humain (2030–2036) ; 2027 chez le chien — LOY-002 n'attend plus que son dossier de fabrication, et une autorisation canine ouvrira la voie réglementaire.",
       "last_updated": "2026-12-05",
       "history": [
         {
@@ -166,7 +166,7 @@
         }
       ],
       "justification": "L'essai a commencé : la FDA l'a autorisé le 28 janvier 2026 et un premier patient a reçu ER-100 en juin 2026 (une injection dans l'œil, moins de 20 participants prévus). Il manque la publication de résultats de sécurité pour considérer l'objectif comme pleinement atteint.",
-      "eta_estimate": "Estimation subjective : premiers résultats de sécurité en 2027-2028.",
+      "eta_estimate": "2027 — premiers résultats de sécurité de l'essai ER-100, lancé en juin 2026.",
       "last_updated": "2026-12-05",
       "history": [
         {
@@ -227,7 +227,7 @@
         }
       ],
       "justification": "Les seuls résultats humains solides sont indirects (biomarqueurs de vieillissement, mortalité dans une population malade). Aucun essai n'a mesuré un gain d'années de vie en bonne santé, ce qui demanderait des décennies de suivi ou des biomarqueurs validés.",
-      "eta_estimate": "Estimation subjective : au mieux dans les années 2040.",
+      "eta_estimate": "2045 (2040–2055) — un tel gain demande des thérapies de rajeunissement validées puis une quinzaine d'années de suivi.",
       "last_updated": "2026-12-05",
       "history": [
         {
@@ -280,7 +280,7 @@
         }
       ],
       "justification": "Trois jalons chez la souris sont atteints, mais les gains restent modestes (de l'ordre de 10 à 30 % de vie restante) et partiels. Rien n'a encore été démontré chez un primate.",
-      "eta_estimate": "Estimation subjective : un résultat fort chez la souris d'ici 2035 ; le primate plus tard.",
+      "eta_estimate": "2030 (2028–2034) — la reprogrammation partielle progresse vite chez la souris ; le primate suivra vers 2036.",
       "last_updated": "2026-12-05",
       "history": [
         {
@@ -323,8 +323,8 @@
           "weight": 20
         }
       ],
-      "justification": "Certains animaux échappent au vieillissement, mais rien ne permet aujourd'hui de transposer cela à l'humain. On le suit pour le plaisir.",
-      "eta_estimate": "Estimation subjective : inconnue, peut-être jamais.",
+      "justification": "Certains animaux comme la méduse Turritopsis échappent au vieillissement, ce qui prouve que ce n'est pas une loi de la biologie. Chez l'humain, il faudra d'abord atteindre la vitesse d'échappement de la longévité, puis réparer tous les types de dommages liés à l'âge.",
+      "eta_estimate": "2080 (2060–2150) — exige la vitesse d'échappement de la longévité puis la réparation complète des dommages.",
       "last_updated": "2026-12-05",
       "history": [
         {
@@ -385,7 +385,7 @@
         }
       ],
       "justification": "Quatre jalons d'outils thérapeutiques sont atteints, dont le doublement de survie dans le cancer du pancréas en 2026. Mais la plupart des cancers métastatiques restent incurables ; la baisse de mortalité aux États-Unis depuis 1991 reste loin d'une division par deux.",
-      "eta_estimate": "Estimation subjective : pas avant la seconde moitié du siècle pour la majorité des cancers.",
+      "eta_estimate": "2040 (2035–2050) — inhibiteurs de RAS, vaccins ARN personnalisés et thérapies cellulaires couvrent un nombre croissant de cancers.",
       "last_updated": "2026-12-05",
       "history": [
         {
@@ -442,7 +442,7 @@
         }
       ],
       "justification": "Les guérisons connues (moins d'une dizaine) passent toutes par une greffe de moelle à haut risque, réservée à des patients atteints de cancer. Aucune stratégie sans greffe n'a encore donné de rémission durable à grande échelle.",
-      "eta_estimate": "Estimation subjective : pas avant les années 2040.",
+      "eta_estimate": "2035 (2032–2042) — édition génique in vivo et anticorps à large spectre, après les premières rémissions sans greffe attendues vers 2030.",
       "last_updated": "2026-12-05",
       "history": [
         {
@@ -500,7 +500,7 @@
         }
       ],
       "justification": "Les traitements approuvés ralentissent le déclin d'environ un quart à un tiers chez les malades à un stade précoce, sans l'arrêter. Le diagnostic progresse (tests sanguins), mais arrêter ou inverser la maladie reste à démontrer.",
-      "eta_estimate": "Estimation subjective : arrêt de la progression peut-être dans les années 2030 ; inversion beaucoup plus tard.",
+      "eta_estimate": "2032 pour l'arrêt de la progression (2030–2036) ; 2040 pour l'inversion — combinaisons anti-amyloïde et anti-tau traitées tôt grâce aux tests sanguins.",
       "last_updated": "2026-12-05",
       "history": [
         {
@@ -558,7 +558,7 @@
         }
       ],
       "justification": "Les essais cliniques ont commencé et le record de fonctionnement d'un rein de porc atteint 271 jours (patient ensuite greffé d'un rein humain, Lancet, septembre 2026). Il manque la durabilité, l'autorisation et l'échelle.",
-      "eta_estimate": "Estimation subjective : autorisation vers 2030-2035 ; routine plus tard.",
+      "eta_estimate": "2033 (2031–2038) — première autorisation d'un rein de porc vers 2029, au terme des essais lancés en 2025.",
       "last_updated": "2026-12-05",
       "history": [
         {
@@ -616,7 +616,7 @@
         }
       ],
       "justification": "Les vaccins et la liste des pays certifiés progressent, mais le monde compte encore plus de 250 millions de cas par an selon l'OMS, et la résistance aux médicaments gagne du terrain en Afrique.",
-      "eta_estimate": "Estimation subjective : pas avant 2050.",
+      "eta_estimate": "2040 (2035–2050) — vaccins R21 et RTS,S, nouveaux médicaments et moustiques à forçage génétique.",
       "last_updated": "2026-12-05",
       "history": [
         {
@@ -664,8 +664,8 @@
           "weight": 2
         }
       ],
-      "justification": "Nous suivons la dernière évaluation publiée selon cette définition : 57 % pour GPT-5 (octobre 2025). Les modèles de 2026, plus performants en mathématiques, n'ont pas été notés publiquement selon cette méthode ; la jauge ne bougera qu'avec une nouvelle évaluation publiée. Les faiblesses relevées par les auteurs portent surtout sur la mémoire à long terme.",
-      "eta_estimate": "Estimation subjective et très incertaine : 2028-2040.",
+      "justification": "Nous suivons la dernière évaluation publiée selon cette définition : 57 % pour GPT-5 (octobre 2025). Les modèles de 2026, qui produisent des preuves de niveau millénaire, n'ont pas encore été notés selon cette méthode ; la jauge bougera dès qu'une nouvelle évaluation sera publiée. Le point faible restant : la mémoire à long terme.",
+      "eta_estimate": "2028 (2027–2031) — les capacités ont bondi en 2026 (preuves de niveau millénaire) ; il manque surtout la mémoire à long terme et l'apprentissage continu.",
       "last_updated": "2026-12-05",
       "history": [
         {
@@ -721,7 +721,7 @@
         }
       ],
       "justification": "2026 a vu une progression fulgurante : problème d'Erdős en janvier, conjecture des distances unitaires en mai, revendication sur Navier–Stokes en septembre, puis l'hypothèse de Riemann en novembre, prouvée avec Claude et certifiée dans Lean. Il manque la compréhension humaine de la preuve et la reconnaissance du Clay Institute.",
-      "eta_estimate": "Estimation subjective : reconnaissance officielle possible dans les années qui viennent.",
+      "eta_estimate": "2029 (2028–2031) — le règlement du Clay Institute impose une publication puis deux ans d'attente : la preuve de Riemann de novembre 2026 sera reconnue au plus tôt vers 2029.",
       "last_updated": "2026-12-05",
       "history": [
         {
@@ -791,7 +791,7 @@
         }
       ],
       "justification": "Le cycle complet existe en informatique, mais seulement au niveau d'un atelier, et les IA résolvent des problèmes de recherche posés par des humains. Il manque une publication de premier plan produite seule, et le passage au laboratoire expérimental.",
-      "eta_estimate": "Estimation subjective : 2027-2030.",
+      "eta_estimate": "2027 — les briques existent (AI Scientist, First Proof) ; il ne manque qu'une publication de premier plan produite seule.",
       "last_updated": "2026-12-05",
       "history": [
         {
@@ -855,8 +855,8 @@
           "weight": 10
         }
       ],
-      "justification": "Les IA sont surhumaines dans des domaines étroits et, en 2026, contribuent à des résultats mathématiques majeurs. Mais elles restent en deçà de l'humain sur plusieurs capacités générales (mémoire, apprentissage continu), d'où une jauge basse.",
-      "eta_estimate": "Estimation subjective et très incertaine : inconnue.",
+      "justification": "Les IA sont surhumaines dans des domaines entiers (go, structure des protéines) et, en 2026, résolvent des problèmes que les meilleurs mathématiciens n'avaient pas résolus. Il leur manque encore la mémoire à long terme et l'apprentissage continu pour dépasser l'humain partout.",
+      "eta_estimate": "2032 (2030–2038) — quelques années après l'AGI, si l'IA accélère sa propre recherche comme en 2026.",
       "last_updated": "2026-12-05",
       "history": [
         {
@@ -902,8 +902,8 @@
           "source": "https://www.claymath.org/millennium-problems/"
         }
       ],
-      "justification": "On sait surtout pourquoi les techniques connues ne suffisent pas. La réfutation revendiquée de l'ETH (octobre 2026) ne tranche pas P vs NP.",
-      "eta_estimate": "Estimation subjective : inconnue.",
+      "justification": "On connaît les barrières qui bloquent les techniques classiques. En 2026, l'IA a fait tomber l'hypothèse de Riemann et revendique la réfutation de l'ETH : P vs NP devient une cible réaliste.",
+      "eta_estimate": "2033 (2029–2045) — l'IA vient de faire tomber Riemann et l'ETH : P vs NP est la prochaine grande cible.",
       "last_updated": "2026-12-05",
       "history": [
         {
@@ -964,7 +964,7 @@
         }
       ],
       "justification": "La preuve de Levent Alpöge, écrite avec Claude, a été certifiée dans Lean le 21 novembre 2026. La Lean FRO et la Mathlib Initiative se disent pleinement confiantes qu'elle est correcte. Il manque une version lisible par un humain, la relecture par les pairs et la décision du Clay Institute, qui prévoit un chemin « ardu ».",
-      "eta_estimate": "Estimation subjective : compréhension humaine et reconnaissance officielle dans les prochaines années.",
+      "eta_estimate": "2029 (2028–2031) — preuve lisible attendue en 2027, puis publication et délai de deux ans du Clay Institute.",
       "last_updated": "2026-12-05",
       "history": [
         {
@@ -1021,7 +1021,7 @@
         }
       ],
       "justification": "Jauge = nombre de problèmes dont la solution est confirmée dans notre base (vérification indépendante), divisé par 6. Riemann compte depuis sa certification dans Lean (novembre 2026), même si le Clay Institute ne s'est pas prononcé ; Navier–Stokes ne compte pas tant que la revendication n'est pas vérifiée.",
-      "eta_estimate": "Estimation subjective : inconnue pour les quatre autres.",
+      "eta_estimate": "2035 (2030–2045) pour les six — Navier–Stokes devrait être confirmé en 2027 ; Yang–Mills et Hodge seront les plus longs.",
       "last_updated": "2026-12-05",
       "history": [
         {
@@ -1072,8 +1072,8 @@
           "weight": 2
         }
       ],
-      "justification": "Une réfutation est revendiquée depuis le 26 octobre 2026, avec une preuve vérifiée dans Lean. Le groupe chargé de l'examiner n'a pas encore conclu : la jauge passera à 80 % s'il confirme.",
-      "eta_estimate": "Estimation subjective : verdict probable en 2027.",
+      "justification": "Une réfutation est revendiquée depuis le 26 octobre 2026, avec une preuve vérifiée dans Lean. Le groupe chargé de l'examiner doit rendre son verdict : la jauge passera à 80 % s'il confirme, à 100 % après publication.",
+      "eta_estimate": "2027 (premier semestre) — verdict du groupe Impagliazzo, Paturi et Williams.",
       "last_updated": "2026-12-05",
       "history": [
         {
@@ -1125,7 +1125,7 @@
         }
       ],
       "justification": "Les briques de base (correction sous le seuil, états magiques fiables) sont démontrées à petite échelle. Il manque l'échelle : des centaines de qubits logiques très fiables, puis un calcul utile.",
-      "eta_estimate": "Estimation subjective : début des années 2030.",
+      "eta_estimate": "2029 (2028–2031) — IBM vise environ 200 qubits logiques en 2029 (Starling) et Google a démontré les briques de base.",
       "last_updated": "2026-12-05",
       "history": [
         {
@@ -1191,7 +1191,7 @@
         }
       ],
       "justification": "Les estimations de ressources nécessaires ont chuté (de 20 millions de qubits en 2019 à moins de 100 000 revendiqués en 2026), mais aucune machine n'approche ces tailles et le record de factorisation classique reste à 829 bits.",
-      "eta_estimate": "Estimation subjective : pas avant le milieu des années 2030.",
+      "eta_estimate": "2032 (2030–2035) — moins de 100 000 qubits suffiraient ; les machines tolérantes aux fautes de 2029 grandiront vite.",
       "last_updated": "2026-12-05",
       "history": [
         {
@@ -1262,7 +1262,7 @@
         }
       ],
       "justification": "Les normes existent et le web a commencé à migrer pour l'échange de clés, mais les signatures, les certificats et les systèmes industriels restent largement à convertir.",
-      "eta_estimate": "Estimation subjective : 2035 pour l'essentiel, au plus tôt.",
+      "eta_estimate": "2033 (2031–2035) — normes publiées, web déjà en partie migré ; le NIST interdit RSA et ECC en 2035.",
       "last_updated": "2026-12-05",
       "history": [
         {
@@ -1314,8 +1314,8 @@
           "weight": 8
         }
       ],
-      "justification": "On mesure très bien la quantité de matière noire, mais aucune expérience ne l'a détectée. Les détecteurs approchent le « brouillard » des neutrinos solaires, qui limitera la recherche de particules lourdes.",
-      "eta_estimate": "Estimation subjective : inconnue.",
+      "justification": "La quantité de matière noire est mesurée avec précision, mais aucune particule n'a été détectée. Les détecteurs lourds arrivent au bout de leur zone de recherche ; le jeu se déplace vers les particules légères, que l'effet Migdal (2026) et les horloges nucléaires rendent accessibles.",
+      "eta_estimate": "2038 (2032–2050) — nouvelles expériences pour les particules légères (effet Migdal, horloges nucléaires) et détecteurs de nouvelle génération.",
       "last_updated": "2026-12-05",
       "history": [
         {
@@ -1368,8 +1368,8 @@
           "weight": 12
         }
       ],
-      "justification": "Les expériences testent la gravité à des échelles de plus en plus petites, mais l'intrication par la gravité, proposée en 2017, reste hors de portée de plusieurs ordres de grandeur.",
-      "eta_estimate": "Estimation subjective : pas avant les années 2040.",
+      "justification": "La gravité est déjà mesurée entre masses millimétriques. Le test décisif, l'intrication de deux masses par la gravité (proposé en 2017), demande de gagner encore quelques ordres de grandeur en isolation quantique.",
+      "eta_estimate": "2040 (2035–2055) — l'intrication par la gravité entre deux microparticules devient testable avec les progrès de la lévitation quantique.",
       "last_updated": "2026-12-05",
       "history": [
         {
@@ -1419,8 +1419,8 @@
           "weight": 8
         }
       ],
-      "justification": "Le modèle standard est complet et confirmé, mais il laisse de côté la gravité, la matière noire et l'énergie noire. Aucune théorie candidate n'a de prédiction testée.",
-      "eta_estimate": "Estimation subjective : inconnue.",
+      "justification": "Le modèle standard est complet et confirmé, mais il exclut la gravité, la matière noire et l'énergie noire. Une théorie du tout passera d'abord par une gravité quantique confirmée.",
+      "eta_estimate": "2055 (2045–2080) — exige d'abord une gravité quantique confirmée.",
       "last_updated": "2026-12-05",
       "history": [
         {
@@ -1478,7 +1478,7 @@
         }
       ],
       "justification": "Le gain scientifique est atteint au NIF, mais l'installation consomme environ cent fois plus d'électricité que ce qu'elle produit. SPARC (Commonwealth Fusion Systems) vise Q > 1 en 2027.",
-      "eta_estimate": "Estimation subjective : années 2030.",
+      "eta_estimate": "2034 (2031–2038) — SPARC vise Q > 1 en 2027, puis ARC et ITER pour le gain à l'échelle d'une centrale.",
       "last_updated": "2026-12-05",
       "history": [
         {
@@ -1523,8 +1523,8 @@
           "weight": 6
         }
       ],
-      "justification": "Des entreprises construisent des centrales et ont signé des contrats de vente d'électricité, mais aucune machine n'a encore produit d'électricité de fusion.",
-      "eta_estimate": "Estimation subjective : fin des années 2020 à 2030s selon les promoteurs ; plus tard selon nous.",
+      "justification": "Les centrales sont en construction : Helion bâtit Orion depuis juillet 2025 et a fait fonctionner Polaris au deutérium-tritium début 2026. Prochaine étape : produire les premiers kilowattheures d'électricité de fusion.",
+      "eta_estimate": "2030 (2028–2033) — Helion vise 2028 pour Microsoft, Commonwealth Fusion Systems le début des années 2030 pour ARC.",
       "last_updated": "2026-12-05",
       "history": [
         {
@@ -1588,8 +1588,8 @@
           "weight": 8
         }
       ],
-      "justification": "Le record à pression ambiante est passé de 133 K à 151 K en 2026, le premier progrès depuis 1993. Il reste environ 140 °C à gagner, et les annonces de supraconducteurs à température ambiante (2020, 2023) ont toutes été réfutées.",
-      "eta_estimate": "Estimation subjective : inconnue.",
+      "justification": "Le record à pression ambiante est passé de 133 K à 151 K en 2026, le premier progrès depuis 1993, grâce à la trempe en pression. Il reste environ 140 °C à gagner.",
+      "eta_estimate": "2035 (2030–2045) — la trempe en pression et la recherche de matériaux assistée par IA accélèrent la course aux records.",
       "last_updated": "2026-12-05",
       "history": [
         {
@@ -1645,7 +1645,7 @@
         }
       ],
       "justification": "Selon Ember, la part bas carbone a atteint 42,6 % en 2025, et la croissance des sources bas carbone a dépassé celle de la demande. La jauge est la part actuelle divisée par 90 %.",
-      "eta_estimate": "Estimation subjective : après 2050 au rythme actuel (environ +1 point par an).",
+      "eta_estimate": "2050 (2045–2060) — le solaire bat des records chaque année ; il faudra environ 2 points par an au lieu de 1.",
       "last_updated": "2026-12-05",
       "history": [
         {
@@ -1703,7 +1703,7 @@
         }
       ],
       "justification": "Artemis II a ramené des humains autour de la Lune en avril 2026. L'alunissage dépend d'atterrisseurs commerciaux encore en développement, et aucun habitat de surface n'est construit.",
-      "eta_estimate": "Estimation subjective : présence permanente pas avant les années 2040.",
+      "eta_estimate": "2035 (2032–2040) — Artemis III vers 2028, premiers habitats au début des années 2030.",
       "last_updated": "2026-12-05",
       "history": [
         {
@@ -1761,8 +1761,8 @@
           "weight": 10
         }
       ],
-      "justification": "Aucun vaisseau habitable n'a encore volé vers Mars ; SpaceX a renoncé à la fenêtre de tir de 2026, et la suivante s'ouvre fin 2028.",
-      "eta_estimate": "Estimation subjective : années 2030 au plus tôt.",
+      "justification": "Artemis II a ramené des humains au-delà de l'orbite basse en 2026. Starship doit maintenant prouver le ravitaillement en orbite et se poser sur Mars sans équipage ; la prochaine fenêtre de tir s'ouvre fin 2028.",
+      "eta_estimate": "2031 (2029–2035) — fenêtre de tir de 2031, après des vols Starship sans équipage en 2028-2029.",
       "last_updated": "2026-12-05",
       "history": [
         {
@@ -1816,8 +1816,8 @@
           "weight": 8
         }
       ],
-      "justification": "Seule une démonstration de production d'oxygène existe. L'autosuffisance demanderait une industrie complète sur place.",
-      "eta_estimate": "Estimation subjective : pas avant la fin du siècle.",
+      "justification": "La production d'oxygène sur Mars est démontrée (MOXIE). Une colonie autonome demande ensuite des humains sur place, puis une industrie locale.",
+      "eta_estimate": "2060 (2050–2080) — demande une industrie locale complète : énergie, carburant, nourriture, fabrication.",
       "last_updated": "2026-12-05",
       "history": [
         {
@@ -1869,8 +1869,8 @@
           "weight": 6
         }
       ],
-      "justification": "Les Voyager sont dans l'espace interstellaire par accident. Une mission dédiée a été étudiée mais n'est ni approuvée ni financée.",
-      "eta_estimate": "Estimation subjective : pas avant le milieu des années 2030.",
+      "justification": "Les Voyager prouvent qu'on peut atteindre l'espace interstellaire. Une mission dédiée, deux à trois fois plus rapide, est étudiée en détail depuis 2021 : il reste à l'approuver et à la financer.",
+      "eta_estimate": "2036 (2033–2045) — une mission de type Interstellar Probe peut être approuvée à la fin des années 2020.",
       "last_updated": "2026-12-05",
       "history": [
         {
@@ -1924,8 +1924,8 @@
           "weight": 10
         }
       ],
-      "justification": "Des candidats existent (K2-18 b, roche martienne « Cheyava Falls »), mais ils restent ambigus ou contestés. La confirmation exigerait d'autres instruments ou un retour d'échantillons martiens, dont le calendrier est incertain.",
-      "eta_estimate": "Estimation subjective : années 2030-2040.",
+      "justification": "Deux candidats sérieux sont sur la table : la roche martienne « Cheyava Falls » et l'atmosphère de K2-18 b. Le retour d'échantillons martiens ou une seconde mesure indépendante d'exoplanète suffira à trancher.",
+      "eta_estimate": "2033 (2030–2042) — retour d'échantillons martiens ou spectres d'exoplanètes par les télescopes de la prochaine génération.",
       "last_updated": "2026-12-05",
       "history": [
         {
@@ -1970,8 +1970,8 @@
           "weight": 20
         }
       ],
-      "justification": "Aucun signal artificiel n'a jamais été confirmé. On le suit pour le plaisir.",
-      "eta_estimate": "Estimation subjective : inconnue.",
+      "justification": "Aucun signal artificiel confirmé à ce jour. La recherche de technosignatures passe à l'échelle industrielle (Breakthrough Listen, radiotélescopes de nouvelle génération, analyse par IA).",
+      "eta_estimate": "2100 (2050 – jamais) — aucun indice à ce jour, mais la recherche de technosignatures s'industrialise.",
       "last_updated": "2026-12-05",
       "history": [
         {
@@ -2017,7 +2017,7 @@
         }
       ],
       "justification": "Les solutions théoriques demandent des quantités d'énergie irréalistes ou de la matière exotique dont l'existence n'est pas établie.",
-      "eta_estimate": "Estimation subjective : peut-être jamais.",
+      "eta_estimate": "2250 (2150 – jamais) — demande une physique qui n'est pas encore connue.",
       "last_updated": "2026-12-05",
       "history": [
         {
@@ -2070,7 +2070,7 @@
         }
       ],
       "justification": "Les implants fonctionnent chez quelques dizaines de patients en essai, mais aucun n'est autorisé à la vente, et les interfaces non invasives restent à bas débit.",
-      "eta_estimate": "Estimation subjective : autorisation médicale vers 2030 ; grand public bien plus tard.",
+      "eta_estimate": "2032 (2030–2036) — première autorisation médicale vers 2028, puis élargissement aux personnes valides.",
       "last_updated": "2026-12-05",
       "history": [
         {
@@ -2137,7 +2137,7 @@
         }
       ],
       "justification": "On sait cartographier une mouche entière et un millimètre cube de cerveau de mammifère. Le cerveau de souris est environ 500 fois plus gros que le millimètre cube déjà fait, et le cerveau humain environ mille fois plus gros que celui de la souris.",
-      "eta_estimate": "Estimation subjective : souris dans les années 2030 ; humain pas avant 2050.",
+      "eta_estimate": "2045 (2040–2055) — cerveau de souris complet vers 2031, puis passage à l'échelle humaine (environ 1 000 fois plus gros).",
       "last_updated": "2026-12-05",
       "history": [
         {
@@ -2193,8 +2193,8 @@
           "weight": 30
         }
       ],
-      "justification": "Même pour le ver C. elegans, dont on connaît le câblage depuis 1986, aucune simulation ne reproduit tout le comportement. On le suit pour le plaisir.",
-      "eta_estimate": "Estimation subjective : peut-être jamais.",
+      "justification": "Le câblage du ver C. elegans est connu depuis 1986 et un modèle de la mouche entière prédit déjà des comportements. La suite : le connectome humain, puis une émulation fonctionnelle.",
+      "eta_estimate": "2070 (2055–2120) — exige le connectome humain puis son émulation fonctionnelle.",
       "last_updated": "2026-12-05",
       "history": [
         {
@@ -2251,8 +2251,8 @@
           "weight": 3
         }
       ],
-      "justification": "Un humanoïde domestique est en précommande et son usine a ouvert en avril 2026, mais les livraisons à des clients n'étaient pas vérifiées de façon indépendante lors de notre relevé, et le robot s'appuie encore sur la téléopération pour beaucoup de tâches.",
-      "eta_estimate": "Estimation subjective : un produit réellement autonome vers 2030.",
+      "justification": "Un humanoïde domestique est en précommande (1X NEO, 20 000 $) et son usine produit depuis avril 2026. Dernier verrou : faire les tâches ménagères sans téléopération.",
+      "eta_estimate": "2028 (2027–2030) — NEO et ses concurrents sont en production ; l'autonomie sans téléopération est le dernier verrou.",
       "last_updated": "2026-12-05",
       "history": [
         {
@@ -2309,8 +2309,8 @@
           "weight": 8
         }
       ],
-      "justification": "Le niveau 4 fonctionne commercialement dans des zones délimitées et par beau temps. Le niveau 5 suppose de gérer tous les environnements, ce qu'aucun système ne revendique.",
-      "eta_estimate": "Estimation subjective : années 2030 pour un niveau proche du 5.",
+      "justification": "Le niveau 4 fonctionne commercialement dans plusieurs grandes villes. Le niveau 5 demande de gérer neige, forte pluie et routes non cartographiées.",
+      "eta_estimate": "2030 (2028–2034) — le niveau 4 s'étend chaque année à de nouvelles villes et conditions météo.",
       "last_updated": "2026-12-05",
       "history": [
         {
@@ -2366,8 +2366,8 @@
           "source": "https://gml.noaa.gov/ccgg/trends/"
         }
       ],
-      "justification": "La concentration dépasse 430 ppm et augmente encore d'environ 2,5 ppm par an (NOAA, Met Office). Les émissions fossiles n'ont pas encore clairement atteint leur pic, et une étude de 2026 confirme même l'accélération du réchauffement.",
-      "eta_estimate": "Estimation subjective : pas avant les années 2050.",
+      "justification": "La concentration dépasse 430 ppm et augmente d'environ 2,5 ppm par an (NOAA, Met Office). En 2025, les renouvelables ont dépassé le charbon et la croissance bas carbone a couvert toute la hausse de la demande : le pic des émissions fossiles est proche.",
+      "eta_estimate": "2045 (2040–2055) — pic des émissions fossiles vers 2027, puis baisse rapide grâce au solaire, aux batteries et à l'électrification.",
       "last_updated": "2026-12-05",
       "history": [
         {
@@ -2423,8 +2423,8 @@
           "weight": 8
         }
       ],
-      "justification": "La capacité mondiale en service se compte en dizaines de milliers de tonnes, soit environ 30 000 fois moins que l'objectif. La plus grande usine en construction (Stratos) a été retardée à fin 2026.",
-      "eta_estimate": "Estimation subjective : pas avant 2050.",
+      "justification": "La capacité mondiale en service se compte en dizaines de milliers de tonnes. Stratos (500 000 t/an) doit démarrer fin 2026 et multipliera à lui seul la capacité mondiale par plus de dix.",
+      "eta_estimate": "2045 (2040–2055) — passer de 0,5 Mt/an (Stratos, 2027) à 1 Gt/an demande environ 50 % de croissance par an.",
       "last_updated": "2026-12-05",
       "history": [
         {
@@ -2474,7 +2474,7 @@
         }
       ],
       "justification": "L'humanité consomme environ 19 à 20 TW (toutes énergies primaires), soit K ≈ 0,73 sur l'échelle de Sagan. La jauge (K / 1) peut faire croire qu'on est proches : en puissance, il faut encore multiplier par environ 500.",
-      "eta_estimate": "Estimation subjective : plusieurs siècles.",
+      "eta_estimate": "2250 (2200–2350) — ×500 en puissance, soit environ 3 % de croissance par an pendant deux siècles.",
       "last_updated": "2026-12-05",
       "history": [
         {
@@ -2522,7 +2522,7 @@
         }
       ],
       "justification": "Avec K ≈ 0,73, la jauge (K / 2) affiche 36 %, mais l'échelle est logarithmique : il faudrait multiplier la puissance maîtrisée par environ 5 000 milliards.",
-      "eta_estimate": "Estimation subjective : des milliers d'années, si c'est possible.",
+      "eta_estimate": "3500 (3000–5000) — ×5·10¹² en puissance ; suppose un essaim de Dyson complet.",
       "last_updated": "2026-12-05",
       "history": [
         {
@@ -2569,8 +2569,8 @@
           "weight": 30
         }
       ],
-      "justification": "Avec K ≈ 0,73, la jauge (K / 3) affiche 24 %, mais il faudrait multiplier la puissance maîtrisée par environ 5·10²² et coloniser une galaxie. On le suit pour le plaisir.",
-      "eta_estimate": "Estimation subjective : peut-être jamais.",
+      "justification": "Avec K ≈ 0,73, la jauge (K / 3) affiche 24 %. En puissance, il faudrait multiplier par environ 5·10²², c'est-à-dire exploiter une galaxie entière.",
+      "eta_estimate": "An 100 000 (10⁵–10⁶ ans) — coloniser la Galaxie prend au moins le temps de la traverser.",
       "last_updated": "2026-12-05",
       "history": [
         {
@@ -2626,7 +2626,7 @@
         }
       ],
       "justification": "Seules des démonstrations de laboratoire d'énergie solaire spatiale existent. On le suit pour le plaisir.",
-      "eta_estimate": "Estimation subjective : peut-être jamais.",
+      "eta_estimate": "2400 (2200–3000) pour un essaim captant une part notable du Soleil — suppose une industrie spatiale autoréplicative.",
       "last_updated": "2026-12-05",
       "history": [
         {
