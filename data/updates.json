@@ -130,6 +130,14 @@
       "status_changes": [],
       "goals_changed": [],
       "note": "Backfill de novembre 2026 : 1 avancée (hypothèse de Riemann, preuve vérifiée dans Lean). Écartés : données de phase 1/2 du daraxonrasib en première ligne (essai non randomisé), Voyager 1 à un jour-lumière (jalon symbolique)."
+    },
+    {
+      "date": "2026-12-05",
+      "type": "backfill",
+      "added": [],
+      "status_changes": [],
+      "goals_changed": [],
+      "note": "Backfill de décembre 2026 (1er au 5 décembre) : aucune avancée retenue. Écartés : publication des données Gaia DR4 (jeu de données, 6/10) ; revendication P = BQP de Martin Shkreli (aucune donnée vérifiable, ni presse sérieuse confirmant un examen par des experts)."
     }
   ]
 }
