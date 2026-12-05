@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "goals": [
+    {
+      "id": "test-jalons",
+      "name": "[TEST] Objectif par jalons",
+      "domain": "energie",
+      "category": "realiste",
+      "description": "Objectif de test.",
+      "progress_mode": "milestones",
+      "progress_percent": 40,
+      "status": "en-progres",
+      "milestones": [
+        { "label": "Jalon 1", "done": true, "date": "2022-12-05", "weight": 1, "source": "https://example.org/1" },
+        { "label": "Jalon 2", "done": true, "date": "2026-03", "weight": 1, "source": "https://example.org/2" },
+        { "label": "Jalon 3", "done": false, "weight": 1, "source": "https://example.org/3" },
+        { "label": "Jalon 4", "done": false, "weight": 2, "source": "https://example.org/4" }
+      ],
+      "justification": "Test.",
+      "eta_estimate": "Test.",
+      "last_updated": "2026-12-05",
+      "history": [
+        { "date": "2026-01-01", "percent": 20, "reason": "Valeur initiale (test)." },
+        { "date": "2026-12-05", "percent": 40, "reason": "Jalon 2 (test).", "advance_id": "2026-03-10-test-entree-confirmee" }
+      ]
+    },
+    {
+      "id": "test-metrique",
+      "name": "[TEST] Objectif par mesure",
+      "domain": "civilisation",
+      "category": "fou",
+      "description": "Objectif de test.",
+      "progress_mode": "metric",
+      "metric": { "current_value": 0.73, "target_value": 1, "unit": "K", "formula": "K = (log10(P) - 6) / 10", "remaining": "reste ×500", "source": "https://example.org/metric" },
+      "progress_percent": 73,
+      "status": "lointain",
+      "milestones": [ { "label": "Repère", "done": false, "weight": 1, "source": "https://example.org/r" } ],
+      "justification": "Test.",
+      "eta_estimate": "Test.",
+      "last_updated": "2026-12-05",
+      "history": [ { "date": "2026-12-05", "percent": 73, "reason": "Valeur initiale (test)." } ]
+    }
+  ]
+}

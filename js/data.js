@@ -1,0 +1,104 @@
+// Constantes du projet (SPEC.md §2, §3, §4, §5) et chargement des données.
+
+export const DOMAINS = {
+  'ia': { label: 'Intelligence artificielle', short: 'IA', color: '#7aa2ff' },
+  'maths-info': { label: 'Mathématiques & informatique théorique', short: 'Maths & info', color: '#c58cff' },
+  'crypto-securite': { label: 'Cryptographie & cybersécurité', short: 'Crypto & sécu', color: '#ff7eb6' },
+  'physique': { label: 'Physique fondamentale & cosmologie', short: 'Physique', color: '#5ee0e6' },
+  'quantique': { label: 'Calcul & technologies quantiques', short: 'Quantique', color: '#9d8cff' },
+  'biologie-sante': { label: 'Biologie, médecine, biotech, génétique', short: 'Bio & santé', color: '#4fd18b' },
+  'longevite': { label: 'Vieillissement & longévité', short: 'Longévité', color: '#b9e65c' },
+  'neuro': { label: 'Neurosciences & interfaces cerveau-machine', short: 'Neuro', color: '#ffa07a' },
+  'energie': { label: 'Énergie (fusion, fission, solaire, batteries, réseaux)', short: 'Énergie', color: '#f6c445' },
+  'espace': { label: 'Spatial & astronomie', short: 'Espace', color: '#6cc4ff' },
+  'materiaux-chimie': { label: 'Matériaux & chimie', short: 'Matériaux', color: '#e0a96d' },
+  'climat-environnement': { label: 'Climat & environnement', short: 'Climat', color: '#3cc6a0' },
+  'robotique': { label: 'Robotique & systèmes autonomes', short: 'Robotique', color: '#ff8f6b' }
+};
+
+// Domaines supplémentaires utilisés uniquement par les objectifs.
+export const GOAL_DOMAINS = {
+  ...DOMAINS,
+  'sante': { label: 'Santé', short: 'Santé', color: '#4fd18b' },
+  'civilisation': { label: 'Civilisation', short: 'Civilisation', color: '#f0b44c' }
+};
+
+export const STATUSES = {
+  confirme: { label: 'Confirmé', short: 'Confirmé', desc: 'Revu par les pairs, vérifié indépendamment ou fait mesurable avéré.' },
+  revendique: { label: 'Revendiqué, en cours de vérification', short: 'Revendiqué', desc: 'Annoncé avec preprint, données ou preuve publique ; pas encore vérifié indépendamment.' },
+  rumeur: { label: 'Rumeur', short: 'Rumeur', desc: 'Rien de publié ; largement couvert par une presse sérieuse et potentiellement historique.' },
+  refute: { label: 'Réfuté', short: 'Réfuté', desc: 'Démontré faux ou retiré. L\'entrée reste, avec son historique.' }
+};
+
+export const AI_INVOLVEMENT = {
+  centrale: 'IA centrale',
+  partielle: 'IA partielle',
+  aucune: 'Sans IA',
+  inconnue: 'IA : inconnue'
+};
+
+export const SCORE_PARTS = {
+  rupture: { label: 'Rupture', max: 3 },
+  ampleur: { label: 'Ampleur', max: 3 },
+  solidite: { label: 'Solidité', max: 2 },
+  resonance: { label: 'Résonance experte', max: 2 }
+};
+
+export const GOAL_CATEGORIES = {
+  realiste: { label: 'Réaliste', desc: 'plausible avant 2040' },
+  ambitieux: { label: 'Ambitieux', desc: 'plausible ce siècle' },
+  fou: { label: 'Fou', desc: 'plusieurs siècles ou plus' },
+  ridicule: { label: 'Ridicule', desc: 'peut-être impossible, suivi pour le fun' }
+};
+
+export const GOAL_STATUSES = {
+  atteint: 'Atteint',
+  imminent: 'Imminent',
+  'en-progres': 'En progrès',
+  lointain: 'Lointain',
+  speculatif: 'Spéculatif'
+};
+
+export const SOURCE_TYPES = {
+  primaire: 'Sources primaires',
+  presse: 'Presse',
+  expert: 'Avis d\'experts'
+};
+
+async function fetchJson(path) {
+  let res;
+  try {
+    res = await fetch(path, { cache: 'no-cache' });
+  } catch (e) {
+    throw new Error(`Impossible de joindre ${path} (réseau indisponible ?).`);
+  }
+  if (!res.ok) throw new Error(`${path} : réponse HTTP ${res.status}.`);
+  const text = await res.text();
+  try {
+    return JSON.parse(text);
+  } catch (e) {
+    throw new Error(`${path} n'est pas un JSON valide : ${e.message}`);
+  }
+}
+
+export async function loadData() {
+  const [a, g, u] = await Promise.all([
+    fetchJson('data/advances.json'),
+    fetchJson('data/goals.json'),
+    fetchJson('data/updates.json')
+  ]);
+  const advances = (a.advances || []).slice().sort((x, y) => y.date.localeCompare(x.date) || y.id.localeCompare(x.id));
+  const goals = g.goals || [];
+  const runs = (u.runs || []).slice().sort((x, y) => y.date.localeCompare(x.date));
+  const advById = new Map(advances.map(x => [x.id, x]));
+  const goalById = new Map(goals.map(x => [x.id, x]));
+  // Index inverse : objectif -> avancées liées.
+  const advByGoal = new Map();
+  for (const adv of advances) {
+    for (const gi of adv.goals_impacted || []) {
+      if (!advByGoal.has(gi.goal_id)) advByGoal.set(gi.goal_id, []);
+      advByGoal.get(gi.goal_id).push({ advance: adv, note: gi.note });
+    }
+  }
+  return { advances, goals, runs, advById, goalById, advByGoal };
+}

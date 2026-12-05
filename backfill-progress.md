@@ -1,0 +1,21 @@
+# Backfill — avancement
+
+Remplissage initial mois par mois (SPEC.md §7). Après une interruption, reprendre au **premier mois non coché**.
+Pour chaque mois : recherche → notation → vérification sur source primaire → écriture → `python scripts/validate.py` → commit `backfill: 2026-MM (+N)` → push → cocher ici.
+
+- [ ] 2026-01 — janvier
+- [ ] 2026-02 — février
+- [ ] 2026-03 — mars
+- [ ] 2026-04 — avril
+- [ ] 2026-05 — mai
+- [ ] 2026-06 — juin
+- [ ] 2026-07 — juillet
+- [ ] 2026-08 — août
+- [ ] 2026-09 — septembre
+- [ ] 2026-10 — octobre
+- [ ] 2026-11 — novembre
+- [ ] 2026-12 — décembre (jusqu'au 5 décembre 2026, date du backfill)
+
+## Après le dernier mois
+
+- [ ] `data/goals.json` construit avec jalons sourcés, avancées reliées aux objectifs, validation OK.
