@@ -819,6 +819,145 @@
         "phase 3"
       ],
       "added_at": "2026-12-05"
+    },
+    {
+      "id": "2026-05-20-ia-refute-conjecture-distances-unitaires",
+      "title": "Une IA réfute la conjecture des distances unitaires d'Erdős, vieille de 80 ans",
+      "date": "2026-05-20",
+      "domains": [
+        "maths-info",
+        "ia"
+      ],
+      "status": "confirme",
+      "status_history": [
+        {
+          "date": "2026-05-20",
+          "status": "confirme",
+          "note": "Preuve vérifiée par un groupe de mathématiciens extérieurs (dont Tim Gowers, Noga Alon, Jacob Tsimerman, Arul Shankar, Thomas Bloom) ; pas encore de publication revue par les pairs."
+        }
+      ],
+      "ai_involvement": "centrale",
+      "score": {
+        "total": 9,
+        "breakdown": {
+          "rupture": 3,
+          "ampleur": 2,
+          "solidite": 2,
+          "resonance": 2
+        }
+      },
+      "summary": "Combien de paires de points peuvent être exactement à distance 1 l'une de l'autre, quand on place n points dans un plan ? En 1946, Paul Erdős a proposé une construction en grille et conjecturé qu'on ne pouvait pas faire vraiment mieux. Pendant 80 ans, personne n'a amélioré sa construction. Le 20 mai 2026, OpenAI a annoncé qu'un de ses modèles de raisonnement internes, non spécialisé en mathématiques, avait trouvé une famille infinie de configurations qui battent la grille d'un facteur polynomial, ce qui réfute la conjecture. Des mathématiciens de premier plan ont vérifié la preuve.",
+      "why_major": "C'est la première fois qu'une IA résout un problème célèbre et central (l'un des préférés d'Erdős), et non un problème obscur, avec une idée mathématique jugée profonde par les spécialistes.",
+      "deep_dive": "**L'énoncé.** On note u(n) le nombre maximal de paires à distance 1 parmi n points du plan. La grille donne environ n^(1+c/log log n) paires, et Erdős conjecturait que u(n) = n^(1+o(1)). La meilleure borne supérieure connue, O(n^(4/3)), date de 1984 (Spencer, Szemerédi, Trotter).\n\n**Le résultat.** Pour une infinité de valeurs de n, il existe des configurations avec au moins **n^(1+δ)** paires, pour un δ > 0 fixe. La preuve d'origine ne donne pas de δ explicite ; un raffinement de Will Sawin (Princeton) obtient δ ≈ 0,014.\n\n**L'idée.** Là où Erdős utilisait les entiers de Gauss (une grille carrée), la preuve utilise des corps de nombres de degré plus élevé, dont l'existence est garantie par la théorie des tours de corps de classes infinies (Golod-Chafarevitch). Tim Gowers y voit « un jalon pour les mathématiques par IA ».",
+      "caveats": "La conjecture tombe, mais l'écart entre n^(1+δ) et la borne n^(4/3) reste immense : le problème n'est pas « résolu » au sens de la valeur exacte. Le modèle est interne à OpenAI et la preuve n'a pas encore paru dans une revue.",
+      "numbers": [
+        {
+          "label": "Âge de la conjecture",
+          "value": "80 ans (Erdős, 1946)"
+        },
+        {
+          "label": "Nouvelle borne inférieure",
+          "value": "n^(1+δ), avec δ ≈ 0,014 après raffinement"
+        },
+        {
+          "label": "Borne supérieure (inchangée depuis 1984)",
+          "value": "O(n^(4/3))"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Model disproves discrete geometry conjecture (OpenAI, annonce et liens vers la preuve)",
+          "url": "https://openai.com/index/model-disproves-discrete-geometry-conjecture/",
+          "type": "primaire"
+        },
+        {
+          "title": "OpenAI's AI model challenges Erdős's 80-year-old unit distance hypothesis (ForkLog)",
+          "url": "https://forklog.com/en/news/openais-ai-model-challenges-erdoss-80-year-old-unit-distance-hypothesis",
+          "type": "presse"
+        }
+      ],
+      "tags": [
+        "Erdős",
+        "géométrie discrète",
+        "distances unitaires",
+        "théorie des nombres",
+        "OpenAI"
+      ],
+      "added_at": "2026-12-05"
+    },
+    {
+      "id": "2026-05-31-daraxonrasib-double-survie-pancreas",
+      "title": "Cancer du pancréas : un inhibiteur de RAS double la survie en phase 3",
+      "date": "2026-05-31",
+      "domains": [
+        "biologie-sante"
+      ],
+      "status": "confirme",
+      "status_history": [
+        {
+          "date": "2026-05-31",
+          "status": "confirme",
+          "note": "Essai de phase 3 RASolute 302 publié dans le New England Journal of Medicine."
+        }
+      ],
+      "ai_involvement": "aucune",
+      "score": {
+        "total": 9,
+        "breakdown": {
+          "rupture": 3,
+          "ampleur": 2,
+          "solidite": 2,
+          "resonance": 2
+        }
+      },
+      "summary": "Le cancer du pancréas métastatique est l'un des plus mortels : après échec d'une première chimiothérapie, l'espérance de vie se compte en mois. Plus de 90 % de ces tumeurs sont poussées par une mutation du gène KRAS, longtemps jugé impossible à cibler par un médicament. Le daraxonrasib, de Revolution Medicines, bloque la forme active de plusieurs protéines RAS à la fois. Dans l'essai de phase 3 RASolute 302, il a fait passer la survie médiane de 6,6 à 13,2 mois par rapport à la chimiothérapie chez les patients déjà traités.",
+      "why_major": "C'est la première fois qu'un médicament ciblant RAS double la survie dans le cancer du pancréas, un domaine où les progrès se comptaient en semaines depuis des décennies.",
+      "deep_dive": "**Le médicament.** Le daraxonrasib (RMC-6236) est un inhibiteur « multi-sélectif » de la forme RAS(ON), c'est-à-dire la forme activée qui transmet le signal de prolifération. Contrairement aux inhibiteurs précédents limités à la mutation KRAS G12C (rare dans le pancréas), il agit sur la plupart des mutations G12 courantes.\n\n**L'essai.** Phase 3 ouverte, randomisée, chez des patients atteints d'un adénocarcinome pancréatique métastatique ayant déjà reçu un traitement. Dans la population porteuse d'une mutation RAS G12, la survie globale médiane est de **13,2 mois contre 6,6** (rapport de risque 0,40, soit environ 60 % de risque de décès en moins) ; la survie sans progression passe d'environ 3,5 à 7,2 mois.\n\nRevolution Medicines prévoit de demander l'autorisation à la FDA en deuxième ligne de traitement.",
+      "caveats": "Il ne s'agit pas d'une guérison : la maladie finit par progresser chez la plupart des patients, et des résistances aux inhibiteurs de RAS sont attendues. L'essai était ouvert (patients et médecins savaient quel traitement était reçu) et les résultats en première ligne restent à établir.",
+      "numbers": [
+        {
+          "label": "Survie globale médiane",
+          "value": "13,2 mois vs 6,6 mois (chimiothérapie)"
+        },
+        {
+          "label": "Rapport de risque de décès",
+          "value": "0,40"
+        },
+        {
+          "label": "Survie sans progression",
+          "value": "≈ 7,2 mois vs ≈ 3,5 mois"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Daraxonrasib or Chemotherapy in Previously Treated Metastatic Pancreatic Cancer (NEJM, PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42223072/",
+          "type": "primaire"
+        },
+        {
+          "title": "Article du NEJM (DOI)",
+          "url": "https://doi.org/10.1056/NEJMoa2605555",
+          "type": "primaire"
+        },
+        {
+          "title": "A defining moment for RAS medicine (Frederick National Laboratory, NCI)",
+          "url": "https://frederick.cancer.gov/news/defining-moment-ras-medicine-daraxonrasib-delivers-historic-phase-3-results",
+          "type": "expert"
+        },
+        {
+          "title": "Daraxonrasib meets all primary and key secondary end points (OncLive)",
+          "url": "https://www.onclive.com/view/daraxonrasib-meets-all-primary-key-secondary-efficacy-end-points-in-pretreated-pdac",
+          "type": "presse"
+        }
+      ],
+      "tags": [
+        "cancer du pancréas",
+        "KRAS",
+        "RAS",
+        "oncologie",
+        "phase 3"
+      ],
+      "added_at": "2026-12-05"
     }
   ]
 }

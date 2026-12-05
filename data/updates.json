@@ -56,6 +56,17 @@
       "status_changes": [],
       "goals_changed": [],
       "note": "Backfill d'avril 2026 : 2 avancées (Artemis II, première phase 3 positive d'édition génique in vivo)."
+    },
+    {
+      "date": "2026-12-05",
+      "type": "backfill",
+      "added": [
+        "2026-05-20-ia-refute-conjecture-distances-unitaires",
+        "2026-05-31-daraxonrasib-double-survie-pancreas"
+      ],
+      "status_changes": [],
+      "goals_changed": [],
+      "note": "Backfill de mai 2026 : 2 avancées (conjecture des distances unitaires réfutée par une IA, daraxonrasib dans le cancer du pancréas)."
     }
   ]
 }
