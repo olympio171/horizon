@@ -91,3 +91,10 @@ export function etaYear(s) {
   const head = (cut === -1 ? s : s.slice(0, cut)).trim();
   return /\d/.test(head) && head.length <= 40 ? head : '';
 }
+
+// Sépare l'année cible de sa précision : « 2032 chez l'humain » → { main: '2032', qual: "chez l'humain" }.
+export function etaSplit(s) {
+  const head = etaYear(s);
+  const m = head.match(/^(\d{4})\s+(.+)$/);
+  return m ? { main: m[1], qual: m[2] } : { main: head, qual: '' };
+}

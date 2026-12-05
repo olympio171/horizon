@@ -2,7 +2,7 @@
 import { esc, norm } from '../util.js';
 import { GOAL_DOMAINS, GOAL_CATEGORIES } from '../data.js';
 import { GoalCard } from '../components/cards.js';
-import { gaugeBar, toneFor } from '../components/gauge.js';
+import { gaugeRuler } from '../components/gauge.js';
 import { ToggleGroup, SelectBox, readParams, writeHash, bindFilters } from '../components/filters.js';
 import { lastMove } from './home.js';
 
@@ -26,7 +26,7 @@ export function renderObjectifs(root, data, { params }) {
       const dom = GOAL_DOMAINS[d];
       return `<li><button type="button" class="ov-row" data-domain="${esc(d)}" aria-label="Filtrer sur ${esc(dom ? dom.short : d)}">
         <span class="ov-name"><span class="chip-dot" style="background:${dom ? dom.color : '#888'}" aria-hidden="true"></span>${esc(dom ? dom.short : d)} <small>${n}</small></span>
-        ${gaugeBar(avg, { label: `Moyenne ${dom ? dom.short : d}`, tone: toneFor(avg) })}
+        ${gaugeRuler(avg, { label: `Moyenne ${dom ? dom.short : d}` })}
         <span class="ov-pct">${Math.round(avg)} %</span></button></li>`;
     }).join('');
 

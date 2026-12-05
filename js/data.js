@@ -1,26 +1,26 @@
 // Constantes du projet (SPEC.md §2, §3, §4, §5) et chargement des données.
 
 export const DOMAINS = {
-  'ia': { label: 'Intelligence artificielle', short: 'IA', color: '#7aa2ff' },
-  'maths-info': { label: 'Mathématiques & informatique théorique', short: 'Maths & info', color: '#c58cff' },
-  'crypto-securite': { label: 'Cryptographie & cybersécurité', short: 'Crypto & sécu', color: '#ff7eb6' },
-  'physique': { label: 'Physique fondamentale & cosmologie', short: 'Physique', color: '#5ee0e6' },
-  'quantique': { label: 'Calcul & technologies quantiques', short: 'Quantique', color: '#9d8cff' },
-  'biologie-sante': { label: 'Biologie, médecine, biotech, génétique', short: 'Bio & santé', color: '#4fd18b' },
-  'longevite': { label: 'Vieillissement & longévité', short: 'Longévité', color: '#b9e65c' },
-  'neuro': { label: 'Neurosciences & interfaces cerveau-machine', short: 'Neuro', color: '#ffa07a' },
-  'energie': { label: 'Énergie (fusion, fission, solaire, batteries, réseaux)', short: 'Énergie', color: '#f6c445' },
-  'espace': { label: 'Spatial & astronomie', short: 'Espace', color: '#6cc4ff' },
-  'materiaux-chimie': { label: 'Matériaux & chimie', short: 'Matériaux', color: '#e0a96d' },
-  'climat-environnement': { label: 'Climat & environnement', short: 'Climat', color: '#3cc6a0' },
-  'robotique': { label: 'Robotique & systèmes autonomes', short: 'Robotique', color: '#ff8f6b' }
+  'ia': { label: 'Intelligence artificielle', short: 'IA', color: '#2a5bd7' },
+  'maths-info': { label: 'Mathématiques & informatique théorique', short: 'Maths & info', color: '#7b3fc4' },
+  'crypto-securite': { label: 'Cryptographie & cybersécurité', short: 'Crypto & sécu', color: '#c2337a' },
+  'physique': { label: 'Physique fondamentale & cosmologie', short: 'Physique', color: '#0b8a94' },
+  'quantique': { label: 'Calcul & technologies quantiques', short: 'Quantique', color: '#4b3fb0' },
+  'biologie-sante': { label: 'Biologie, médecine, biotech, génétique', short: 'Bio & santé', color: '#16824a' },
+  'longevite': { label: 'Vieillissement & longévité', short: 'Longévité', color: '#6a8f00' },
+  'neuro': { label: 'Neurosciences & interfaces cerveau-machine', short: 'Neuro', color: '#d4572a' },
+  'energie': { label: 'Énergie (fusion, fission, solaire, batteries, réseaux)', short: 'Énergie', color: '#c99300' },
+  'espace': { label: 'Spatial & astronomie', short: 'Espace', color: '#1f78b4' },
+  'materiaux-chimie': { label: 'Matériaux & chimie', short: 'Matériaux', color: '#9a6024' },
+  'climat-environnement': { label: 'Climat & environnement', short: 'Climat', color: '#0d7f66' },
+  'robotique': { label: 'Robotique & systèmes autonomes', short: 'Robotique', color: '#b8401c' }
 };
 
 // Domaines supplémentaires utilisés uniquement par les objectifs.
 export const GOAL_DOMAINS = {
   ...DOMAINS,
-  'sante': { label: 'Santé', short: 'Santé', color: '#4fd18b' },
-  'civilisation': { label: 'Civilisation', short: 'Civilisation', color: '#f0b44c' }
+  'sante': { label: 'Santé', short: 'Santé', color: '#16824a' },
+  'civilisation': { label: 'Civilisation', short: 'Civilisation', color: '#15130f' }
 };
 
 export const STATUSES = {

@@ -1,7 +1,7 @@
 // AdvanceCard et GoalCard.
-import { esc, fmtDate, etaYear } from '../util.js';
+import { esc, fmtDate, etaSplit } from '../util.js';
 import { StatusBadge, DomainChip, AiChip, ScoreChip, CategoryTag, GoalStatusTag } from './badges.js';
-import { gaugeRing, gaugeBar, toneFor } from './gauge.js';
+import { gaugeRuler } from './gauge.js';
 import { GOAL_DOMAINS } from '../data.js';
 
 export function AdvanceCard(a, { compact = false } = {}) {
@@ -28,18 +28,18 @@ export function GoalCard(g, { recentDelta = null } = {}) {
     ? `<p class="goal-metric"><b>${esc(fmtNum(g.metric.current_value))}</b> / ${esc(fmtNum(g.metric.target_value))} ${esc(g.metric.unit || '')}${g.metric.remaining ? ` · <span class="remaining">${esc(g.metric.remaining)}</span>` : ''}</p>`
     : '';
   const delta = recentDelta ? `<span class="delta ${recentDelta > 0 ? 'up' : 'down'}">${recentDelta > 0 ? '+' : ''}${recentDelta} pt</span>` : '';
+  const eta = etaSplit(g.eta_estimate);
   return `
   <article class="card goal-card">
-    <div class="goal-top">
-      ${gaugeRing(g.progress_percent, { size: 76, stroke: 7, label: g.name, tone: toneFor(g.progress_percent) })}
-      <div class="goal-head">
-        <h3 class="goal-name"><a href="${href}">${esc(g.name)}</a></h3>
-        <div class="goal-tags">${CategoryTag(g.category)}${GoalStatusTag(g.status)}${delta}</div>
-      </div>
-    </div>
-    ${metric}
-    ${etaYear(g.eta_estimate) ? `<p class="goal-eta">Pronostic : <b>${esc(etaYear(g.eta_estimate))}</b></p>` : ''}
     <p class="goal-domain"><span class="chip-dot" style="background:${d ? d.color : '#888'}" aria-hidden="true"></span>${esc(d ? d.short : g.domain)}</p>
+    <h3 class="goal-name"><a href="${href}">${esc(g.name)}</a></h3>
+    <div class="goal-tags">${CategoryTag(g.category)}${GoalStatusTag(g.status)}${delta}</div>
+    <div class="gc-figs">
+      <span class="gc-pct">${Math.round(g.progress_percent)}<small>%</small></span>
+      ${eta.main ? `<span class="gc-eta${eta.main.length > 4 ? ' long' : ''}"><small>pronostic${eta.qual ? ` · ${esc(eta.qual)}` : ''}</small>${esc(eta.main)}</span>` : ''}
+    </div>
+    ${gaugeRuler(g.progress_percent, { label: g.name })}
+    ${metric}
   </article>`;
 }
 
@@ -48,4 +48,3 @@ export function fmtNum(n) {
   return n.toLocaleString('fr-FR', { maximumFractionDigits: 3 });
 }
 
-export { gaugeBar };

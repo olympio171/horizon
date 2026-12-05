@@ -1,49 +1,37 @@
-// SparkBars (histogramme empilé par domaine), StepChart (historique en escalier), Timeline (statuts).
+// SparkBars (histogramme mensuel), StepChart (historique en escalier), Timeline (statuts).
 import { esc, fmtMonthShort, fmtMonth, fmtDate } from '../util.js';
-import { DOMAINS, STATUSES } from '../data.js';
+import { STATUSES } from '../data.js';
 
-// months: ['2026-01', …] ; advances: liste. Barres empilées par domaine principal (domains[0]).
-export function SparkBars(months, advances) {
-  const counts = months.map(m => {
-    const per = {};
-    for (const a of advances) if (a.date.startsWith(m)) {
-      const d = a.domains[0];
-      per[d] = (per[d] || 0) + 1;
-    }
-    return per;
-  });
-  const totals = counts.map(c => Object.values(c).reduce((s, v) => s + v, 0));
+// months: ['2026-01', …] ; advances: liste. Une barre encre par mois, le mois en cours en orange.
+export function SparkBars(months, advances, { current = '' } = {}) {
+  const totals = months.map(m => advances.filter(a => a.date.startsWith(m)).length);
   const max = Math.max(4, ...totals);
-  const W = 320, H = 132, padB = 18, padT = 14;
+  const W = 320, H = 132, padB = 18, padT = 16;
   const bw = W / months.length;
-  const barW = Math.min(18, bw * 0.62);
+  const barW = Math.min(16, bw * 0.56);
   const scale = (H - padB - padT) / max;
-  const order = Object.keys(DOMAINS);
   let bars = '';
   months.forEach((m, i) => {
     const x = i * bw + (bw - barW) / 2;
-    let y = H - padB;
-    for (const d of order) {
-      const v = counts[i][d];
-      if (!v) continue;
-      const h = v * scale;
-      y -= h;
-      bars += `<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${barW.toFixed(1)}" height="${Math.max(0, h - 1).toFixed(1)}" rx="1.5" fill="${DOMAINS[d].color}"><title>${esc(fmtMonth(m))} · ${esc(DOMAINS[d].short)} : ${v}</title></rect>`;
+    const cx = (x + barW / 2).toFixed(1);
+    const n = totals[i];
+    if (n) {
+      const h = n * scale;
+      bars += `<rect class="sb-bar${m === current ? ' sb-cur' : ''}" x="${x.toFixed(1)}" y="${(H - padB - h).toFixed(1)}" width="${barW.toFixed(1)}" height="${h.toFixed(1)}"><title>${esc(fmtMonth(m))} : ${n}</title></rect>`;
+      bars += `<text class="sb-total" x="${cx}" y="${(H - padB - h - 4).toFixed(1)}" text-anchor="middle">${n}</text>`;
+    } else {
+      bars += `<line class="sb-zero" x1="${x.toFixed(1)}" x2="${(x + barW).toFixed(1)}" y1="${H - padB - 3}" y2="${H - padB - 3}" />`;
     }
-    if (totals[i]) bars += `<text class="sb-total" x="${(x + barW / 2).toFixed(1)}" y="${(y - 4).toFixed(1)}" text-anchor="middle">${totals[i]}</text>`;
-    bars += `<a href="#/chronologie?mois=${m}" aria-label="${esc(fmtMonth(m))} : ${totals[i]} avancée(s)"><rect class="sb-hit" x="${(i * bw).toFixed(1)}" y="0" width="${bw.toFixed(1)}" height="${H}" /></a>`;
-    bars += `<text class="sb-label" x="${(x + barW / 2).toFixed(1)}" y="${H - 4}" text-anchor="middle">${esc(fmtMonthShort(m).replace('.', ''))}</text>`;
+    bars += `<a href="#/chronologie?mois=${m}" aria-label="${esc(fmtMonth(m))} : ${n} avancée(s)"><rect class="sb-hit" x="${(i * bw).toFixed(1)}" y="0" width="${bw.toFixed(1)}" height="${H}" /></a>`;
+    bars += `<text class="sb-label" x="${cx}" y="${H - 4}" text-anchor="middle">${esc(fmtMonthShort(m).replace('.', '').slice(0, 4))}</text>`;
   });
-  const used = order.filter(d => counts.some(c => c[d]));
-  const legend = used.map(d => `<li><span class="chip-dot" style="background:${DOMAINS[d].color}"></span>${esc(DOMAINS[d].short)}</li>`).join('');
   const total = totals.reduce((s, v) => s + v, 0);
   return `
   <figure class="sparkbars">
-    <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Avancées par mois, empilées par domaine : ${total} au total">
+    <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Avancées par mois : ${total} au total">
       <line class="sb-base" x1="0" x2="${W}" y1="${H - padB + 0.5}" y2="${H - padB + 0.5}" />
       ${bars}
     </svg>
-    <figcaption><ul class="legend">${legend}</ul></figcaption>
   </figure>`;
 }
 

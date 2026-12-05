@@ -3,7 +3,7 @@ import { esc, fmtDate, md, hostOf } from '../util.js';
 import { SOURCE_TYPES } from '../data.js';
 import { StatusBadge, DomainChip, AiChip, ScoreChip } from '../components/badges.js';
 import { Timeline } from '../components/charts.js';
-import { gaugeRing, toneFor } from '../components/gauge.js';
+import { gaugeRuler } from '../components/gauge.js';
 
 export function renderAvancee(root, data, { arg }) {
   const a = data.advById.get(arg);
@@ -30,8 +30,8 @@ export function renderAvancee(root, data, { arg }) {
     const g = data.goalById.get(gi.goal_id);
     if (!g) return '';
     return `<li class="impact">
-      ${gaugeRing(g.progress_percent, { size: 44, stroke: 5, label: g.name, tone: toneFor(g.progress_percent) })}
-      <div><a href="#/objectif/${encodeURIComponent(g.id)}">${esc(g.name)}</a>${gi.note ? `<p>${esc(gi.note)}</p>` : ''}</div>
+      <span class="impact-pct">${Math.round(g.progress_percent)}<small>%</small></span>
+      <div><a href="#/objectif/${encodeURIComponent(g.id)}">${esc(g.name)}</a>${gi.note ? `<p>${esc(gi.note)}</p>` : ''}${gaugeRuler(g.progress_percent, { label: g.name })}</div>
     </li>`;
   }).join('');
 

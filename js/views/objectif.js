@@ -1,14 +1,16 @@
 // Fiche objectif.
-import { esc, fmtDate, md, todayParis, hostOf, etaYear } from '../util.js';
+import { esc, fmtDate, md, todayParis, hostOf, etaYear, etaSplit } from '../util.js';
 
 // Met en valeur l'année cible (le début du pronostic), le reste en texte courant.
 function etaHtml(s) {
   const y = etaYear(s);
-  return y ? `<b class="eta-year">${esc(y)}</b>${esc(s.slice(y.length))}` : esc(s);
+  if (!y) return esc(s);
+  const { main, qual } = etaSplit(s);
+  return `<b class="eta-year">${esc(main)}</b>${qual ? `<b>${esc(qual)}</b> ` : ''}${esc(s.slice(y.length).trim())}`;
 }
 import { GOAL_DOMAINS, GOAL_CATEGORIES } from '../data.js';
 import { CategoryTag, GoalStatusTag } from '../components/badges.js';
-import { gaugeRing, toneFor } from '../components/gauge.js';
+import { gaugeRuler } from '../components/gauge.js';
 import { StepChart } from '../components/charts.js';
 import { AdvanceCard, fmtNum } from '../components/cards.js';
 
@@ -19,6 +21,7 @@ export function renderObjectif(root, data, { arg }) {
     return 'Objectif introuvable';
   }
   const dom = GOAL_DOMAINS[g.domain];
+  const eta = etaSplit(g.eta_estimate);
   const ms = g.milestones || [];
   const totalW = ms.reduce((s, m) => s + (m.weight || 0), 0);
 
@@ -51,13 +54,15 @@ export function renderObjectif(root, data, { arg }) {
   <article class="page narrow goal">
     <nav class="crumbs" aria-label="Fil d'Ariane"><a href="#/objectifs">Objectifs</a> <span aria-hidden="true">/</span> ${esc(dom ? dom.short : g.domain)}</nav>
     <header class="goal-hero">
-      ${gaugeRing(g.progress_percent, { size: 148, stroke: 11, label: g.name, tone: toneFor(g.progress_percent) })}
-      <div>
-        <div class="goal-tags">${CategoryTag(g.category)}${GoalStatusTag(g.status)}</div>
-        <h1>${esc(g.name)}</h1>
-        <p class="lede">${esc(g.description)}</p>
-        <p class="muted small">${esc(GOAL_CATEGORIES[g.category]?.desc || '')} · mis à jour le ${esc(fmtDate(g.last_updated))}</p>
+      <div class="goal-tags">${CategoryTag(g.category)}${GoalStatusTag(g.status)}</div>
+      <h1>${esc(g.name)}</h1>
+      <p class="lede">${esc(g.description)}</p>
+      <div class="goal-figures">
+        <p class="big-pct"><span class="big-pct-l">avancement</span>${Math.round(g.progress_percent)}<small>%</small></p>
+        ${eta.main ? `<p class="big-eta${eta.main.length > 4 ? ' long' : ''}"><small>notre pronostic${eta.qual ? ` · ${esc(eta.qual)}` : ''}</small>${esc(eta.main)}</p>` : ''}
       </div>
+      ${gaugeRuler(g.progress_percent, { label: g.name, big: true })}
+      <p class="muted small">${esc(GOAL_CATEGORIES[g.category]?.desc || '')} · mis à jour le ${esc(fmtDate(g.last_updated))}</p>
     </header>
 
     ${metric}
