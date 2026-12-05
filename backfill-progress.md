@@ -5,7 +5,7 @@ Pour chaque mois : recherche → notation → vérification sur source primaire 
 
 - [x] 2026-01 — janvier (5)
 - [x] 2026-02 — février (2)
-- [ ] 2026-03 — mars
+- [x] 2026-03 — mars (2)
 - [ ] 2026-04 — avril
 - [ ] 2026-05 — mai
 - [ ] 2026-06 — juin

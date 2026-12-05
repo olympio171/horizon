@@ -24,6 +24,17 @@
       "status_changes": [],
       "goals_changed": [],
       "note": "Backfill de février 2026 : 2 avancées seulement ont passé le filtre (mois pauvre en résultats majeurs vérifiables)."
+    },
+    {
+      "date": "2026-12-05",
+      "type": "backfill",
+      "added": [
+        "2026-03-06-rechauffement-acceleration-confirmee",
+        "2026-03-09-supraconductivite-151k-pression-ambiante"
+      ],
+      "status_changes": [],
+      "goals_changed": [],
+      "note": "Backfill de mars 2026 : 2 avancées retenues (record de supraconductivité à pression ambiante, accélération du réchauffement)."
     }
   ]
 }

@@ -468,6 +468,149 @@
         "auto-réplication"
       ],
       "added_at": "2026-12-05"
+    },
+    {
+      "id": "2026-03-06-rechauffement-acceleration-confirmee",
+      "title": "Le réchauffement climatique s'est accéléré depuis 2015, confirme une analyse statistique",
+      "date": "2026-03-06",
+      "domains": [
+        "climat-environnement"
+      ],
+      "status": "confirme",
+      "status_history": [
+        {
+          "date": "2026-03-06",
+          "status": "confirme",
+          "note": "Article revu par les pairs dans Geophysical Research Letters ; résultat contesté par certains climatologues (Michael Mann)."
+        }
+      ],
+      "ai_involvement": "aucune",
+      "score": {
+        "total": 7,
+        "breakdown": {
+          "rupture": 1,
+          "ampleur": 3,
+          "solidite": 2,
+          "resonance": 1
+        }
+      },
+      "summary": "Depuis les années 1970, la planète se réchauffait d'environ 0,2 °C par décennie. Grant Foster et Stefan Rahmstorf (Institut de Potsdam) ont retiré des séries de températures l'effet des phénomènes naturels qui brouillent la tendance : El Niño, éruptions volcaniques, cycles du Soleil. Il reste un signal clair : depuis environ 2015, le rythme a presque doublé, autour de 0,35 °C par décennie, et ce dans les cinq grandes bases de données mondiales. C'est la première fois que cette accélération est jugée statistiquement significative.",
+      "why_major": "Si ce rythme se maintient, le seuil de 1,5 °C de l'accord de Paris serait franchi durablement avant 2030, plusieurs années plus tôt que prévu ; cela touche toute la planification climatique.",
+      "deep_dive": "La difficulté est connue : sur dix ans, la variabilité naturelle peut masquer ou imiter une tendance. Les auteurs utilisent une régression qui estime et soustrait l'influence d'**ENSO** (El Niño / La Niña), des **aérosols volcaniques** et de l'**activité solaire**, puis cherchent un changement de pente dans la série corrigée.\n\nSur les cinq jeux de données (dont ceux de la NASA et de la NOAA), la vitesse récente se situe entre environ 0,34 et 0,42 °C par décennie, avec un point de rupture vers 2013-2015 selon les séries.\n\nL'étude ne dit pas **pourquoi** ça accélère. Les pistes discutées ailleurs : baisse des aérosols de pollution (notamment soufrés, dans le transport maritime) qui masquaient une partie du réchauffement, et diminution de la couverture nuageuse basse.",
+      "caveats": "Michael Mann conteste l'existence d'une accélération et attribue les records récents à El Niño ; d'autres chercheurs rappellent qu'une décennie peut être une anomalie. Les auteurs eux-mêmes admettent que la tendance pourrait ne pas durer.",
+      "numbers": [
+        {
+          "label": "Rythme 1970-2015",
+          "value": "≈ 0,2 °C par décennie"
+        },
+        {
+          "label": "Rythme depuis ≈ 2015",
+          "value": "≈ 0,35 °C par décennie (0,34 à 0,42 selon les séries)"
+        },
+        {
+          "label": "Jeux de données concordants",
+          "value": "5 sur 5"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Global Warming has Accelerated Significantly (Geophysical Research Letters)",
+          "url": "https://doi.org/10.1029/2025GL118804",
+          "type": "primaire"
+        },
+        {
+          "title": "In a first, researchers confirm global warming has accelerated in last decade (communiqué AGU)",
+          "url": "https://news.agu.org/press-release/in-a-first-researchers-confirm-global-warming-has-accelerated-in-last-decade/",
+          "type": "primaire"
+        },
+        {
+          "title": "Pace of global warming has nearly doubled since 2015 (Carbon Brief)",
+          "url": "https://www.carbonbrief.org/?p=61488",
+          "type": "presse"
+        }
+      ],
+      "tags": [
+        "réchauffement",
+        "accélération",
+        "1,5 °C",
+        "températures mondiales"
+      ],
+      "added_at": "2026-12-05"
+    },
+    {
+      "id": "2026-03-09-supraconductivite-151k-pression-ambiante",
+      "title": "Record de supraconductivité à pression ambiante : 151 K, premier progrès depuis 1993",
+      "date": "2026-03-09",
+      "domains": [
+        "materiaux-chimie",
+        "physique"
+      ],
+      "status": "confirme",
+      "status_history": [
+        {
+          "date": "2026-03-09",
+          "status": "confirme",
+          "note": "Article revu par les pairs publié dans PNAS (Université de Houston) ; pas encore de réplication indépendante connue."
+        }
+      ],
+      "ai_involvement": "aucune",
+      "score": {
+        "total": 8,
+        "breakdown": {
+          "rupture": 3,
+          "ampleur": 2,
+          "solidite": 2,
+          "resonance": 1
+        }
+      },
+      "summary": "Un supraconducteur conduit l'électricité sans aucune perte, mais seulement en dessous d'une température critique. Depuis 1993, le record à pression normale appartenait à une céramique au mercure, Hg-1223, avec 133 K (−140 °C). L'équipe de Paul Chu à l'Université de Houston a fait monter ce même matériau à 151 K (−122 °C) sans pression : elle le comprime très fort, le refroidit, puis relâche brutalement la pression. Le matériau garde alors la structure qu'il avait sous pression, et sa supraconductivité améliorée.",
+      "why_major": "Un record vieux de 33 ans tombe, et la méthode (la « trempe en pression ») ouvre une voie générale pour conserver à pression normale des propriétés qu'on ne savait obtenir qu'en écrasant les matériaux.",
+      "deep_dive": "Sous forte pression, Hg-1223 devient supraconducteur à plus haute température (jusqu'à environ 164 K dans les années 1990), mais cet état disparaissait dès qu'on relâchait la pression. La **trempe en pression** (pressure quench) consiste à atteindre cette phase dans une cellule à enclumes de diamant, à refroidir l'échantillon à très basse température, puis à retirer la pression d'un coup : la structure reste « figée ».\n\nSelon le communiqué de l'université, l'état obtenu reste stable dans les conditions ordinaires une fois la pression retirée. Des mesures aux rayons X au synchrotron d'Argonne ont aidé à suivre la structure pendant la trempe.\n\nÀ distinguer des annonces sensationnelles de 2023 (LK-99, hydrure de lutétium) : ici il s'agit d'un matériau bien connu, d'une équipe de référence, et d'un gain de 18 K documenté.",
+      "caveats": "On reste à environ 140 °C de la température ambiante. Le mécanisme qui « fige » la phase n'est pas expliqué, les échantillons sont minuscules (cellule à enclumes de diamant) et une réplication indépendante est attendue.",
+      "numbers": [
+        {
+          "label": "Nouvelle température critique à pression ambiante",
+          "value": "151 K (≈ −122 °C)"
+        },
+        {
+          "label": "Ancien record (Hg-1223, 1993)",
+          "value": "133 K (≈ −140 °C)"
+        },
+        {
+          "label": "Écart restant à la température ambiante",
+          "value": "≈ 140 °C"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Article dans PNAS (Deng, Chu et al.)",
+          "url": "https://doi.org/10.1073/pnas.2536178123",
+          "type": "primaire"
+        },
+        {
+          "title": "Ambient-pressure 151-K superconductivity in HgBa2Ca2Cu3O8+δ via pressure quench (arXiv 2603.12437)",
+          "url": "https://arxiv.org/abs/2603.12437",
+          "type": "primaire"
+        },
+        {
+          "title": "University of Houston physicists break superconductivity temperature record (communiqué)",
+          "url": "https://www.uh.edu/news-events/stories/2026/march/03102026-ambient-pressure-superconductivity-record.php",
+          "type": "presse"
+        },
+        {
+          "title": "Pressure quench increases superconducting transition temperature (Physics World)",
+          "url": "https://physicsworld.com/a/pressure-quench-increases-superconducting-transition-temperature/",
+          "type": "presse"
+        }
+      ],
+      "tags": [
+        "supraconductivité",
+        "cuprates",
+        "Hg-1223",
+        "trempe en pression",
+        "record"
+      ],
+      "added_at": "2026-12-05"
     }
   ]
 }
