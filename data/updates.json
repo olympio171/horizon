@@ -1,5 +1,18 @@
 {
   "runs": [
-    { "date": "2026-12-05", "type": "backfill", "added": ["2026-03-10-test-entree-confirmee"], "status_changes": [], "goals_changed": ["test-jalons"], "note": "Exécution de test." }
+    {
+      "date": "2026-12-05",
+      "type": "backfill",
+      "added": [
+        "2026-01-01-east-depasse-limite-densite",
+        "2026-01-12-ia-resout-probleme-erdos-728",
+        "2026-01-14-premiere-observation-effet-migdal",
+        "2026-01-14-petits-points-rouges-trous-noirs-jeunes",
+        "2026-01-28-alphagenome-publie-nature"
+      ],
+      "status_changes": [],
+      "goals_changed": [],
+      "note": "Backfill de janvier 2026 : 5 avancées retenues après recherche par domaine et vérification sur sources primaires."
+    }
   ]
 }

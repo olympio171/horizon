@@ -2,67 +2,329 @@
   "schema_version": 1,
   "advances": [
     {
-      "id": "2026-03-10-test-entree-confirmee",
-      "title": "[TEST] Entrée de test confirmée",
-      "date": "2026-03-10",
-      "added_at": "2026-12-05",
-      "domains": ["energie", "materiaux-chimie"],
+      "id": "2026-01-01-east-depasse-limite-densite",
+      "title": "Le tokamak EAST dépasse nettement la limite de densité de Greenwald",
+      "date": "2026-01-01",
+      "domains": [
+        "energie"
+      ],
       "status": "confirme",
       "status_history": [
-        { "date": "2026-03-10", "status": "revendique", "note": "Annonce initiale (test)." },
-        { "date": "2026-06-02", "status": "confirme", "note": "Vérification indépendante (test).", "source": "https://example.org/verification" }
-      ],
-      "ai_involvement": "partielle",
-      "score": { "total": 8, "breakdown": { "rupture": 2, "ampleur": 3, "solidite": 2, "resonance": 1 } },
-      "summary": "Entrée **de test** pour vérifier l'affichage. Elle sera supprimée avant le remplissage réel.\n\nDeuxième paragraphe avec un [lien](https://example.org).",
-      "why_major": "Sert uniquement à tester la mise en page des cartes et des fiches.",
-      "deep_dive": "Liste de test :\n\n- premier point\n- second point avec **gras**",
-      "caveats": "Rien de tout ceci n'est réel.",
-      "numbers": [ { "label": "Valeur de test", "value": "42 %" }, { "label": "Autre valeur", "value": "×3" } ],
-      "sources": [
-        { "title": "Source primaire de test", "url": "https://example.org/primaire", "type": "primaire" },
-        { "title": "Article de presse de test", "url": "https://example.org/presse", "type": "presse" }
-      ],
-      "goals_impacted": [ { "goal_id": "test-jalons", "note": "Lien de test." } ],
-      "tags": ["test", "batterie"]
-    },
-    {
-      "id": "2026-10-26-test-entree-revendiquee",
-      "title": "[TEST] Entrée de test revendiquée, avec un titre assez long pour tester le retour à la ligne",
-      "date": "2026-10-26",
-      "added_at": "2026-12-05",
-      "domains": ["maths-info", "ia"],
-      "status": "revendique",
-      "status_history": [ { "date": "2026-10-26", "status": "revendique", "note": "Preprint publié (test)." } ],
-      "ai_involvement": "centrale",
-      "score": { "total": 9, "breakdown": { "rupture": 3, "ampleur": 2, "solidite": 2, "resonance": 2 } },
-      "summary": "Deuxième entrée de test.",
-      "why_major": "Teste le bloc « À surveiller ».",
-      "deep_dive": "Texte de test.",
-      "caveats": "Test.",
-      "sources": [ { "title": "Preprint de test", "url": "https://example.org/preprint", "type": "primaire" } ],
-      "goals_impacted": [ { "goal_id": "test-metrique" } ],
-      "tags": ["test"]
-    },
-    {
-      "id": "2026-11-15-test-entree-refutee",
-      "title": "[TEST] Entrée de test réfutée",
-      "date": "2026-11-15",
-      "added_at": "2026-12-05",
-      "domains": ["physique"],
-      "status": "refute",
-      "status_history": [
-        { "date": "2026-11-15", "status": "rumeur", "note": "Rumeur (test)." },
-        { "date": "2026-11-30", "status": "refute", "note": "Démenti (test)." }
+        {
+          "date": "2026-01-01",
+          "status": "confirme",
+          "note": "Article revu par les pairs publié dans Science Advances."
+        }
       ],
       "ai_involvement": "aucune",
-      "score": { "total": 7, "breakdown": { "rupture": 3, "ampleur": 2, "solidite": 0, "resonance": 2 } },
-      "summary": "Troisième entrée de test.",
-      "why_major": "Teste le style barré.",
-      "deep_dive": "Test.",
-      "caveats": "Test.",
-      "sources": [ { "title": "Article d'origine (test)", "url": "https://example.org/rumeur", "type": "primaire" } ],
-      "tags": ["test"]
+      "score": {
+        "total": 7,
+        "breakdown": {
+          "rupture": 2,
+          "ampleur": 2,
+          "solidite": 2,
+          "resonance": 1
+        }
+      },
+      "summary": "Dans un tokamak, on ne peut pas augmenter indéfiniment la densité du plasma : au-delà d'un seuil empirique appelé limite de Greenwald, le plasma devient instable et s'éteint brutalement. Or la puissance de fusion augmente avec le carré de la densité. L'équipe chinoise du tokamak EAST a atteint des densités 30 à 65 % au-dessus de cette limite, en changeant la façon dont le plasma démarre (chauffage par micro-ondes dès l'allumage et gaz de remplissage plus dense). Le résultat colle à une théorie récente qui explique la limite par l'interaction entre le plasma et la paroi du réacteur.",
+      "why_major": "La limite de Greenwald est une contrainte de conception des réacteurs depuis les années 1980 ; montrer qu'on peut la contourner de façon reproductible, avec une explication physique, ouvre une piste vers des réacteurs plus denses donc plus puissants.",
+      "deep_dive": "L'article décrit des décharges « ohmiques assistées par ECRH » : le chauffage cyclotronique électronique (ECRH, jusqu'à environ 600 kW) est appliqué dès le démarrage, avec une pression initiale de deutérium plus élevée. La densité moyenne atteint **1,3 à 1,65 fois la densité de Greenwald**, contre 0,8 à 1,0 habituellement sur EAST.\n\nL'interprétation s'appuie sur la théorie de l'**auto-organisation plasma-paroi** (PWSO), proposée à partir d'expériences sur le tokamak J-TEXT : la limite ne serait pas une barrière fondamentale mais la conséquence du recyclage des impuretés et du gaz à la paroi. Les parois en tungstène d'EAST permettent de tester cette idée dans des conditions différentes.\n\nDes dépassements ponctuels de la limite avaient déjà été observés ailleurs ; la nouveauté est d'atteindre un régime dit « sans limite de densité » prédit par un modèle, de façon contrôlée.",
+      "caveats": "Les essais portent sur des plasmas ohmiques à courant modéré (environ 250 kA), loin des conditions d'un réacteur. Le régime à plus forte puissance est une prédiction du modèle, pas encore une observation, et des tirs identiques ont donné des résultats différents selon l'état de la paroi.",
+      "numbers": [
+        {
+          "label": "Densité atteinte",
+          "value": "1,3 à 1,65 × la limite de Greenwald"
+        },
+        {
+          "label": "Plage habituelle sur EAST",
+          "value": "0,8 à 1,0 × la limite"
+        },
+        {
+          "label": "Puissance ECRH",
+          "value": "≈ 600 kW au maximum"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Accessing the density-free regime with ECRH-assisted ohmic start-up on EAST (Science Advances)",
+          "url": "https://doi.org/10.1126/sciadv.adz3040",
+          "type": "primaire"
+        },
+        {
+          "title": "Texte intégral de l'article (PMC)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12757026/",
+          "type": "primaire"
+        },
+        {
+          "title": "Communiqué de l'Académie chinoise des sciences (Hefei)",
+          "url": "https://lssf.cas.cn/en/news/rh/202601/t20260108_5095656.html",
+          "type": "presse"
+        }
+      ],
+      "tags": [
+        "fusion",
+        "tokamak",
+        "EAST",
+        "limite de Greenwald",
+        "plasma"
+      ],
+      "added_at": "2026-12-05"
+    },
+    {
+      "id": "2026-01-12-ia-resout-probleme-erdos-728",
+      "title": "Premier problème d'Erdős considéré comme résolu de façon autonome par une IA",
+      "date": "2026-01-12",
+      "domains": [
+        "maths-info",
+        "ia"
+      ],
+      "status": "confirme",
+      "status_history": [
+        {
+          "date": "2026-01-12",
+          "status": "confirme",
+          "note": "Preuve formalisée en Lean (vérifiée par machine) et rédaction publiée sur arXiv ; évaluation publique de Terence Tao."
+        }
+      ],
+      "ai_involvement": "centrale",
+      "score": {
+        "total": 7,
+        "breakdown": {
+          "rupture": 1,
+          "ampleur": 2,
+          "solidite": 2,
+          "resonance": 2
+        }
+      },
+      "summary": "Paul Erdős a laissé des centaines de problèmes ouverts, recensés sur un site collaboratif. Début janvier 2026, le modèle GPT-5.2 Pro d'OpenAI, couplé à l'outil de preuve formelle Aristotle de la société Harmonic, a produit une preuve du problème n° 728, une question sur la divisibilité de factorielles. La preuve a été écrite dans le langage Lean, ce qui permet à un ordinateur de la vérifier ligne à ligne. Terence Tao l'a décrite comme obtenue « plus ou moins de façon autonome ». Quelques semaines plus tard, une équipe de Google DeepMind rapportait cinq autres solutions autonomes de problèmes d'Erdős.",
+      "why_major": "C'est le premier cas où la communauté reconnaît qu'une IA a résolu seule un problème de recherche ouvert, sans le retrouver dans la littérature, avec une preuve vérifiée par machine.",
+      "deep_dive": "Le problème n° 728 demande, en simplifiant, s'il existe une infinité de triplets d'entiers pour lesquels un produit de factorielles en divise un autre, avec un écart de taille logarithmique. Un premier énoncé ambigu a dû être resserré avant que la solution soit acceptée.\n\nLa chaîne de travail : GPT-5.2 Pro propose l'argument, Aristotle le formalise en **Lean**, puis le mathématicien Nat Sothanaphan rédige une version lisible sur arXiv (2601.07421). L'argument ressemble à des travaux d'Erdős et Pomerance sur les coefficients binomiaux, ce qui pose la question de ce que le modèle avait vu à l'entraînement.\n\nLe 29 janvier, un article de Google DeepMind (Gemini, 24 auteurs) passe en revue 13 problèmes : 5 solutions semblent nouvelles et autonomes, 8 étaient en fait déjà résolues dans la littérature. Les auteurs insistent sur le risque de « plagiat inconscient » par l'IA.",
+      "caveats": "Terence Tao classe ces problèmes parmi les plus accessibles : ils étaient ouverts surtout parce que peu de gens s'y étaient penchés, pas parce qu'ils étaient profonds. Il estime qu'environ 1 à 2 % des problèmes d'Erdős ouverts sont à la portée des outils actuels.",
+      "numbers": [
+        {
+          "label": "Problème",
+          "value": "Erdős n° 728 (divisibilité de factorielles)"
+        },
+        {
+          "label": "Solutions autonomes rapportées par DeepMind",
+          "value": "5 sur 13 problèmes examinés"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Resolution of Erdős Problem #728: a writeup of Aristotle's Lean proof (arXiv 2601.07421)",
+          "url": "https://arxiv.org/abs/2601.07421",
+          "type": "primaire"
+        },
+        {
+          "title": "Fiche du problème n° 728 sur erdosproblems.com",
+          "url": "https://www.erdosproblems.com/728",
+          "type": "primaire"
+        },
+        {
+          "title": "Semi-Autonomous Mathematics Discovery with Gemini: A Case Study on the Erdős Problems (arXiv 2601.22401)",
+          "url": "https://arxiv.org/abs/2601.22401",
+          "type": "primaire"
+        },
+        {
+          "title": "Terence Tao says GPT-5.2 Pro cracked an Erdős problem (The Decoder)",
+          "url": "https://the-decoder.com/terence-tao-says-gpt-5-2-pro-cracked-an-erdos-problem-but-warns-the-win-says-more-about-speed-than-difficulty/",
+          "type": "expert"
+        }
+      ],
+      "tags": [
+        "Erdős",
+        "Lean",
+        "GPT-5.2",
+        "Aristotle",
+        "preuve formelle",
+        "théorie des nombres"
+      ],
+      "added_at": "2026-12-05"
+    },
+    {
+      "id": "2026-01-14-petits-points-rouges-trous-noirs-jeunes",
+      "title": "Les « petits points rouges » de JWST seraient de jeunes trous noirs dans un cocon de gaz",
+      "date": "2026-01-14",
+      "domains": [
+        "espace",
+        "physique"
+      ],
+      "status": "confirme",
+      "status_history": [
+        {
+          "date": "2026-01-14",
+          "status": "confirme",
+          "note": "Article revu par les pairs publié en une de Nature ; l'interprétation reste discutée par d'autres équipes."
+        }
+      ],
+      "ai_involvement": "aucune",
+      "score": {
+        "total": 7,
+        "breakdown": {
+          "rupture": 2,
+          "ampleur": 1,
+          "solidite": 2,
+          "resonance": 2
+        }
+      },
+      "summary": "Depuis 2023, le télescope spatial James Webb voit dans l'Univers jeune des centaines de petites sources très rouges et compactes, baptisées « little red dots », qui ne ressemblaient à rien de connu. Une équipe de l'Institut Niels Bohr (Copenhague) a analysé la lumière de l'hydrogène qu'elles émettent. Conclusion : ce sont de jeunes trous noirs supermassifs entourés d'un épais cocon de gaz qu'ils avalent, et environ cent fois moins massifs qu'on ne le pensait.",
+      "why_major": "Ces objets semblaient contredire les modèles de formation des galaxies et des trous noirs ; cette analyse propose une explication cohérente qui ramène leurs masses dans des valeurs compatibles avec la physique connue.",
+      "deep_dive": "Deux familles d'explications s'opposaient : des galaxies extraordinairement denses en étoiles, ou des trous noirs actifs démesurément massifs pour leur âge. L'étude, menée par Vadim Rusakov et Darach Watson, montre que la forme des raies d'hydrogène est dominée par la **diffusion de la lumière dans un gaz très dense** autour du trou noir. Cela élargit artificiellement les raies, ce qui faisait surestimer les masses.\n\nCorrigées, les masses atteignent jusqu'à environ 10 millions de masses solaires : des trous noirs en pleine croissance, enfouis dans le gaz qui les nourrit et dont la chaleur produit la couleur rouge.",
+      "caveats": "D'autres équipes défendent des interprétations différentes (« étoiles-trous noirs », galaxies compactes) et le débat n'est pas clos ; la publication dans Nature ne vaut pas consensus.",
+      "numbers": [
+        {
+          "label": "Correction de masse",
+          "value": "≈ 100 fois moins massifs que les estimations antérieures"
+        },
+        {
+          "label": "Masse maximale",
+          "value": "≈ 10 millions de masses solaires"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Article dans Nature (Rusakov, Watson et al.)",
+          "url": "https://www.nature.com/articles/s41586-025-09900-4",
+          "type": "primaire"
+        },
+        {
+          "title": "Communiqué de l'Institut Niels Bohr, Université de Copenhague",
+          "url": "https://nbi.ku.dk/english/news/news26/copenhagen-researchers-make-the-front-page-of-nature-solving-the-mystery-of-the-universes-little-red-dots/",
+          "type": "presse"
+        }
+      ],
+      "tags": [
+        "JWST",
+        "trous noirs",
+        "little red dots",
+        "galaxies primordiales"
+      ],
+      "added_at": "2026-12-05"
+    },
+    {
+      "id": "2026-01-14-premiere-observation-effet-migdal",
+      "title": "Première observation directe de l'effet Migdal, prédit en 1939",
+      "date": "2026-01-14",
+      "domains": [
+        "physique"
+      ],
+      "status": "confirme",
+      "status_history": [
+        {
+          "date": "2026-01-14",
+          "status": "confirme",
+          "note": "Article revu par les pairs publié dans Nature, signal à 5 sigmas."
+        }
+      ],
+      "ai_involvement": "aucune",
+      "score": {
+        "total": 8,
+        "breakdown": {
+          "rupture": 3,
+          "ampleur": 2,
+          "solidite": 2,
+          "resonance": 1
+        }
+      },
+      "summary": "Quand un noyau atomique reçoit un choc brutal, ses électrons peuvent « rester en arrière » et l'un d'eux être arraché : c'est l'effet Migdal, prédit par le physicien soviétique Arkadi Migdal en 1939 mais jamais observé directement lors d'une collision. Une équipe de l'Université de l'Académie chinoise des sciences l'a mis en évidence en bombardant des noyaux avec des neutrons. Sur près d'un million d'événements enregistrés, six présentent la signature attendue, assez pour atteindre le seuil de découverte des physiciens (5 sigmas).",
+      "why_major": "Plusieurs expériences de recherche de matière noire légère comptent sur cet effet pour voir des particules trop légères pour faire reculer un noyau de façon détectable ; elles reposaient jusqu'ici sur une prédiction jamais vérifiée.",
+      "deep_dive": "Les détecteurs de matière noire classiques cherchent le recul d'un noyau heurté par une particule de matière noire. Pour des particules de masse inférieure au GeV, ce recul est trop faible. L'effet Migdal offre une échappatoire : l'électron éjecté emporte une énergie mesurable. Des expériences comme XENON, LUX-ZEPLIN ou DarkSide ont déjà publié des limites « via l'effet Migdal », sans preuve expérimentale que l'effet se produisait comme calculé.\n\nL'expérience a enregistré près d'un million de collisions entre neutrons et noyaux, puis cherché les rares événements où un électron est émis depuis le point même de la collision, en plus du noyau qui recule. Le taux mesuré est **en bon accord avec les calculs théoriques**, ce qui valide les analyses passées et futures.",
+      "caveats": "La découverte repose sur un petit nombre d'événements (six) : une réplication par une autre équipe et d'autres éléments cibles permettra de mesurer précisément la probabilité de l'effet. L'effet Migdal ne prouve rien sur la matière noire elle-même.",
+      "numbers": [
+        {
+          "label": "Signification statistique",
+          "value": "5 sigmas"
+        },
+        {
+          "label": "Événements candidats",
+          "value": "6 sur près de 10⁶ enregistrés"
+        },
+        {
+          "label": "Âge de la prédiction",
+          "value": "87 ans (Migdal, 1939)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Direct observation of the Migdal effect induced by neutron bombardment (Nature)",
+          "url": "https://www.nature.com/articles/s41586-025-09918-8",
+          "type": "primaire"
+        },
+        {
+          "title": "Chinese scientists achieve first direct observation of Migdal effect (CGTN)",
+          "url": "https://news.cgtn.com/news/2026-01-15/Chinese-scientists-achieve-first-direct-observation-of-Migdal-effect-1JWWDW0mEmY/p.html",
+          "type": "presse"
+        }
+      ],
+      "tags": [
+        "matière noire",
+        "effet Migdal",
+        "physique nucléaire",
+        "neutrons"
+      ],
+      "added_at": "2026-12-05"
+    },
+    {
+      "id": "2026-01-28-alphagenome-publie-nature",
+      "title": "AlphaGenome : l'IA qui prédit l'effet des mutations dans l'ADN non codant, publiée dans Nature",
+      "date": "2026-01-28",
+      "domains": [
+        "biologie-sante",
+        "ia"
+      ],
+      "status": "confirme",
+      "status_history": [
+        {
+          "date": "2026-01-28",
+          "status": "confirme",
+          "note": "Publication revue par les pairs dans Nature (prépublication et accès API depuis juin 2025)."
+        }
+      ],
+      "ai_involvement": "centrale",
+      "score": {
+        "total": 7,
+        "breakdown": {
+          "rupture": 2,
+          "ampleur": 2,
+          "solidite": 2,
+          "resonance": 1
+        }
+      },
+      "summary": "98 % de notre génome ne code pas de protéines, mais il contient les interrupteurs qui règlent quand et où les gènes s'allument. La plupart des variations génétiques liées aux maladies tombent dans ces zones, où leur effet est très difficile à prédire. AlphaGenome, un modèle de Google DeepMind, lit jusqu'à un million de lettres d'ADN d'un coup et prédit, à la lettre près, des milliers de mesures biologiques : activité des gènes, épissage, ouverture de la chromatine, contacts 3D. Sa publication dans Nature valide une approche qui unifie des dizaines d'outils spécialisés.",
+      "why_major": "Un seul modèle égale ou dépasse les meilleurs outils spécialisés sur presque toutes les tâches de prédiction d'effet des variants, ce qui peut accélérer l'interprétation des mutations dans les maladies rares et les cancers.",
+      "deep_dive": "Le modèle combine une fenêtre d'entrée très longue (**1 million de paires de bases**) et une résolution d'une seule base, deux exigences habituellement incompatibles. Il prédit de nombreuses « pistes » génomiques à la fois, dont les jonctions d'épissage, que peu de modèles traitaient.\n\nSur les évaluations de prédiction d'effet de variants, il égale ou dépasse le meilleur modèle externe dans **25 cas sur 26**. DeepMind l'a rendu accessible aux chercheurs non commerciaux via une API dès juin 2025 ; la publication de janvier 2026 apporte la revue par les pairs.",
+      "caveats": "Le modèle prédit des mesures de laboratoire, pas directement des maladies ; il reste moins bon pour les effets à très longue distance et entre types cellulaires rares. L'annonce initiale date de juin 2025, seule la publication évaluée est de 2026.",
+      "numbers": [
+        {
+          "label": "Longueur d'ADN lue",
+          "value": "1 million de paires de bases"
+        },
+        {
+          "label": "Évaluations où il égale ou dépasse l'état de l'art",
+          "value": "25 sur 26"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Advancing regulatory variant effect prediction with AlphaGenome (Nature)",
+          "url": "https://www.nature.com/articles/s41586-025-10014-0",
+          "type": "primaire"
+        },
+        {
+          "title": "AlphaGenome: AI for better understanding the genome (blog Google DeepMind)",
+          "url": "https://deepmind.google/blog/alphagenome-ai-for-better-understanding-the-genome/",
+          "type": "primaire"
+        }
+      ],
+      "tags": [
+        "génomique",
+        "ADN non codant",
+        "DeepMind",
+        "variants",
+        "apprentissage profond"
+      ],
+      "added_at": "2026-12-05"
     }
   ]
 }
