@@ -958,6 +958,224 @@
         "phase 3"
       ],
       "added_at": "2026-12-05"
+    },
+    {
+      "id": "2026-06-03-premiere-horloge-nucleaire-thorium",
+      "title": "Première horloge nucléaire en fonctionnement, au thorium-229",
+      "date": "2026-06-03",
+      "domains": [
+        "physique",
+        "quantique"
+      ],
+      "status": "confirme",
+      "status_history": [
+        {
+          "date": "2026-06-03",
+          "status": "revendique",
+          "note": "Preprint arXiv d'une collaboration européenne ; un second groupe (Chine) publie un résultat comparable le 7 juin."
+        },
+        {
+          "date": "2026-10-07",
+          "status": "confirme",
+          "note": "Les deux travaux sont publiés dans Nature après revue par les pairs.",
+          "source": "https://doi.org/10.1038/s41586-026-11084-4"
+        }
+      ],
+      "ai_involvement": "aucune",
+      "score": {
+        "total": 8,
+        "breakdown": {
+          "rupture": 3,
+          "ampleur": 1,
+          "solidite": 2,
+          "resonance": 2
+        }
+      },
+      "summary": "Les meilleures horloges actuelles comptent les oscillations des électrons d'un atome. Une horloge « nucléaire » utiliserait plutôt une transition du noyau lui-même, mieux protégé des perturbations extérieures. Le thorium-229 est le seul noyau connu dont une transition peut être excitée par un laser. En juin 2026, deux équipes, l'une européenne et l'autre chinoise, ont pour la première fois asservi en continu un laser sur cette transition nucléaire, dans un petit cristal à température ambiante : l'horloge nucléaire passe du concept à l'appareil qui fonctionne.",
+      "why_major": "C'est la naissance d'un nouveau type d'horloge, recherché depuis des décennies, qui pourrait à terme dépasser les horloges atomiques et servir à tester si les constantes fondamentales de la physique varient.",
+      "deep_dive": "En 2024, plusieurs équipes avaient mesuré avec précision la fréquence de la transition du thorium-229 (vers 148 nm, dans l'ultraviolet du vide) en balayant des lasers pulsés. Il manquait l'étape qui fait une horloge : **verrouiller en continu** un laser sur cette fréquence grâce à une boucle de rétroaction.\n\nDans le preprint européen (arXiv 2606.04997), les noyaux de thorium sont insérés dans un cristal de fluorure de calcium de quelques millimètres, à température ambiante. La fréquence est comparée en continu à une horloge à ion ytterbium. L'instabilité relative approche **10⁻¹⁵ sur une journée** de fonctionnement continu. L'équipe en profite pour chercher des signes de matière noire ultra-légère, qui ferait varier très légèrement l'énergie de la transition.\n\nUn second groupe a publié quatre jours plus tard un résultat comparable avec une source laser et un cristal différents (arXiv 2606.08870).",
+      "caveats": "Ces premières horloges nucléaires sont encore bien moins stables que les meilleures horloges optiques atomiques (qui atteignent 10⁻¹⁸) ; le NIST parle d'une étape importante vers une horloge aboutie. Les progrès dépendent de lasers ultraviolets plus puissants et de meilleurs cristaux.",
+      "numbers": [
+        {
+          "label": "Longueur d'onde de la transition",
+          "value": "≈ 148 nm"
+        },
+        {
+          "label": "Instabilité sur 1 jour",
+          "value": "approche 10⁻¹⁵"
+        },
+        {
+          "label": "Équipes indépendantes",
+          "value": "2 (Europe, Chine)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "A thorium-229 optical nuclear clock with feedback loop (arXiv 2606.04997)",
+          "url": "https://arxiv.org/abs/2606.04997",
+          "type": "primaire"
+        },
+        {
+          "title": "A nuclear clock synchronized to 229Th (arXiv 2606.08870)",
+          "url": "https://arxiv.org/abs/2606.08870",
+          "type": "primaire"
+        },
+        {
+          "title": "A thorium-229 optical nuclear clock with feedback loop (Nature, octobre 2026)",
+          "url": "https://doi.org/10.1038/s41586-026-11084-4",
+          "type": "primaire"
+        },
+        {
+          "title": "Nuclear clocks: the clock to rule them all? (NIST)",
+          "url": "https://www.nist.gov/atomic-clocks/nuclear-clocks-clock-rule-them-all",
+          "type": "expert"
+        },
+        {
+          "title": "The world's first nuclear clock just ticked on (Live Science)",
+          "url": "https://www.livescience.com/physics-mathematics/particle-physics/the-worlds-first-nuclear-clock-just-ticked-on-and-it-could-help-detect-a-fifth-fundamental-force-of-physics",
+          "type": "presse"
+        }
+      ],
+      "tags": [
+        "horloge nucléaire",
+        "thorium-229",
+        "métrologie",
+        "matière noire"
+      ],
+      "added_at": "2026-12-05"
+    },
+    {
+      "id": "2026-06-08-connectome-cerveau-corps-drosophile",
+      "title": "Premier câblage complet du cerveau et de la moelle d'un animal adulte (la drosophile)",
+      "date": "2026-06-08",
+      "domains": [
+        "neuro"
+      ],
+      "status": "confirme",
+      "status_history": [
+        {
+          "date": "2026-06-08",
+          "status": "confirme",
+          "note": "Article revu par les pairs publié dans Nature ; données ouvertes (FlyWire Codex). Une carte complémentaire d'un mâle paraît dans Cell en septembre."
+        }
+      ],
+      "ai_involvement": "partielle",
+      "score": {
+        "total": 7,
+        "breakdown": {
+          "rupture": 2,
+          "ampleur": 1,
+          "solidite": 2,
+          "resonance": 2
+        }
+      },
+      "summary": "Pour comprendre comment un système nerveux produit un comportement, il faut connaître son câblage complet, le « connectome ». En 2024, on avait obtenu celui du cerveau entier d'une mouche drosophile, mais pas celui de sa corde nerveuse, l'équivalent de notre moelle épinière, qui commande les pattes et les ailes. Le jeu de données BANC relie enfin les deux chez une mouche femelle adulte : 158 262 neurones et plus de trois millions de connexions. Première leçon : beaucoup de comportements sont pilotés par des circuits locaux dans le corps, plutôt que par un centre de commande unique dans le cerveau.",
+      "why_major": "C'est la première carte complète d'un système nerveux central d'animal adulte reliant cerveau et corps, une étape vers la compréhension de comportements entiers à partir du câblage.",
+      "deep_dive": "La carte a été obtenue par **microscopie électronique en coupes sériées** d'une mouche entière, puis reconstruite par segmentation automatique (apprentissage profond) et correction humaine, avant que les neurones soient classés selon les parties du corps qu'ils servent.\n\nLes auteurs (dont les laboratoires de Wei-Chung Allen Lee, Rachel Wilson et Mala Murthy) décrivent un contrôle **distribué** : des boucles locales dans la corde nerveuse gèrent la marche ou le toilettage, et des connexions plus faibles avec le cerveau les coordonnent.\n\nEn septembre 2026, une équipe co-dirigée par Cambridge a publié dans Cell la carte équivalente d'une mouche mâle (environ 166 700 neurones), ce qui permet de comparer les sexes.",
+      "caveats": "Un connectome est une carte statique : il ne dit pas quelles connexions sont actives, ni comment elles changent. Une mouche compte environ 160 000 neurones ; le cerveau humain en a environ 86 milliards, et sa cartographie complète reste hors de portée.",
+      "numbers": [
+        {
+          "label": "Neurones cartographiés",
+          "value": "158 262"
+        },
+        {
+          "label": "Connexions synaptiques",
+          "value": "plus de 3 millions"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Distributed control circuits across a brain-and-cord connectome (Nature)",
+          "url": "https://www.nature.com/articles/s41586-026-10735-w",
+          "type": "primaire"
+        },
+        {
+          "title": "Local circuit loops within body control fly behavior (The Transmitter)",
+          "url": "https://www.thetransmitter.org/connectome/local-circuit-loops-within-body-control-fly-behavior-new-embodied-connectome-reveals/",
+          "type": "presse"
+        }
+      ],
+      "tags": [
+        "connectome",
+        "drosophile",
+        "microscopie électronique",
+        "FlyWire"
+      ],
+      "added_at": "2026-12-05"
+    },
+    {
+      "id": "2026-06-10-first-proof-ia-problemes-recherche",
+      "title": "« First Proof » : des IA résolvent 6 à 7 problèmes de recherche inédits sur 10, notés par des mathématiciens",
+      "date": "2026-06-10",
+      "domains": [
+        "ia",
+        "maths-info"
+      ],
+      "status": "confirme",
+      "status_history": [
+        {
+          "date": "2026-06-10",
+          "status": "confirme",
+          "note": "Évaluation formelle par une trentaine de mathématiciens arbitres ; rapport et données publiés (arXiv 2606.18119, 1stproof.org)."
+        }
+      ],
+      "ai_involvement": "centrale",
+      "score": {
+        "total": 7,
+        "breakdown": {
+          "rupture": 2,
+          "ampleur": 2,
+          "solidite": 2,
+          "resonance": 1
+        }
+      },
+      "summary": "Les tests habituels des IA en mathématiques utilisent des problèmes déjà connus, que les modèles ont peut-être vus. L'initiative First Proof, montée par des mathématiciens de premier plan, a posé à quatre systèmes d'IA dix problèmes tirés de leurs propres travaux non publiés, avec 24 heures et sans aide humaine. Une trentaine de mathématiciens ont ensuite relu les solutions comme pour une revue. Résultat : six ou sept problèmes ont été résolus correctement par au moins un système, certains de façon originale, mais avec des faiblesses systématiques.",
+      "why_major": "C'est la première mesure rigoureuse et indépendante de la capacité des IA à faire de la recherche mathématique réelle, notée par des pairs plutôt que par les entreprises qui les développent.",
+      "deep_dive": "Le comité (dont Mohammed Abouzaid, Nikhil Srivastava, Rachel Ward, Lauren Williams) a testé fin mai le modèle ChatGPT 5.5 Pro d'OpenAI et trois systèmes universitaires (ETH Zurich/Aarhus, UCLA, Princeton). Les solutions ont été classées comme irréprochables, publiables avec corrections mineures ou majeures, ou rejetées.\n\nObservations des arbitres : les IA réussissent surtout quand le problème ressemble à des résultats existants ; elles détaillent minutieusement les étapes faciles et survolent les plus dures ; et **vérifier** leurs preuves demande beaucoup de travail humain. Sur l'un des problèmes, une IA a trouvé une approche différente de celle de l'auteur, saluée par les arbitres.\n\nUne première manche, plus informelle, avait eu lieu en février ; tout le dossier (énoncés, solutions humaines et IA, rapports d'arbitrage) est public.",
+      "caveats": "Le seuil « essentiellement correct » est en partie subjectif (d'où « 6 ou 7 »). Plusieurs grands laboratoires (Google DeepMind, Anthropic) n'ont pas soumis de modèle, donc le test ne mesure pas le meilleur de l'état de l'art.",
+      "numbers": [
+        {
+          "label": "Problèmes résolus par au moins une IA",
+          "value": "6 ou 7 sur 10"
+        },
+        {
+          "label": "Systèmes testés",
+          "value": "4 (24 h chacun, sans aide humaine)"
+        },
+        {
+          "label": "Arbitres",
+          "value": "≈ 30 mathématiciens"
+        }
+      ],
+      "sources": [
+        {
+          "title": "First Proof Second Batch (arXiv 2606.18119)",
+          "url": "https://arxiv.org/abs/2606.18119",
+          "type": "primaire"
+        },
+        {
+          "title": "Site de l'initiative First Proof (dossier complet)",
+          "url": "https://1stproof.org/",
+          "type": "primaire"
+        },
+        {
+          "title": "AI scores a 'C–' on its hardest math test yet (Scientific American)",
+          "url": "https://scientificamerican.com/article/ai-gets-a-c-on-its-hardest-math-test-yet",
+          "type": "presse"
+        },
+        {
+          "title": "AI systems solve many, but not all, research-level math problems (Simons Institute)",
+          "url": "https://simons.berkeley.edu/news/ai-systems-solve-many-not-all-research-level-math-problems-rigorous-new-benchmark",
+          "type": "expert"
+        }
+      ],
+      "tags": [
+        "First Proof",
+        "évaluation",
+        "mathématiques",
+        "raisonnement"
+      ],
+      "added_at": "2026-12-05"
     }
   ]
 }

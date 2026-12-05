@@ -67,6 +67,18 @@
       "status_changes": [],
       "goals_changed": [],
       "note": "Backfill de mai 2026 : 2 avancées (conjecture des distances unitaires réfutée par une IA, daraxonrasib dans le cancer du pancréas)."
+    },
+    {
+      "date": "2026-12-05",
+      "type": "backfill",
+      "added": [
+        "2026-06-03-premiere-horloge-nucleaire-thorium",
+        "2026-06-08-connectome-cerveau-corps-drosophile",
+        "2026-06-10-first-proof-ia-problemes-recherche"
+      ],
+      "status_changes": [],
+      "goals_changed": [],
+      "note": "Backfill de juin 2026 : 3 avancées (première horloge nucléaire, connectome cerveau-corps de la drosophile, évaluation First Proof)."
     }
   ]
 }

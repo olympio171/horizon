@@ -8,7 +8,7 @@ Pour chaque mois : recherche → notation → vérification sur source primaire 
 - [x] 2026-03 — mars (3)
 - [x] 2026-04 — avril (2)
 - [x] 2026-05 — mai (2)
-- [ ] 2026-06 — juin
+- [x] 2026-06 — juin (3)
 - [ ] 2026-07 — juillet
 - [ ] 2026-08 — août
 - [ ] 2026-09 — septembre
