@@ -8,7 +8,8 @@ const MONTHS_SHORT = ['janv.', 'févr.', 'mars', 'avr.', 'mai', 'juin', 'juil.',
 
 export function fmtDate(iso) {
   if (!iso) return '';
-  const [y, m, d] = iso.split('-').map(Number);
+  const [y, m, d] = String(iso).split('-').map(Number);
+  if (!m) return String(y);
   if (!d) return `${MONTHS[m - 1]} ${y}`;
   return `${d === 1 ? '1er' : d} ${MONTHS[m - 1]} ${y}`;
 }
