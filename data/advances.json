@@ -1471,6 +1471,141 @@
         "Lean"
       ],
       "added_at": "2026-12-05"
+    },
+    {
+      "id": "2026-10-15-google-culture-etats-magiques",
+      "title": "Google lève un goulot d'étranglement de l'ordinateur quantique : des « états magiques » fiables à 99,99 %",
+      "date": "2026-10-15",
+      "domains": [
+        "quantique"
+      ],
+      "status": "confirme",
+      "status_history": [
+        {
+          "date": "2026-10-15",
+          "status": "confirme",
+          "note": "Article revu par les pairs publié dans Science (Google Quantum AI, processeur Willow)."
+        }
+      ],
+      "ai_involvement": "aucune",
+      "score": {
+        "total": 7,
+        "breakdown": {
+          "rupture": 2,
+          "ampleur": 2,
+          "solidite": 2,
+          "resonance": 1
+        }
+      },
+      "summary": "Un ordinateur quantique utile devra corriger ses propres erreurs. Les codes correcteurs savent protéger les opérations « simples », mais pour calculer vraiment, il faut aussi des opérations dites non-Clifford, qui consomment des « états magiques » très purs, coûteux à fabriquer. L'équipe Google Quantum AI a démontré sur sa puce Willow une méthode plus économe, la « culture d'états magiques » : elle obtient des états T d'une fidélité logique record de 99,99 %, avec environ 40 fois moins d'erreurs que sans culture.",
+      "why_major": "La fabrication d'états magiques est l'un des principaux coûts prévus d'un ordinateur quantique tolérant aux fautes ; une méthode efficace et démontrée expérimentalement réduit directement la taille des machines nécessaires.",
+      "deep_dive": "La « distillation » classique des états magiques nécessite de nombreux qubits logiques et beaucoup de temps. La **culture**, proposée en 2024 par Craig Gidney et ses collègues, fait « grandir » progressivement un état magique en le vérifiant à chaque étape, puis le transfère dans un code plus grand.\n\nDans l'expérience, l'état est préparé dans un petit code de couleur (distance 3), puis « greffé » dans un code de surface de distance 5, le type de code que Google utilise pour ses qubits logiques. Les erreurs sont réduites d'un facteur d'environ 40 par rapport aux états non cultivés.",
+      "caveats": "La démonstration reste à petite échelle ; il faut encore la reproduire en grand, avec des codes plus grands et de nombreux états produits en parallèle. Ce n'est qu'une brique : on reste loin d'un ordinateur quantique tolérant aux fautes capable de calculs utiles.",
+      "numbers": [
+        {
+          "label": "Fidélité logique des états T",
+          "value": "99,99 % (record)"
+        },
+        {
+          "label": "Réduction des erreurs",
+          "value": "≈ ×40"
+        },
+        {
+          "label": "Codes utilisés",
+          "value": "code de couleur d = 3 → code de surface d = 5"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Article dans Science (DOI 10.1126/science.aee7961)",
+          "url": "https://www.science.org/doi/10.1126/science.aee7961",
+          "type": "primaire"
+        },
+        {
+          "title": "Bringing the magic: Google breaks open a bottleneck in quantum computing (Google)",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/magic-state-cultivation-quantum-computing/",
+          "type": "primaire"
+        }
+      ],
+      "tags": [
+        "correction d'erreurs",
+        "états magiques",
+        "Willow",
+        "Google Quantum AI",
+        "tolérance aux fautes"
+      ],
+      "added_at": "2026-12-05"
+    },
+    {
+      "id": "2026-10-26-ia-refute-hypothese-temps-exponentiel",
+      "title": "Des IA revendiquent la réfutation de l'hypothèse du temps exponentiel (ETH)",
+      "date": "2026-10-26",
+      "domains": [
+        "maths-info",
+        "ia"
+      ],
+      "status": "revendique",
+      "status_history": [
+        {
+          "date": "2026-10-26",
+          "status": "revendique",
+          "note": "Preprint et formalisation Lean publiés par OpenAI ; vérification confiée à un groupe mené par Russell Impagliazzo, Ramamohan Paturi et Ryan Williams, qui n'a pas encore rendu ses conclusions."
+        }
+      ],
+      "ai_involvement": "centrale",
+      "score": {
+        "total": 8,
+        "breakdown": {
+          "rupture": 3,
+          "ampleur": 2,
+          "solidite": 1,
+          "resonance": 2
+        }
+      },
+      "summary": "En informatique théorique, l'hypothèse du temps exponentiel (ETH), proposée en 1999 par Impagliazzo et Paturi, affirme que le problème 3-SAT (trouver des valeurs vrai/faux satisfaisant une formule logique) ne peut pas être résolu nettement plus vite qu'en essayant un nombre exponentiel de possibilités. Des centaines de résultats de complexité s'appuient sur elle. Le 26 octobre 2026, OpenAI a annoncé que son système avait trouvé un algorithme sous-exponentiel pour 3-SAT, donc que l'ETH est fausse, avec une vérification dans Lean. Selon la presse, Anthropic a revendiqué de son côté un résultat analogue par une autre méthode.",
+      "why_major": "Si elle est confirmée, la réfutation de l'ETH invaliderait ou forcerait à reformuler une grande partie de la théorie de la complexité « fine » des algorithmes, construite depuis 25 ans sur cette hypothèse.",
+      "deep_dive": "**Le résultat revendiqué.** La formalisation Lean d'OpenAI établit qu'une machine déterministe peut compter les solutions d'une formule k-CNF à n variables en un temps de l'ordre de 2 puissance n·(log log n)²/√(log n), ce qui est sous-exponentiel. Selon OpenAI, l'idée a été trouvée le 16 octobre et formalisée le 17 ; le manuscrit est daté du 25 octobre.\n\n**La vérification.** Un groupe mené par les auteurs mêmes de l'hypothèse (Impagliazzo, Paturi) et par Ryan Williams (MIT) doit examiner le résultat ; selon ForkLog, ils précisent que leur participation ne vaut pas approbation.\n\n**Ce que ça ne change pas.** Le résultat ne dit rien de P contre NP (un algorithme sous-exponentiel n'est pas polynomial) et n'a pas d'effet pratique immédiat sur les solveurs SAT : les constantes cachées rendent l'algorithme inutilisable en pratique.",
+      "caveats": "Statut « revendiqué » tant que le groupe d'Impagliazzo, Paturi et Williams n'a pas conclu, comme le prévoit notre méthode. Comme pour Navier–Stokes, une preuve Lean ne garantit que l'énoncé formalisé ; la fidélité de cet énoncé doit être vérifiée par des humains. Nous n'avons pas trouvé de source primaire pour le résultat attribué à Anthropic.",
+      "numbers": [
+        {
+          "label": "Âge de l'hypothèse",
+          "value": "27 ans (1999)"
+        },
+        {
+          "label": "Temps revendiqué pour k-SAT",
+          "value": "2^O(n·(log log n)²/√log n), sous-exponentiel"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Building scientific understanding with academic communities (OpenAI)",
+          "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities/",
+          "type": "primaire"
+        },
+        {
+          "title": "The Exponential Time Hypothesis is False (preprint OpenAI, 25 octobre 2026)",
+          "url": "https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/paper.pdf",
+          "type": "primaire"
+        },
+        {
+          "title": "OpenAI says its AI refuted the Exponential Time Hypothesis (ForkLog)",
+          "url": "https://forklog.com/en/news/openai-says-its-ai-refuted-the-exponential-time-hypothesis",
+          "type": "presse"
+        },
+        {
+          "title": "OpenAI and Anthropic claim AI has disproved a 27-year-old computer science hypothesis (HackerNoon)",
+          "url": "https://hackernoon.com/openai-and-anthropic-claim-ai-has-disproved-a-27-year-old-computer-science-hypothesis",
+          "type": "presse"
+        }
+      ],
+      "tags": [
+        "ETH",
+        "complexité",
+        "3-SAT",
+        "OpenAI",
+        "Lean"
+      ],
+      "added_at": "2026-12-05"
     }
   ]
 }

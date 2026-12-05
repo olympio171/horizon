@@ -109,6 +109,17 @@
       "status_changes": [],
       "goals_changed": [],
       "note": "Backfill de septembre 2026 : 2 avancées (formalisation complète du théorème de Fermat ; résolution revendiquée de Navier–Stokes). Écartés : rein de porc comme pont de 271 jours (un seul patient), connectome de drosophile mâle (complément de l'entrée de juin), modèles et produits."
+    },
+    {
+      "date": "2026-12-05",
+      "type": "backfill",
+      "added": [
+        "2026-10-15-google-culture-etats-magiques",
+        "2026-10-26-ia-refute-hypothese-temps-exponentiel"
+      ],
+      "status_changes": [],
+      "goals_changed": [],
+      "note": "Backfill d'octobre 2026 : 2 avancées (culture d'états magiques de Google ; réfutation revendiquée de l'ETH). Les horloges nucléaires publiées dans Nature le 7 octobre sont traitées comme mise à jour de statut de l'entrée de juin. Écartés : prix Nobel (distinctions), résultats isolés non vérifiés."
     }
   ]
 }
