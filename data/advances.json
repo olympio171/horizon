@@ -1606,6 +1606,92 @@
         "Lean"
       ],
       "added_at": "2026-12-05"
+    },
+    {
+      "id": "2026-11-20-hypothese-riemann-preuve-verifiee-lean",
+      "title": "L'hypothèse de Riemann démontrée, preuve vérifiée par ordinateur",
+      "date": "2026-11-20",
+      "domains": [
+        "maths-info",
+        "ia"
+      ],
+      "status": "confirme",
+      "status_history": [
+        {
+          "date": "2026-11-20",
+          "status": "revendique",
+          "note": "Levent Alpöge publie une note de quatre pages et une bibliothèque Lean de 17 millions de lignes, écrites avec l'IA Claude."
+        },
+        {
+          "date": "2026-11-21",
+          "status": "confirme",
+          "note": "Déclaration commune de la Lean FRO et de la Mathlib Initiative : l'énoncé est bien l'hypothèse de Riemann de Mathlib et la preuve passe le noyau Lean et plusieurs vérificateurs indépendants. Pas encore de relecture humaine de l'argument.",
+          "source": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"
+        }
+      ],
+      "ai_involvement": "centrale",
+      "score": {
+        "total": 10,
+        "breakdown": {
+          "rupture": 3,
+          "ampleur": 3,
+          "solidite": 2,
+          "resonance": 2
+        }
+      },
+      "summary": "L'hypothèse de Riemann, formulée en 1859, affirme que tous les zéros « non triviaux » de la fonction zêta de Riemann sont alignés sur une même droite. Elle contrôle la répartition des nombres premiers et des milliers de théorèmes la supposent vraie. C'est l'un des sept problèmes du millénaire et sans doute le plus célèbre problème ouvert des mathématiques. Le 20 novembre 2026, le mathématicien Levent Alpöge (Anthropic) a publié une preuve écrite avec l'IA Claude, sous la forme d'une bibliothèque Lean de 17 millions de lignes. Le lendemain, les organisations qui maintiennent Lean et sa bibliothèque mathématique ont certifié que la preuve est correcte.",
+      "why_major": "C'est la résolution du problème le plus célèbre des mathématiques, ouvert depuis 167 ans, et la première fois qu'un résultat de cette importance est établi d'abord par une vérification mécanique plutôt que par la lecture humaine.",
+      "deep_dive": "**Ce qui a été vérifié.** La Lean FRO et la Mathlib Initiative ont contrôlé trois choses : que le théorème prouvé est exactement la définition `RiemannHypothesis` de Mathlib (comparaison par deux outils indépendants) ; que la bibliothèque compile, ce que des dizaines de personnes ont reproduit ; et que la preuve exportée est acceptée par le noyau de Lean et par d'autres vérificateurs, dont deux accompagnés d'une preuve formelle de leur propre fiabilité. Un tableau de bord indépendant indique qu'elle n'utilise que les trois axiomes standard de Lean.\n\n**Ce qui manque.** Il n'existe pas encore de preuve lisible par un humain. La note d'Alpöge fait quatre pages ; dès le 25 novembre, une version condensée d'environ 112 000 lignes a été publiée par d'autres chercheurs, et des mathématiciens travaillent à en extraire les idées.\n\n**Le Clay Institute** salue le 4 décembre un moment « d'une immense portée historique », tout en rappelant que ses règles exigent une compréhension humaine rigoureuse et que le chemin sera ardu ; il suit le dossier sans se prononcer sur le prix.",
+      "caveats": "La preuve est certifiée par machine mais pas encore relue ni comprise par des mathématiciens, et n'est pas publiée dans une revue. La certification porte sur l'hypothèse de Riemann seule : l'extension à l'hypothèse de Riemann généralisée, évoquée par l'auteur, n'est pas couverte. Le prix du millénaire n'a pas été attribué.",
+      "numbers": [
+        {
+          "label": "Âge du problème",
+          "value": "167 ans (Riemann, 1859)"
+        },
+        {
+          "label": "Taille de la preuve Lean",
+          "value": "≈ 17,4 millions de lignes (175 187 fichiers)"
+        },
+        {
+          "label": "Version condensée (25 novembre)",
+          "value": "≈ 112 800 lignes"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Lean verification of the Riemann Hypothesis (Lean FRO et Mathlib Initiative)",
+          "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+          "type": "expert"
+        },
+        {
+          "title": "Note d'annonce de Levent Alpöge (PDF)",
+          "url": "https://alpo.ge/remark.pdf",
+          "type": "primaire"
+        },
+        {
+          "title": "Miroir de la bibliothèque Lean de la preuve (GitHub)",
+          "url": "https://github.com/Deicyde/riemann-hypothesis",
+          "type": "primaire"
+        },
+        {
+          "title": "Résultats de vérification indépendants (Andrew Sutherland, MIT)",
+          "url": "https://math.mit.edu/~drew/grh/",
+          "type": "expert"
+        },
+        {
+          "title": "Millennium Prize Problems Update (Clay Mathematics Institute)",
+          "url": "https://www.claymath.org/news/millennium-prize-problems-update/",
+          "type": "expert"
+        }
+      ],
+      "tags": [
+        "hypothèse de Riemann",
+        "problèmes du millénaire",
+        "Lean",
+        "nombres premiers",
+        "Anthropic"
+      ],
+      "added_at": "2026-12-05"
     }
   ]
 }
