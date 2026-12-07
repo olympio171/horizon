@@ -2,7 +2,7 @@
 import { esc, fmtDate } from '../util.js';
 import { STATUSES } from '../data.js';
 
-const TYPES = { quotidien: 'Quotidien', backfill: 'Remplissage initial', correction: 'Correction', objectifs: 'Objectifs' };
+const TYPES = { quotidien: 'Quotidien', backfill: 'Remplissage initial', correction: 'Correction', objectifs: 'Objectifs', modeles: "Modèles d'IA" };
 
 export function renderJournal(root, data) {
   const advLink = (id) => {

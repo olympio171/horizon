@@ -250,6 +250,16 @@
         "sphere-dyson"
       ],
       "note": "Pronostics réécrits : une année cible techno-optimiste pour chaque objectif, avec une fourchette entre parenthèses quand l'incertitude est grande ; justifications resserrées. Aucun pourcentage modifié."
+    },
+    {
+      "date": "2026-12-07",
+      "type": "modeles",
+      "added": [],
+      "status_changes": [],
+      "goals_changed": [
+        "ia-autonomie-mois"
+      ],
+      "note": "Nouveau suivi des modèles d'IA : 29 modèles (19 sortis en 2026 et 10 repères historiques) situés sur l'horizon temporel METR et une échelle de niveau humain, plus 9 sorties attendues pronostiquées. Nouvel objectif « IA autonome sur un mois de travail » (80 %, reconstitué depuis les mesures METR)."
     }
   ]
 }

@@ -1,5 +1,5 @@
-// Méthode : grille, statuts, calcul des jauges, rôle de l'IA et limites.
-import { STATUSES, GOAL_CATEGORIES, GOAL_STATUSES } from '../data.js';
+// Méthode : grille, statuts, calcul des jauges, modèles d'IA, rôle de l'IA et limites.
+import { STATUSES, GOAL_CATEGORIES, GOAL_STATUSES, MODEL_LEVELS, EXPECTED_BASIS } from '../data.js';
 import { StatusBadge } from '../components/badges.js';
 import { esc } from '../util.js';
 
@@ -44,6 +44,16 @@ export function renderMethode(root) {
       <p><strong>Catégories</strong> : ${Object.values(GOAL_CATEGORIES).map(c => `${esc(c.label)} (${esc(c.desc)})`).join(' · ')}.</p>
       <p><strong>Statuts d'objectif</strong> : ${Object.values(GOAL_STATUSES).map(esc).join(' · ')} (imminent = plausible dans moins de 5 ans ; spéculatif = on ne sait même pas si c'est possible).</p>
       <p class="callout">Les pourcentages des objectifs sont des estimations, pas des prédictions.</p>
+    </section>
+
+    <section id="ia">
+      <h2>Les modèles d'IA : deux échelles</h2>
+      <p>La page <a href="#/ia">IA</a> recense les grandes sorties de modèles depuis janvier 2026, généralistes (assistants, code) comme spécialistes (biologie, météo, robotique), plus quelques repères historiques. Chaque modèle est situé de deux façons.</p>
+      <p><strong>1. L'autonomie, mesurée.</strong> L'institut indépendant METR fait travailler les modèles sur des tâches d'informatique et de recherche dont il connaît la durée pour un expert humain. « L'horizon temporel à 50 % » est la durée des tâches qu'un modèle réussit seul une fois sur deux : 3 secondes pour GPT-2 (2019), 4 minutes pour GPT-4 (2023), environ 40 heures pour les meilleurs modèles de fin 2026. Nous l'affichons tel que publié, avec son équivalent en temps de travail (journée de 8 h, semaine de 40 h). Limites : les tâches sont surtout du logiciel ; les plus longues sont estimées plutôt que chronométrées ; les mesures de fin 2026 utilisent une batterie de tests élargie et ont une marge d'erreur très large.</p>
+      <p><strong>2. Le niveau, comparé aux humains de son domaine</strong> (échelle HORIZON, de 1 à 6) :</p>
+      <ul>${Object.entries(MODEL_LEVELS).map(([n, l]) => `<li><strong>N${n} · ${esc(l.label)}</strong> : ${esc(l.desc)}</li>`).join('')}</ul>
+      <p>Le niveau est <strong>mesuré</strong> quand une comparaison directe avec des humains est publiée (examen, olympiade, classement face à des experts), <strong>estimé</strong> sinon, par analogie avec des modèles mesurés et d'après les résultats chiffrés publiés. Il est jugé dans le domaine du modèle : un modèle météo peut être au-delà de l'humain pendant qu'un robot peine comme un jeune enfant.</p>
+      <p><strong>Sorties attendues</strong> : ${Object.values(EXPECTED_BASIS).map(b => `${esc(b.label)} (${esc(b.desc.charAt(0).toLowerCase() + b.desc.slice(1).replace(/\.$/, ''))})`).join(' · ')}. Chaque pronostic est daté au mois, techno-optimiste et motivé. Quand le modèle sort, l'entrée reste avec sa date réelle : on garde la trace de nos paris, réussis ou ratés.</p>
     </section>
 
     <section>

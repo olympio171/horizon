@@ -1,7 +1,8 @@
-// Accueil : manchette, ligne d'horizon, compteurs, calendrier du futur, dernières avancées, objectifs qui bougent.
-import { esc, todayParis, monthOf, monthsSince, fmtMonth, pluralize, etaSplit } from '../util.js';
+// Accueil : manchette, compteurs, calendrier du futur, objectifs qui bougent, l'IA en un coup d'œil, dernières avancées.
+import { esc, todayParis, monthOf, monthsSince, pluralize, etaSplit } from '../util.js';
 import { AdvanceCard, GoalCard } from '../components/cards.js';
 import { SparkBars } from '../components/charts.js';
+import { HorizonChart, ExpectedList, ModelCard } from '../components/ai.js';
 
 // Dernier mouvement d'un objectif (hors valeur initiale) : { date, delta } ou null.
 export function lastMove(goal) {
@@ -72,10 +73,9 @@ export function renderHome(root, data) {
   const curMonth = monthOf(today);
   const { advances, goals, advByGoal } = data;
   const since2026 = advances.filter(a => a.date >= '2026-01-01');
-  const thisMonth = advances.filter(a => monthOf(a.date) === curMonth);
-  const claimed = advances.filter(a => a.status === 'revendique');
+  const models2026 = data.models.filter(m => !m.reference);
+  const by2030 = goals.filter(g => { const y = Number(etaSplit(g.eta_estimate).main); return y && y <= 2030; });
   const watch = advances.filter(a => a.status === 'revendique' || a.status === 'rumeur');
-  const movedThisMonth = goals.filter(g => { const m = lastMove(g); return m && monthOf(m.date) === curMonth; });
 
   const ranked = goals.map(g => ({ g, m: lastMove(g), linked: (advByGoal.get(g.id) || []).length }))
     .sort((a, b) => {
@@ -96,15 +96,15 @@ export function renderHome(root, data) {
     <header class="masthead">
       <p class="edition"><span>Édition n° <b>${dayOfYear}</b></span><span>${esc(longDate)}</span><span>Observatoire depuis le 1er janvier 2026</span></p>
       <h1 class="mega">Ce qui avance <em>vraiment</em></h1>
-      <p class="lede">Uniquement les avancées scientifiques majeures, passées au crible d'une grille sévère, avec leur statut de vérification. Et les grands objectifs de l'espèce, jalon par jalon, avec notre pari sur la date d'arrivée.</p>
+      <p class="lede">Les grands objectifs de l'espèce, jalon par jalon, avec notre pari sur la date d'arrivée. L'intelligence artificielle mesurée en ordres de grandeur. Et uniquement les avancées scientifiques majeures, passées au crible d'une grille sévère.</p>
       ${horizonArt()}
     </header>
 
     <ul class="ticker">
+      ${counter(goals.length, 'objectifs de l\'humanité suivis', '#/objectifs')}
+      ${counter(by2030.length, 'pronostiqués atteints d\'ici 2030', '#/objectifs')}
+      ${counter(models2026.length, 'grands modèles d\'IA sortis en 2026', '#/ia')}
       ${counter(since2026.length, 'avancées majeures depuis janvier 2026', '#/chronologie')}
-      ${counter(thisMonth.length, `en ${esc(fmtMonth(curMonth))}`, `#/chronologie?mois=${curMonth}`)}
-      ${counter(claimed.length, '« revendiqué », en attente de preuve', '#/chronologie?statut=revendique')}
-      ${counter(movedThisMonth.length, 'objectifs ayant progressé ce mois', '#/objectifs?tri=recent')}
     </ul>
 
     <section class="sect" aria-labelledby="h-cal">
@@ -113,30 +113,45 @@ export function renderHome(root, data) {
       <p class="cal-note">Chaque objectif est rangé à l'année de notre pronostic techno-optimiste. Le chiffre à droite : avancement actuel (années précises dans les colonnes groupées).</p>
     </section>
 
+    <section class="sect" aria-labelledby="h-goals">
+      ${sect(2, 'h-goals', 'Objectifs qui bougent', '<a class="more" href="#/objectifs?tri=recent">Tous les mouvements →</a>')}
+      <div class="goal-grid">${ranked.map(({ g, m }) => GoalCard(g, { recentDelta: m ? m.delta : null })).join('') || '<p class="empty">Aucun objectif pour l\'instant.</p>'}</div>
+    </section>
+
+    <section class="sect" aria-labelledby="h-ia">
+      ${sect(3, 'h-ia', 'L\'IA en un coup d\'œil', '<a class="more" href="#/ia">Tous les modèles →</a>')}
+      ${HorizonChart(data.models, { today })}
+      <div class="ia-home">
+        <div>
+          <h3 class="h-small">Dernières grandes sorties</h3>
+          <div class="model-grid two">${models2026.slice(0, 2).map(m => ModelCard(m, data, { compact: true })).join('')}</div>
+        </div>
+        <div>
+          <h3 class="h-small">Prochaines sorties attendues</h3>
+          ${ExpectedList(data.expected, data, { today, limit: 3 })}
+        </div>
+      </div>
+    </section>
+
     <div class="home-grid">
       <section class="sect home-latest" aria-labelledby="h-latest">
-        ${sect(2, 'h-latest', 'Dernières avancées', '<a class="more" href="#/chronologie">Chronologie complète →</a>')}
+        ${sect(4, 'h-latest', 'Dernières avancées', '<a class="more" href="#/chronologie">Chronologie complète →</a>')}
         <div class="stack">${advances.slice(0, 5).map(a => AdvanceCard(a)).join('') || '<p class="empty">Aucune avancée pour l\'instant.</p>'}</div>
       </section>
 
       <aside class="home-side">
         <section class="sect" aria-labelledby="h-months">
-          ${sect(3, 'h-months', 'Par mois')}
+          ${sect(5, 'h-months', 'Par mois')}
           ${SparkBars(months, since2026, { current: curMonth })}
         </section>
 
         <section class="sect watch" aria-labelledby="h-watch">
-          ${sect(4, 'h-watch', 'À surveiller', `<span class="count">${pluralize(watch.length, 'entrée', 'entrées')}</span>`)}
+          ${sect(6, 'h-watch', 'À surveiller', `<span class="count">${pluralize(watch.length, 'entrée', 'entrées')}</span>`)}
           <p class="panel-note">Revendiqué ou rumeur : pas encore vérifié de façon indépendante.</p>
           <div class="stack">${watch.map(a => AdvanceCard(a, { compact: true })).join('') || '<p class="empty">Rien en attente de vérification.</p>'}</div>
         </section>
       </aside>
     </div>
-
-    <section class="sect" aria-labelledby="h-goals">
-      ${sect(5, 'h-goals', 'Objectifs qui bougent', '<a class="more" href="#/objectifs">Tous les objectifs →</a>')}
-      <div class="goal-grid">${ranked.map(({ g, m }) => GoalCard(g, { recentDelta: m ? m.delta : null })).join('') || '<p class="empty">Aucun objectif pour l\'instant.</p>'}</div>
-    </section>
   </section>`;
   return '';
 }

@@ -13,7 +13,7 @@ Langue du site : **français**. Les termes techniques anglais restent en anglais
 - **HTML / CSS / JavaScript vanilla**. Aucun framework, aucune étape de build, aucune dépendance npm côté site.
 - Les données sont dans des fichiers JSON chargés par `fetch()`.
 - Graphiques et jauges en **SVG fait main** (pas de librairie).
-- Routage par hash : `#/`, `#/chronologie`, `#/avancee/<id>`, `#/objectifs`, `#/objectif/<id>`, `#/journal`, `#/methode`.
+- Routage par hash : `#/`, `#/chronologie`, `#/avancee/<id>`, `#/objectifs`, `#/objectif/<id>`, `#/ia`, `#/journal`, `#/methode`.
 - Hébergement : **GitHub Pages** (branche `main`, racine du dépôt). Le site doit marcher tel quel depuis un sous-chemin (`https://<user>.github.io/<repo>/`) : uniquement des chemins **relatifs**.
 - **Pas d'indexation** : `<meta name="robots" content="noindex, nofollow">` sur toutes les pages + `robots.txt` avec `Disallow: /`.
 - Test local : `python -m http.server 8000` à la racine.
@@ -30,6 +30,7 @@ Langue du site : **français**. Les termes techniques anglais restent en anglais
 /js/components/*.js   (jauge, badge de statut, carte, filtres…)
 /data/advances.json
 /data/goals.json
+/data/models.json
 /data/updates.json
 /scripts/validate.py
 /backfill-progress.md
@@ -243,6 +244,63 @@ Journal des exécutions qui ont modifié quelque chose :
 
 ---
 
+### 5 bis. `data/models.json` : les modèles d'IA
+
+Les sorties de modèles d'IA ne sont **pas** des avancées (`advances.json` les exclut, SPEC §3) : elles ont leur propre fichier, pour que n'importe qui puisse situer « à quel point » une IA est forte.
+
+```json
+{
+  "schema_version": 1,
+  "last_updated": "2026-12-07",
+  "models": [
+    {
+      "id": "gpt-6-astra",
+      "name": "GPT-6 Astra",
+      "org": "OpenAI",
+      "date": "2026-09-03",
+      "kind": "generaliste",
+      "field": "Langage, code & science",
+      "open_weights": false,
+      "reference": false,
+      "level": 5,
+      "level_basis": "mesure",
+      "horizon_hours": 40,
+      "summary": "1 à 2 phrases.",
+      "highlight": "Le fait qui marque, avec un chiffre sourcé.",
+      "advance_ids": [],
+      "goal_ids": ["ia-autonomie-mois"],
+      "sources": [{ "title": "…", "url": "https://…", "type": "primaire" }]
+    }
+  ],
+  "expected": [
+    {
+      "id": "gpt-7",
+      "name": "GPT-7",
+      "org": "OpenAI",
+      "eta": "2027-09",
+      "basis": "pari",
+      "expect": "Ce qu'on en attend, en une phrase.",
+      "reason": "Pourquoi cette date.",
+      "goal_ids": [],
+      "sources": [],
+      "released": { "date": "2027-09-14", "model_id": "gpt-7" }
+    }
+  ]
+}
+```
+
+**Deux échelles, pour les non-spécialistes :**
+
+1. **Horizon temporel** (`horizon_hours`) : durée d'une tâche d'expert humain que le modèle mène seul à bien une fois sur deux, telle que mesurée par METR. Seulement si METR l'a publiée (source METR obligatoire), sinon `null`. Le graphique est logarithmique et projette la tendance (doublement tous les 3,61 mois, rapport METR T4 2026).
+2. **Niveau** (`level`, 1 à 6), comparé aux humains **dans le domaine du modèle** : 1 jeune enfant, 2 collégien, 3 bon étudiant, 4 expert, 5 élite mondiale, 6 au-delà de l'humain. `level_basis` vaut `mesure` si un résultat publié le place (ex. médaille d'or aux olympiades, score humain dépassé), sinon `estime` (jugement éditorial, affiché comme tel).
+
+**Règles :**
+- On ajoute les modèles **de frontière** (généralistes des grands labos et meilleurs modèles à poids ouverts) et les **spécialistes marquants** (science, météo, robotique, biologie…). Pas les variantes mineures.
+- `kind` : `generaliste` ou `specialiste`. `reference: true` pour les repères d'avant 2026 (AlphaGo, GPT-4…).
+- Chaque modèle a au moins une source `primaire` (annonce du labo, fiche technique, article).
+- **Sorties attendues** : `eta` au mois près (`AAAA-MM`), `basis` = `annonce` (date ou existence annoncée par le labo, source obligatoire), `rumeur` (source obligatoire) ou `pari` (notre pronostic techno-optimiste, raison obligatoire). Quand le modèle sort, on remplit `released` et **on garde l'entrée** : on voit si le pari était bon.
+
+
 ## 6. Interface
 
 **Ambiance** : sombre, « tableau de bord d'observatoire / centre de contrôle de mission ». Élégant, lisible, pas de gadget. Typo soignée (Google Fonts autorisé, 2 familles maximum). Le design ne doit pas ressembler à un template générique.
@@ -281,6 +339,8 @@ Journal des exécutions qui ont modifié quelque chose :
    - Grande jauge, valeur métrique s'il y en a une, liste des jalons (cochés ou non, datés, sourcés), justification, estimation d'échéance (affichée clairement comme subjective), historique du pourcentage (petit graphique SVG en escalier), avancées liées.
 
 6. **Journal `#/journal`** : rendu de `updates.json`.
+
+6 bis. **IA `#/ia`** : « L'IA en ordres de grandeur ». Chiffres clés, graphique de l'horizon temporel avec projection, échelle des niveaux, sorties 2026 (filtres généralistes / spécialistes / poids ouverts, lien direct `#/ia?m=<id>`), sorties attendues, repères historiques, avancées liées à l'IA. L'accueil, la page Objectifs et les fiches objectif en reprennent des morceaux (graphique, prochaines sorties, modèles liés).
 
 7. **Méthode `#/methode`** : explique la grille « majeur », les statuts, le calcul des jauges, et le fait que le contenu est sélectionné et rédigé par une IA (Claude), avec ses limites. Ajouter une ligne : « Les pourcentages des objectifs sont des estimations, pas des prédictions. »
 

@@ -13,6 +13,7 @@ import { CategoryTag, GoalStatusTag } from '../components/badges.js';
 import { gaugeRuler } from '../components/gauge.js';
 import { StepChart } from '../components/charts.js';
 import { AdvanceCard, fmtNum } from '../components/cards.js';
+import { ModelCard, ExpectedList } from '../components/ai.js';
 
 export function renderObjectif(root, data, { arg }) {
   const g = data.goalById.get(arg);
@@ -45,6 +46,14 @@ export function renderObjectif(root, data, { arg }) {
     </li>`).join('');
 
   const linked = (data.advByGoal.get(g.id) || []);
+  const relModels = (data.modelsByGoal.get(g.id) || []).filter(m => m.date);
+  const relExpected = (data.modelsByGoal.get(g.id) || []).filter(m => m.eta);
+  const aiBlock = relModels.length || relExpected.length ? `
+    <section aria-labelledby="h-models">
+      <h2 id="h-models" class="h-small">Modèles d'IA liés</h2>
+      ${relModels.length ? `<div class="model-grid two">${relModels.map(m => ModelCard(m, data, { compact: true })).join('')}</div>` : ''}
+      ${relExpected.length ? ExpectedList(relExpected, data, { today: todayParis() }) : ''}
+    </section>` : '';
   const history = (g.history || []).slice().sort((a, b) => b.date.localeCompare(a.date)).map(h => {
     const adv = h.advance_id ? data.advById.get(h.advance_id) : null;
     return `<li><time>${esc(fmtDate(h.date))}</time> <b>${h.percent} %</b> — ${esc(h.reason)}${adv ? ` <a href="#/avancee/${encodeURIComponent(adv.id)}">(avancée)</a>` : ''}</li>`;
@@ -87,6 +96,8 @@ export function renderObjectif(root, data, { arg }) {
       ${StepChart(g.history, { today: todayParis() })}
       <ul class="ghistory">${history}</ul>
     </section>
+
+    ${aiBlock}
 
     <section aria-labelledby="h-linked">
       <h2 id="h-linked" class="h-small">Avancées liées</h2>

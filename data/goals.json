@@ -867,6 +867,71 @@
       ]
     },
     {
+      "id": "ia-autonomie-mois",
+      "name": "IA autonome sur un mois de travail",
+      "domain": "ia",
+      "category": "realiste",
+      "description": "Une IA mène seule à bien, une fois sur deux, une tâche qui prend un mois de travail (environ 167 heures) à un expert humain. Mesure retenue : « l'horizon temporel à 50 % » de l'institut indépendant METR.",
+      "progress_mode": "milestones",
+      "progress_percent": 80,
+      "status": "imminent",
+      "milestones": [
+        {
+          "label": "Tâche d'une minute : GPT-4, environ 4 min",
+          "done": true,
+          "weight": 1,
+          "date": "2023-03-14",
+          "source": "https://metr.org/assets/benchmark_results_1_1.yaml"
+        },
+        {
+          "label": "Tâche d'une heure : Claude 3.7 Sonnet, environ 60 min",
+          "done": true,
+          "weight": 1,
+          "date": "2025-02-24",
+          "source": "https://metr.org/assets/benchmark_results_1_1.yaml"
+        },
+        {
+          "label": "Une journée de travail (8 h) : Claude Opus 4.6, environ 12 h",
+          "done": true,
+          "weight": 1,
+          "date": "2026-02-05",
+          "source": "https://metr.org/assets/benchmark_results_1_1.yaml"
+        },
+        {
+          "label": "Une semaine de travail (40 h) : GPT-6 Astra, environ 40 h ; Claude Opus 5.5, environ 39 h",
+          "done": true,
+          "weight": 1,
+          "date": "2026-11-20",
+          "source": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/"
+        },
+        {
+          "label": "Un mois de travail (environ 167 h)",
+          "done": false,
+          "weight": 1
+        }
+      ],
+      "justification": "Quatre paliers sur cinq sont franchis : de 4 minutes en 2023 à environ 40 heures pour les meilleurs modèles de fin 2026. METR souligne que la marge d'incertitude est désormais très large (de 13 h à plus de 2 600 h pour GPT-6 Astra) et que ses tâches les plus longues sont estimées plutôt que chronométrées. Le dernier palier est d'un ordre de grandeur que le rythme actuel couvre en quelques mois.",
+      "eta_estimate": "2027 (avril 2027) — METR mesure un doublement environ tous les 3,6 mois ; passer de 40 h à 167 h demande deux doublements, soit environ 7 mois après septembre 2026.",
+      "last_updated": "2026-12-07",
+      "history": [
+        {
+          "date": "2026-01-01",
+          "percent": 40,
+          "reason": "Point de départ au 1er janvier 2026 (paliers d'une minute et d'une heure franchis), reconstitué le 7 décembre 2026 à partir des données METR."
+        },
+        {
+          "date": "2026-02-05",
+          "percent": 60,
+          "reason": "Claude Opus 4.6 franchit la journée de travail : environ 12 h selon METR (reconstitué le 7 décembre 2026)."
+        },
+        {
+          "date": "2026-11-20",
+          "percent": 80,
+          "reason": "METR publie environ 40 h pour GPT-6 Astra et 39 h pour Claude Opus 5.5 : palier d'une semaine franchi."
+        }
+      ]
+    },
+    {
       "id": "p-vs-np",
       "name": "P vs NP résolu",
       "domain": "maths-info",

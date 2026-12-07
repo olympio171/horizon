@@ -32,10 +32,11 @@ git add -A && git commit -m "maj AAAA-MM-JJ : +N avancées, M statuts, K objecti
 ## Carte du code
 
 - `index.html` — coquille, polices, point d'entrée `js/app.js`.
-- `js/app.js` — chargement des JSON, routeur par hash (`#/`, `#/chronologie`, `#/avancee/<id>`, `#/objectifs`, `#/objectif/<id>`, `#/journal`, `#/methode`).
-- `js/data.js` — constantes (domaines, statuts, catégories) et index des données.
+- `js/app.js` — chargement des JSON, routeur par hash (`#/`, `#/chronologie`, `#/avancee/<id>`, `#/objectifs`, `#/objectif/<id>`, `#/ia`, `#/journal`, `#/methode`).
+- `js/data.js` — constantes (domaines, statuts, catégories, niveaux d'IA) et index des données (dont `models.json`).
 - `js/util.js` — échappement HTML, mini-Markdown, dates.
-- `js/components/` — `StatusBadge`, `DomainChip`, `Gauge`, `AdvanceCard`, `GoalCard`, `Filters`, `SparkBars`, `Timeline`.
-- `js/views/` — une vue par page.
+- `js/components/` — `StatusBadge`, `DomainChip`, `Gauge`, `AdvanceCard`, `GoalCard`, `Filters`, `SparkBars`, `Timeline` ; `ai.js` : `ModelCard`, `LevelMeter`, `HorizonChart`, `ExpectedList`.
+- `js/views/` — une vue par page (`ia.js` : page « L'IA en ordres de grandeur »).
+- `data/models.json` — modèles d'IA (horizon METR, niveau 1 à 6) et sorties attendues (SPEC §5 bis).
 - `scripts/validate.py` — validation (stdlib uniquement).
 - `backfill-progress.md` — avancement du remplissage initial, un mois par case.

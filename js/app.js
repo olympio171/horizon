@@ -8,6 +8,7 @@ import { renderObjectifs } from './views/objectifs.js';
 import { renderObjectif } from './views/objectif.js';
 import { renderJournal } from './views/journal.js';
 import { renderMethode } from './views/methode.js';
+import { renderIa } from './views/ia.js';
 
 const main = document.getElementById('main');
 let DATA = null;
@@ -18,6 +19,7 @@ const ROUTES = [
   { re: /^\/avancee\/(.+)$/, nav: 'chronologie', view: renderAvancee },
   { re: /^\/objectifs$/, nav: 'objectifs', view: renderObjectifs },
   { re: /^\/objectif\/(.+)$/, nav: 'objectifs', view: renderObjectif },
+  { re: /^\/ia$/, nav: 'ia', view: renderIa },
   { re: /^\/journal$/, nav: 'journal', view: renderJournal },
   { re: /^\/methode$/, nav: 'methode', view: renderMethode }
 ];
@@ -57,6 +59,8 @@ function route() {
     main.focus({ preventScroll: true });
   }
   lastPath = path;
+  // Graphiques larges sur petit écran : on ouvre sur la partie la plus récente (à droite).
+  main.querySelectorAll('.chart-scroll').forEach(s => { s.scrollLeft = s.scrollWidth; });
 }
 
 function showError(msg) {

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validation des données HORIZON (SPEC.md §8). Bibliothèque standard uniquement.
+"""Validation des données HORIZON (SPEC.md §8, §5 bis). Bibliothèque standard uniquement.
 
 Usage :
     python scripts/validate.py               # validation hors ligne
@@ -31,7 +31,11 @@ SOURCE_TYPES = {"primaire", "presse", "expert"}
 SCORE_PARTS = {"rupture": 3, "ampleur": 3, "solidite": 2, "resonance": 2}
 GOAL_CATEGORIES = {"realiste", "ambitieux", "fou", "ridicule"}
 GOAL_STATUSES = {"atteint", "imminent", "en-progres", "lointain", "speculatif"}
-RUN_TYPES = {"quotidien", "backfill", "correction", "objectifs"}
+RUN_TYPES = {"quotidien", "backfill", "correction", "objectifs", "modeles"}
+MODEL_KINDS = {"generaliste", "specialiste"}
+MODEL_BASIS = {"mesure", "estime"}
+EXPECTED_BASIS = {"annonce", "rumeur", "pari"}
+MONTH_RE = re.compile(r"^\d{4}-(0[1-9]|1[0-2])$")
 
 ID_RE = re.compile(r"^(\d{4}-\d{2}-\d{2})-[a-z0-9]+(?:-[a-z0-9]+)*$")
 GOAL_ID_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
@@ -393,7 +397,101 @@ def check_goal_history_links(goal_doc, adv_ids: set[str]) -> None:
                 err(f"objectif {g.get('id')}", f"history.advance_id inconnu : {h['advance_id']}")
 
 
-def collect_urls(adv, goals) -> list[tuple[str, str]]:
+def check_sources(where: str, srcs) -> None:
+    if not isinstance(srcs, list) or not srcs:
+        err(where, "au moins une source requise")
+        return
+    for i, s in enumerate(srcs):
+        sw = f"{where} source[{i}]"
+        if not isinstance(s, dict):
+            err(sw, "doit être un objet")
+            continue
+        if empty(s.get("title")):
+            err(sw, "titre manquant")
+        check_url(sw, s.get("url"))
+        if s.get("type") not in SOURCE_TYPES:
+            err(sw, f"type invalide : {s.get('type')!r}")
+    if not any(isinstance(s, dict) and s.get("type") == "primaire" for s in srcs):
+        err(where, "aucune source « primaire »")
+
+
+def check_models(doc, adv_ids: set[str], goal_ids: set[str], today: str) -> None:
+    """data/models.json : modèles d'IA (sorties) et sorties attendues (pronostics)."""
+    if not isinstance(doc, dict) or not isinstance(doc.get("models"), list) or not isinstance(doc.get("expected"), list):
+        err("models.json", "doit contenir les listes « models » et « expected »")
+        return
+    seen = set()
+    for i, m in enumerate(doc["models"]):
+        where = f"modèle {m.get('id', i) if isinstance(m, dict) else i}"
+        if not isinstance(m, dict):
+            err(where, "doit être un objet")
+            continue
+        for k in ("id", "name", "org", "date", "kind", "field", "level", "level_basis", "summary", "highlight", "sources"):
+            if empty(m.get(k)) and m.get(k) != 0:
+                err(where, f"champ « {k} » manquant ou vide")
+        mid = m.get("id")
+        if not isinstance(mid, str) or not GOAL_ID_RE.match(mid):
+            err(where, "id invalide (minuscules, chiffres, tirets)")
+        elif mid in seen:
+            err(where, "id en double")
+        seen.add(mid)
+        if not valid_date(m.get("date")):
+            err(where, "date invalide (AAAA-MM-JJ)")
+        elif m["date"] > today:
+            err(where, "date dans le futur (une sortie à venir va dans « expected »)")
+        if m.get("kind") not in MODEL_KINDS:
+            err(where, f"kind invalide : {m.get('kind')!r}")
+        if m.get("level") not in (1, 2, 3, 4, 5, 6):
+            err(where, "level doit être un entier de 1 à 6")
+        if m.get("level_basis") not in MODEL_BASIS:
+            err(where, f"level_basis invalide : {m.get('level_basis')!r}")
+        for k in ("open_weights", "reference"):
+            if not isinstance(m.get(k), bool):
+                err(where, f"« {k} » doit être true ou false")
+        h = m.get("horizon_hours")
+        if h is not None and (not isinstance(h, (int, float)) or isinstance(h, bool) or h <= 0):
+            err(where, "horizon_hours doit être un nombre > 0 ou null")
+        if h is not None and not any(isinstance(s, dict) and "metr.org" in str(s.get("url")) for s in m.get("sources", [])):
+            err(where, "horizon_hours sans source METR")
+        if m.get("reference") is False and isinstance(m.get("date"), str) and m["date"] < "2026-01-01":
+            warn(where, "sortie d'avant 2026 qui n'est pas marquée comme repère (reference)")
+        for a in m.get("advance_ids", []):
+            if a not in adv_ids:
+                err(where, f"advance_id inconnu : {a}")
+        for g in m.get("goal_ids", []):
+            if g not in goal_ids:
+                err(where, f"goal_id inconnu : {g}")
+        check_sources(where, m.get("sources"))
+    seen_e = set()
+    for i, e in enumerate(doc["expected"]):
+        where = f"sortie attendue {e.get('id', i) if isinstance(e, dict) else i}"
+        if not isinstance(e, dict):
+            err(where, "doit être un objet")
+            continue
+        for k in ("id", "name", "org", "basis", "eta", "expect", "reason"):
+            if empty(e.get(k)):
+                err(where, f"champ « {k} » manquant ou vide")
+        if e.get("id") in seen_e:
+            err(where, "id en double")
+        seen_e.add(e.get("id"))
+        if e.get("basis") not in EXPECTED_BASIS:
+            err(where, f"basis invalide : {e.get('basis')!r}")
+        if not isinstance(e.get("eta"), str) or not MONTH_RE.match(e["eta"]):
+            err(where, "eta doit être un mois AAAA-MM")
+        for g in e.get("goal_ids", []):
+            if g not in goal_ids:
+                err(where, f"goal_id inconnu : {g}")
+        if e.get("basis") in ("annonce", "rumeur"):
+            check_sources(where, e.get("sources"))
+        r = e.get("released")
+        if r is not None:
+            if not isinstance(r, dict) or not valid_date(r.get("date")):
+                err(where, "released doit être {date, model_id}")
+            elif r.get("model_id") and r["model_id"] not in seen:
+                err(where, f"released.model_id inconnu : {r['model_id']}")
+
+
+def collect_urls(adv, goals, models=None) -> list[tuple[str, str]]:
     out = []
     for a in adv or []:
         for s in a.get("sources", []):
@@ -407,6 +505,9 @@ def collect_urls(adv, goals) -> list[tuple[str, str]]:
                 out.append((f"objectif {g.get('id')}", m["source"]))
         if isinstance(g.get("metric"), dict) and g["metric"].get("source"):
             out.append((f"objectif {g.get('id')} (mesure)", g["metric"]["source"]))
+    for m in (models or {}).get("models", []) + (models or {}).get("expected", []):
+        for s in m.get("sources", []):
+            out.append((f"modèle {m.get('id')}", s.get("url")))
     return out
 
 
@@ -455,6 +556,7 @@ def main() -> int:
     adv_doc = load("advances.json")
     goal_doc = load("goals.json")
     upd_doc = load("updates.json")
+    model_doc = load("models.json")
 
     goal_ids = check_goals(goal_doc, today) if goal_doc is not None else set()
     if unsourced_pending:
@@ -465,8 +567,10 @@ def main() -> int:
         check_goal_history_links(goal_doc, adv_ids)
     if upd_doc is not None:
         check_updates(upd_doc, adv_ids, goal_ids)
+    if model_doc is not None:
+        check_models(model_doc, adv_ids, goal_ids, today)
     if args.check_urls and not errors:
-        check_urls_online(collect_urls(advances, goal_doc))
+        check_urls_online(collect_urls(advances, goal_doc, model_doc))
 
     if warnings:
         print(f"{len(warnings)} avertissement(s) :")
@@ -478,7 +582,9 @@ def main() -> int:
             print(f"  ✗ {e}")
         return 1
     months = Counter(a["date"][:7] for a in advances if isinstance(a, dict) and isinstance(a.get("date"), str))
-    print(f"OK — {len(advances)} avancées, {len(goal_ids)} objectifs, {sum(1 for _ in (upd_doc or {}).get('runs', []))} exécutions au journal.")
+    n_models = len((model_doc or {}).get("models", []))
+    n_exp = len((model_doc or {}).get("expected", []))
+    print(f"OK — {len(advances)} avancées, {len(goal_ids)} objectifs, {n_models} modèles d'IA, {n_exp} sorties attendues, {sum(1 for _ in (upd_doc or {}).get('runs', []))} exécutions au journal.")
     if months:
         print("   par mois : " + ", ".join(f"{m} {n}" for m, n in sorted(months.items())))
     return 0

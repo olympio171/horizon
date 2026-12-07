@@ -10,7 +10,7 @@ Les règles de fond (grille « majeur », statuts, format des données) sont dan
 
 ### 1. Préparer
 - `git pull` sur `main`.
-- Lire `data/advances.json`, `data/goals.json`, `data/updates.json`, et `SPEC.md` (sections 3 à 5).
+- Lire `data/advances.json`, `data/goals.json`, `data/models.json`, `data/updates.json`, et `SPEC.md` (sections 3 à 5 bis).
 - Noter la date du jour (fuseau Europe/Paris) et le nombre d'entrées déjà présentes pour le mois en cours.
 
 ### 2. Chercher les nouveautés
@@ -36,6 +36,13 @@ Les règles de fond (grille « majeur », statuts, format des données) sont dan
 ### 6. Objectifs
 - Si une avancée ajoutée ou un changement de statut fait réellement progresser (ou reculer) un objectif : cocher ou décocher le jalon concerné, recalculer le %, ajouter une ligne dans `history` avec le lien vers l'avancée, mettre à jour `last_updated`.
 - Sinon, ne toucher à rien. Les jauges ne bougent pas « au feeling ».
+
+### 6 bis. Modèles d'IA (`data/models.json`, SPEC §5 bis)
+- Nouvelle sortie **de frontière** ou **spécialiste marquante** : l'ajouter avec une source primaire (page du labo), son niveau (`mesure` seulement si un résultat publié le justifie, sinon `estime`) et `horizon_hours` seulement si METR l'a publié.
+- METR publie une nouvelle mesure : mettre à jour `horizon_hours` du modèle concerné, et l'objectif `ia-autonomie-mois` si un jalon est franchi.
+- Une sortie attendue a lieu : remplir `released` (date, `model_id`) et ajouter le modèle. **Ne jamais supprimer** l'entrée attendue.
+- Une date est annoncée par un labo : passer `basis` à `annonce` avec la source. On peut ajouter un nouveau `pari` (au mois près, raison courte) quand un grand modèle devient plausible.
+- Mettre à jour `last_updated`. Dans `updates.json`, utiliser le type `modeles` si seuls les modèles ont changé.
 
 ### 7. Valider
 - `python scripts/validate.py` doit passer. Sinon, corriger et relancer.

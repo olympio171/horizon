@@ -1,0 +1,975 @@
+{
+  "schema_version": 1,
+  "last_updated": "2026-12-07",
+  "models": [
+    {
+      "id": "alphago",
+      "name": "AlphaGo",
+      "org": "Google DeepMind",
+      "date": "2016-03-15",
+      "kind": "specialiste",
+      "field": "Jeu de go",
+      "open_weights": false,
+      "reference": true,
+      "level": 6,
+      "level_basis": "mesure",
+      "horizon_hours": null,
+      "summary": "Programme de go entraîné par apprentissage par renforcement. Le go passait pour hors de portée des machines pour au moins une décennie.",
+      "highlight": "Bat Lee Sedol, l'un des meilleurs joueurs du monde, 4 parties à 1 en mars 2016.",
+      "sources": [
+        {
+          "title": "AlphaGo — Google DeepMind",
+          "url": "https://deepmind.google/research/alphago/",
+          "type": "primaire"
+        }
+      ],
+      "advance_ids": [],
+      "goal_ids": []
+    },
+    {
+      "id": "gpt-2",
+      "name": "GPT-2",
+      "org": "OpenAI",
+      "date": "2019-02-14",
+      "kind": "generaliste",
+      "field": "Langage",
+      "open_weights": true,
+      "reference": true,
+      "level": 1,
+      "level_basis": "estime",
+      "horizon_hours": 0.0009,
+      "summary": "Premier modèle de langage à produire des paragraphes crédibles, sans raisonnement fiable.",
+      "highlight": "Ne tient qu'une tâche d'expert de 3 secondes environ : compléter une phrase.",
+      "sources": [
+        {
+          "title": "Better language models and their implications (OpenAI)",
+          "url": "https://openai.com/index/better-language-models/",
+          "type": "primaire"
+        },
+        {
+          "title": "METR — mesures d'horizon temporel (données brutes, Time Horizon 1.1)",
+          "url": "https://metr.org/assets/benchmark_results_1_1.yaml",
+          "type": "primaire"
+        }
+      ],
+      "advance_ids": [],
+      "goal_ids": []
+    },
+    {
+      "id": "alphafold-2",
+      "name": "AlphaFold 2",
+      "org": "Google DeepMind",
+      "date": "2020-11-30",
+      "kind": "specialiste",
+      "field": "Structure des protéines",
+      "open_weights": true,
+      "reference": true,
+      "level": 6,
+      "level_basis": "mesure",
+      "horizon_hours": null,
+      "summary": "Prédit la forme 3D d'une protéine à partir de sa séquence. Ses auteurs ont reçu le prix Nobel de chimie 2024.",
+      "highlight": "À la compétition CASP14, une précision comparable aux mesures expérimentales, qui prennent des mois de laboratoire.",
+      "sources": [
+        {
+          "title": "AlphaFold: a solution to a 50-year-old grand challenge in biology",
+          "url": "https://deepmind.google/blog/alphafold-a-solution-to-a-50-year-old-grand-challenge-in-biology/",
+          "type": "primaire"
+        }
+      ],
+      "advance_ids": [],
+      "goal_ids": []
+    },
+    {
+      "id": "chatgpt-gpt-3-5",
+      "name": "ChatGPT (GPT-3.5)",
+      "org": "OpenAI",
+      "date": "2022-11-30",
+      "kind": "generaliste",
+      "field": "Langage",
+      "open_weights": false,
+      "reference": true,
+      "level": 2,
+      "level_basis": "estime",
+      "horizon_hours": 0.01,
+      "summary": "L'assistant qui a fait découvrir l'IA au grand public.",
+      "highlight": "Tâche d'expert d'environ 36 secondes menée seule une fois sur deux (METR, sur la version GPT-3.5 instruct).",
+      "sources": [
+        {
+          "title": "Introducing ChatGPT (OpenAI)",
+          "url": "https://openai.com/index/chatgpt/",
+          "type": "primaire"
+        },
+        {
+          "title": "METR — mesures d'horizon temporel (données brutes, Time Horizon 1.1)",
+          "url": "https://metr.org/assets/benchmark_results_1_1.yaml",
+          "type": "primaire"
+        }
+      ],
+      "advance_ids": [],
+      "goal_ids": []
+    },
+    {
+      "id": "gpt-4",
+      "name": "GPT-4",
+      "org": "OpenAI",
+      "date": "2023-03-14",
+      "kind": "generaliste",
+      "field": "Langage & image",
+      "open_weights": false,
+      "reference": true,
+      "level": 3,
+      "level_basis": "mesure",
+      "horizon_hours": 0.0665,
+      "summary": "Premier modèle à réussir des examens professionnels difficiles.",
+      "highlight": "Examen du barreau américain simulé : dans les 10 % des meilleurs candidats. Tâche d'expert d'environ 4 minutes (METR).",
+      "sources": [
+        {
+          "title": "GPT-4 Technical Report (arXiv)",
+          "url": "https://arxiv.org/abs/2303.08774",
+          "type": "primaire"
+        },
+        {
+          "title": "METR — mesures d'horizon temporel (données brutes, Time Horizon 1.1)",
+          "url": "https://metr.org/assets/benchmark_results_1_1.yaml",
+          "type": "primaire"
+        }
+      ],
+      "advance_ids": [],
+      "goal_ids": []
+    },
+    {
+      "id": "o1",
+      "name": "o1",
+      "org": "OpenAI",
+      "date": "2024-12-05",
+      "kind": "generaliste",
+      "field": "Raisonnement",
+      "open_weights": false,
+      "reference": true,
+      "level": 4,
+      "level_basis": "mesure",
+      "horizon_hours": 0.6471,
+      "summary": "Premier modèle qui « réfléchit » longuement avant de répondre (raisonnement en chaîne entraîné).",
+      "highlight": "Dépasse des docteurs en physique, biologie et chimie sur leurs propres questions (test GPQA). Tâche d'expert d'environ 40 minutes.",
+      "sources": [
+        {
+          "title": "Learning to reason with LLMs (OpenAI)",
+          "url": "https://openai.com/index/learning-to-reason-with-llms/",
+          "type": "primaire"
+        },
+        {
+          "title": "METR — mesures d'horizon temporel (données brutes, Time Horizon 1.1)",
+          "url": "https://metr.org/assets/benchmark_results_1_1.yaml",
+          "type": "primaire"
+        }
+      ],
+      "advance_ids": [],
+      "goal_ids": []
+    },
+    {
+      "id": "claude-3-7-sonnet",
+      "name": "Claude 3.7 Sonnet",
+      "org": "Anthropic",
+      "date": "2025-02-24",
+      "kind": "generaliste",
+      "field": "Langage & code",
+      "open_weights": false,
+      "reference": true,
+      "level": 4,
+      "level_basis": "estime",
+      "horizon_hours": 1.0065,
+      "summary": "Modèle hybride (réponse rapide ou réflexion longue), très utilisé pour programmer.",
+      "highlight": "Premier modèle à tenir une tâche d'expert d'une heure une fois sur deux (METR).",
+      "sources": [
+        {
+          "title": "Claude 3.7 Sonnet and Claude Code (Anthropic)",
+          "url": "https://www.anthropic.com/news/claude-3-7-sonnet",
+          "type": "primaire"
+        },
+        {
+          "title": "METR — mesures d'horizon temporel (données brutes, Time Horizon 1.1)",
+          "url": "https://metr.org/assets/benchmark_results_1_1.yaml",
+          "type": "primaire"
+        }
+      ],
+      "advance_ids": [],
+      "goal_ids": []
+    },
+    {
+      "id": "gemini-deep-think-imo",
+      "name": "Gemini Deep Think (version olympiades)",
+      "org": "Google DeepMind",
+      "date": "2025-07-21",
+      "kind": "generaliste",
+      "field": "Mathématiques",
+      "open_weights": false,
+      "reference": true,
+      "level": 5,
+      "level_basis": "mesure",
+      "horizon_hours": null,
+      "summary": "Version avancée de Gemini évaluée officiellement aux Olympiades internationales de mathématiques 2025.",
+      "highlight": "Médaille d'or : 35 points sur 42, en langage naturel et dans le temps imparti aux candidats humains.",
+      "sources": [
+        {
+          "title": "Advanced version of Gemini with Deep Think officially achieves gold-medal standard at the IMO",
+          "url": "https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/",
+          "type": "primaire"
+        }
+      ],
+      "advance_ids": [],
+      "goal_ids": []
+    },
+    {
+      "id": "gpt-5",
+      "name": "GPT-5",
+      "org": "OpenAI",
+      "date": "2025-08-07",
+      "kind": "generaliste",
+      "field": "Langage & code",
+      "open_weights": false,
+      "reference": true,
+      "level": 4,
+      "level_basis": "estime",
+      "horizon_hours": 3.3835,
+      "summary": "Modèle unifié qui choisit seul entre réponse rapide et raisonnement long.",
+      "highlight": "Tâche d'expert d'environ 3 h 20 menée seule une fois sur deux (METR).",
+      "sources": [
+        {
+          "title": "Introducing GPT-5 (OpenAI)",
+          "url": "https://openai.com/index/introducing-gpt-5/",
+          "type": "primaire"
+        },
+        {
+          "title": "METR — mesures d'horizon temporel (données brutes, Time Horizon 1.1)",
+          "url": "https://metr.org/assets/benchmark_results_1_1.yaml",
+          "type": "primaire"
+        }
+      ],
+      "advance_ids": [],
+      "goal_ids": []
+    },
+    {
+      "id": "gpt-5-2",
+      "name": "GPT-5.2",
+      "org": "OpenAI",
+      "date": "2025-12-11",
+      "kind": "generaliste",
+      "field": "Langage & code",
+      "open_weights": false,
+      "reference": true,
+      "level": 4,
+      "level_basis": "estime",
+      "horizon_hours": 5.8708,
+      "summary": "Le modèle le plus autonome au 1er janvier 2026, point de départ de cet observatoire.",
+      "highlight": "Tâche d'expert d'environ 6 h (METR). Sa version Pro a contribué à résoudre le problème d'Erdős n° 728.",
+      "advance_ids": [
+        "2026-01-12-ia-resout-probleme-erdos-728"
+      ],
+      "sources": [
+        {
+          "title": "METR — mesures d'horizon temporel (données brutes, Time Horizon 1.1)",
+          "url": "https://metr.org/assets/benchmark_results_1_1.yaml",
+          "type": "primaire"
+        }
+      ],
+      "goal_ids": []
+    },
+    {
+      "id": "claude-opus-4-6",
+      "name": "Claude Opus 4.6",
+      "org": "Anthropic",
+      "date": "2026-02-05",
+      "kind": "generaliste",
+      "field": "Langage & code",
+      "open_weights": false,
+      "reference": false,
+      "level": 4,
+      "level_basis": "estime",
+      "horizon_hours": 11.9802,
+      "summary": "Le premier modèle de 2026 à franchir la journée de travail en autonomie.",
+      "highlight": "Tâche d'expert d'environ 12 h menée seule une fois sur deux (METR). Retrouve 76 % des informations cachées dans un million de tokens, contre 18,5 % pour Sonnet 4.5.",
+      "goal_ids": [
+        "ia-autonomie-mois"
+      ],
+      "sources": [
+        {
+          "title": "Introducing Claude Opus 4.6 (Anthropic)",
+          "url": "https://www.anthropic.com/news/claude-opus-4-6",
+          "type": "primaire"
+        },
+        {
+          "title": "METR — mesures d'horizon temporel (données brutes, Time Horizon 1.1)",
+          "url": "https://metr.org/assets/benchmark_results_1_1.yaml",
+          "type": "primaire"
+        }
+      ],
+      "advance_ids": []
+    },
+    {
+      "id": "gemini-3-1-pro",
+      "name": "Gemini 3.1 Pro",
+      "org": "Google",
+      "date": "2026-02-19",
+      "kind": "generaliste",
+      "field": "Langage & raisonnement",
+      "open_weights": false,
+      "reference": false,
+      "level": 4,
+      "level_basis": "estime",
+      "horizon_hours": 6.4025,
+      "summary": "Mise à jour de Gemini 3 centrée sur le raisonnement complexe.",
+      "highlight": "77,1 % au test ARC-AGI-2 (énigmes visuelles faciles pour un humain, dures pour une IA), plus du double de Gemini 3 Pro. Tâche d'expert d'environ 6 h 30 (METR).",
+      "sources": [
+        {
+          "title": "Gemini 3.1 Pro (Google)",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-pro/",
+          "type": "primaire"
+        },
+        {
+          "title": "METR — mesures d'horizon temporel (données brutes, Time Horizon 1.1)",
+          "url": "https://metr.org/assets/benchmark_results_1_1.yaml",
+          "type": "primaire"
+        }
+      ],
+      "advance_ids": [],
+      "goal_ids": []
+    },
+    {
+      "id": "claude-mythos-preview",
+      "name": "Claude Mythos Preview",
+      "org": "Anthropic",
+      "date": "2026-04-07",
+      "kind": "generaliste",
+      "field": "Code & cybersécurité",
+      "open_weights": false,
+      "reference": false,
+      "level": 5,
+      "level_basis": "estime",
+      "horizon_hours": 17.413,
+      "summary": "Modèle non diffusé au public, faute de garde-fous suffisants en cybersécurité : réservé à une poignée d'organisations (projet Glasswing) pour sécuriser les logiciels critiques.",
+      "highlight": "Des milliers de failles graves trouvées, dans tous les grands systèmes d'exploitation et navigateurs. 181 attaques fonctionnelles sur le moteur JavaScript de Firefox, là où Opus 4.6 en réussissait 2. Tâche d'expert d'environ 17 h (METR).",
+      "sources": [
+        {
+          "title": "Project Glasswing (Anthropic)",
+          "url": "https://www.anthropic.com/glasswing",
+          "type": "primaire"
+        },
+        {
+          "title": "Claude Mythos Preview's cybersecurity capabilities (Anthropic)",
+          "url": "https://www.anthropic.com/research/mythos-preview",
+          "type": "primaire"
+        },
+        {
+          "title": "METR — mesures d'horizon temporel (données brutes, Time Horizon 1.1)",
+          "url": "https://metr.org/assets/benchmark_results_1_1.yaml",
+          "type": "primaire"
+        }
+      ],
+      "advance_ids": [],
+      "goal_ids": []
+    },
+    {
+      "id": "gpt-rosalind",
+      "name": "GPT-Rosalind",
+      "org": "OpenAI",
+      "date": "2026-04-16",
+      "kind": "specialiste",
+      "field": "Biologie & médecine",
+      "open_weights": false,
+      "reference": false,
+      "level": 4,
+      "level_basis": "mesure",
+      "horizon_hours": null,
+      "summary": "Premier modèle d'OpenAI dédié aux sciences du vivant (biologie, découverte de médicaments), en accès contrôlé.",
+      "highlight": "Sur une tâche de prédiction d'ARN, ses meilleures réponses se classent au-dessus de 95 % des experts humains du domaine.",
+      "sources": [
+        {
+          "title": "Introducing GPT-Rosalind for life sciences research (OpenAI)",
+          "url": "https://openai.com/index/introducing-gpt-rosalind/",
+          "type": "primaire"
+        }
+      ],
+      "advance_ids": [],
+      "goal_ids": []
+    },
+    {
+      "id": "gpt-5-5",
+      "name": "GPT-5.5",
+      "org": "OpenAI",
+      "date": "2026-04-23",
+      "kind": "generaliste",
+      "field": "Langage & code",
+      "open_weights": false,
+      "reference": false,
+      "level": 5,
+      "level_basis": "estime",
+      "horizon_hours": null,
+      "summary": "Modèle pensé pour les tâches longues : code, recherche, analyse de données.",
+      "highlight": "Une version interne a trouvé la preuve d'un résultat ancien sur les nombres de Ramsey, vérifiée par ordinateur. 82,7 % à Terminal-Bench 2.0.",
+      "sources": [
+        {
+          "title": "Introducing GPT-5.5 (OpenAI)",
+          "url": "https://openai.com/index/introducing-gpt-5-5/",
+          "type": "primaire"
+        }
+      ],
+      "advance_ids": [],
+      "goal_ids": []
+    },
+    {
+      "id": "deepseek-v4",
+      "name": "DeepSeek V4",
+      "org": "DeepSeek",
+      "date": "2026-04-24",
+      "kind": "generaliste",
+      "field": "Langage & code",
+      "open_weights": true,
+      "reference": false,
+      "level": 4,
+      "level_basis": "estime",
+      "horizon_hours": null,
+      "summary": "Modèle chinois à poids ouverts : 1 600 milliards de paramètres, mémoire d'un million de tokens.",
+      "highlight": "Meilleur modèle ouvert à sa sortie ; en culture générale, seul Gemini 3.1 Pro fait mieux selon DeepSeek.",
+      "sources": [
+        {
+          "title": "DeepSeek V4 Preview Release",
+          "url": "https://api-docs.deepseek.com/news/news260424/",
+          "type": "primaire"
+        },
+        {
+          "title": "DeepSeek-V4-Pro GA Release",
+          "url": "https://api-docs.deepseek.com/news/news260813/",
+          "type": "primaire"
+        }
+      ],
+      "advance_ids": [],
+      "goal_ids": []
+    },
+    {
+      "id": "claude-fable-5",
+      "name": "Claude Fable 5 / Mythos 5",
+      "org": "Anthropic",
+      "date": "2026-06-09",
+      "kind": "generaliste",
+      "field": "Langage, code & science",
+      "open_weights": false,
+      "reference": false,
+      "level": 5,
+      "level_basis": "estime",
+      "horizon_hours": null,
+      "summary": "Même modèle en deux versions : Fable 5 pour le public, avec garde-fous ; Mythos 5 sans certains garde-fous, réservé à des organisations vérifiées.",
+      "highlight": "Chez Stripe, migration d'un code de 50 millions de lignes en une journée au lieu de deux mois d'équipe. Des scientifiques ont préféré ses hypothèses de biologie moléculaire environ 4 fois sur 5.",
+      "advance_ids": [
+        "2026-07-20-contre-exemple-conjecture-jacobienne"
+      ],
+      "sources": [
+        {
+          "title": "Claude Fable 5 and Claude Mythos 5 (Anthropic)",
+          "url": "https://www.anthropic.com/news/claude-fable-5-mythos-5",
+          "type": "primaire"
+        }
+      ],
+      "goal_ids": []
+    },
+    {
+      "id": "gpt-5-6-sol",
+      "name": "GPT-5.6 Sol",
+      "org": "OpenAI",
+      "date": "2026-07-09",
+      "kind": "generaliste",
+      "field": "Langage & code",
+      "open_weights": false,
+      "reference": false,
+      "level": 5,
+      "level_basis": "estime",
+      "horizon_hours": null,
+      "summary": "Version principale de la gamme GPT-5.6 (Sol, Terra, Luna).",
+      "highlight": "Modèle cité dans la preuve d'OpenAI sur la conjecture de double couverture par cycles (juillet 2026).",
+      "advance_ids": [
+        "2026-07-10-openai-preuve-double-couverture-cycles"
+      ],
+      "sources": [
+        {
+          "title": "OpenAI API changelog",
+          "url": "https://developers.openai.com/api/docs/changelog",
+          "type": "primaire"
+        }
+      ],
+      "goal_ids": []
+    },
+    {
+      "id": "kimi-k3",
+      "name": "Kimi K3",
+      "org": "Moonshot AI",
+      "date": "2026-07-16",
+      "kind": "generaliste",
+      "field": "Langage, code & image",
+      "open_weights": true,
+      "reference": false,
+      "level": 4,
+      "level_basis": "estime",
+      "horizon_hours": null,
+      "summary": "Modèle chinois à poids ouverts de 2 800 milliards de paramètres.",
+      "highlight": "Premier modèle ouvert de cette taille, présenté comme rivalisant avec les grands modèles américains.",
+      "sources": [
+        {
+          "title": "Kimi K3 (Moonshot AI)",
+          "url": "https://www.kimi.com/en/blog/kimi-k3",
+          "type": "primaire"
+        },
+        {
+          "title": "Moonshot AI — Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/Moonshot_AI",
+          "type": "presse"
+        }
+      ],
+      "advance_ids": [],
+      "goal_ids": []
+    },
+    {
+      "id": "claude-opus-5",
+      "name": "Claude Opus 5",
+      "org": "Anthropic",
+      "date": "2026-07-24",
+      "kind": "generaliste",
+      "field": "Langage & code",
+      "open_weights": false,
+      "reference": false,
+      "level": 5,
+      "level_basis": "estime",
+      "horizon_hours": null,
+      "summary": "Premier Opus de la génération 5, pensé pour le travail en agent sur de longues tâches.",
+      "highlight": "À sa sortie, un score au test de raisonnement ARC-AGI-3 trois fois plus haut que le meilleur concurrent.",
+      "sources": [
+        {
+          "title": "Introducing Claude Opus 5 (Anthropic)",
+          "url": "https://www.anthropic.com/news/claude-opus-5",
+          "type": "primaire"
+        }
+      ],
+      "advance_ids": [],
+      "goal_ids": []
+    },
+    {
+      "id": "gemini-robotics-2",
+      "name": "Gemini Robotics 2",
+      "org": "Google DeepMind",
+      "date": "2026-07-30",
+      "kind": "specialiste",
+      "field": "Robotique",
+      "open_weights": false,
+      "reference": false,
+      "level": 1,
+      "level_basis": "estime",
+      "horizon_hours": null,
+      "summary": "Modèle qui pilote le corps entier d'un robot humanoïde (bras, mains, jambes), pas seulement des bras posés sur une table.",
+      "highlight": "Dévisse une ampoule 92 % du temps, mais ne la revisse que 36 % du temps, et ramasse un objet au sol moins d'une fois sur deux : côté gestes, un jeune enfant fait encore mieux.",
+      "goal_ids": [
+        "humanoide-domestique"
+      ],
+      "sources": [
+        {
+          "title": "Gemini Robotics 2 brings whole body intelligence to robots (Google DeepMind)",
+          "url": "https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/",
+          "type": "primaire"
+        }
+      ],
+      "advance_ids": []
+    },
+    {
+      "id": "qwen-3-8",
+      "name": "Qwen 3.8",
+      "org": "Alibaba",
+      "date": "2026-08-12",
+      "kind": "generaliste",
+      "field": "Langage & code",
+      "open_weights": true,
+      "reference": false,
+      "level": 4,
+      "level_basis": "estime",
+      "horizon_hours": null,
+      "summary": "Famille de modèles d'Alibaba ; la plus grande version ouverte compte 2 400 milliards de paramètres.",
+      "highlight": "Poids publiés, mais la grande version est bridée (pas d'images en entrée) et sous licence commerciale au-delà d'une certaine taille d'entreprise.",
+      "sources": [
+        {
+          "title": "Qwen3.8-2.4T-A95B (Hugging Face)",
+          "url": "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B",
+          "type": "primaire"
+        },
+        {
+          "title": "Qwen — Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/Qwen",
+          "type": "presse"
+        }
+      ],
+      "advance_ids": [],
+      "goal_ids": []
+    },
+    {
+      "id": "gpt-6-astra",
+      "name": "GPT-6 Astra",
+      "org": "OpenAI",
+      "date": "2026-09-03",
+      "kind": "generaliste",
+      "field": "Langage, code & science",
+      "open_weights": false,
+      "reference": false,
+      "level": 5,
+      "level_basis": "mesure",
+      "horizon_hours": 40,
+      "summary": "Premier modèle de la génération GPT-6, le plus puissant jamais diffusé largement par OpenAI.",
+      "highlight": "Environ 40 h de tâche d'expert, une semaine de travail, menée seule une fois sur deux (METR, marge très large). Parité avec les humains sur ARC-AGI-3 et 97,6 % au niveau le plus dur de FrontierMath.",
+      "goal_ids": [
+        "ia-autonomie-mois"
+      ],
+      "sources": [
+        {
+          "title": "GPT-6 Astra: A new generation of intelligence (OpenAI)",
+          "url": "https://openai.com/index/gpt-6-astra/",
+          "type": "primaire"
+        },
+        {
+          "title": "GPT-6 Astra System Card (OpenAI)",
+          "url": "https://deploymentsafety.openai.com/gpt-6-astra",
+          "type": "primaire"
+        },
+        {
+          "title": "METR — point sur les capacités, 4e trimestre 2026",
+          "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+          "type": "primaire"
+        }
+      ],
+      "advance_ids": []
+    },
+    {
+      "id": "weathernext-3",
+      "name": "WeatherNext 3",
+      "org": "Google DeepMind",
+      "date": "2026-09-03",
+      "kind": "specialiste",
+      "field": "Météo",
+      "open_weights": false,
+      "reference": false,
+      "level": 6,
+      "level_basis": "estime",
+      "horizon_hours": null,
+      "summary": "Modèle de prévision météo qui apprend directement à partir d'images satellite en direct, sans simulation physique classique.",
+      "highlight": "Une nouvelle prévision chaque heure, à 5 km près. Pluie prévue jusqu'à 50 % plus précisément à un jour ou plus ; le modèle mondial le plus précis selon l'évaluateur indépendant Brightband.",
+      "sources": [
+        {
+          "title": "Introducing WeatherNext 3 (Google)",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-weathernext-3/",
+          "type": "primaire"
+        }
+      ],
+      "advance_ids": [],
+      "goal_ids": []
+    },
+    {
+      "id": "claude-opus-5-5",
+      "name": "Claude Opus 5.5",
+      "org": "Anthropic",
+      "date": "2026-09-22",
+      "kind": "generaliste",
+      "field": "Langage & code",
+      "open_weights": false,
+      "reference": false,
+      "level": 5,
+      "level_basis": "estime",
+      "horizon_hours": 39,
+      "summary": "Premier modèle de la série 5.5 : à peu près au niveau de Fable 5.1 sur la plupart des tâches, pour moins cher qu'Opus 5.",
+      "highlight": "Environ 39 h de tâche d'expert (METR). 66,4 % à Terminal-Bench 4.0, devant GPT-6 Astra (57,9 %).",
+      "goal_ids": [
+        "ia-autonomie-mois"
+      ],
+      "sources": [
+        {
+          "title": "Introducing Claude Opus 5.5 (Anthropic)",
+          "url": "https://www.anthropic.com/claude-opus-5-5",
+          "type": "primaire"
+        },
+        {
+          "title": "METR — point sur les capacités, 4e trimestre 2026",
+          "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+          "type": "primaire"
+        }
+      ],
+      "advance_ids": []
+    },
+    {
+      "id": "mistral-large-4",
+      "name": "Mistral Large 4",
+      "org": "Mistral AI",
+      "date": "2026-10-06",
+      "kind": "generaliste",
+      "field": "Langage, code & image",
+      "open_weights": true,
+      "reference": false,
+      "level": 4,
+      "level_basis": "estime",
+      "horizon_hours": null,
+      "summary": "Le grand modèle européen de l'année : 1 000 milliards de paramètres, mémoire d'un million de tokens.",
+      "highlight": "Préversion le 6 octobre, poids ouverts publiés dans la foulée en octobre 2026.",
+      "sources": [
+        {
+          "title": "Introducing Mistral Large 4 (Mistral AI)",
+          "url": "https://mistral.ai/news/mistral-large-4/",
+          "type": "primaire"
+        },
+        {
+          "title": "Mistral Large 4 is now open weight (Mistral AI)",
+          "url": "https://mistral.ai/news/mistral-large-4-oss/",
+          "type": "primaire"
+        }
+      ],
+      "advance_ids": [],
+      "goal_ids": []
+    },
+    {
+      "id": "gemini-4-argon",
+      "name": "Gemini 4 Argon",
+      "org": "Google",
+      "date": "2026-10-13",
+      "kind": "generaliste",
+      "field": "Langage, code & image",
+      "open_weights": false,
+      "reference": false,
+      "level": 5,
+      "level_basis": "estime",
+      "horizon_hours": null,
+      "summary": "Premier modèle Gemini 4, d'abord réservé aux défenseurs en cybersécurité (30 septembre), puis ouvert à tous.",
+      "highlight": "Record à DeepSWE (77,9 %) ; peut écrire jusqu'à un million de tokens d'un coup, contre 64 000 auparavant.",
+      "sources": [
+        {
+          "title": "Gemini 4 Argon: our next era of frontier intelligence (Google)",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/",
+          "type": "primaire"
+        },
+        {
+          "title": "Gemini 4 Argon is now available for everyone (Google)",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/",
+          "type": "primaire"
+        }
+      ],
+      "advance_ids": [],
+      "goal_ids": []
+    },
+    {
+      "id": "claude-fable-5-2",
+      "name": "Claude Fable 5.2 / Mythos 5.2",
+      "org": "Anthropic",
+      "date": "2026-11-09",
+      "kind": "generaliste",
+      "field": "Langage, code & science",
+      "open_weights": false,
+      "reference": false,
+      "level": 5,
+      "level_basis": "estime",
+      "horizon_hours": null,
+      "summary": "Nouvelle version de la paire Fable (public) et Mythos (accès restreint).",
+      "highlight": "1 000 agents Fable 5.2 ont formalisé entièrement un théorème en 30 h, là où Opus 5.5 n'en avait fait que 26 % en 18 h. 64,9 % au test robotique RoboDojo, plus du double de GPT-6 Astra.",
+      "sources": [
+        {
+          "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2 (Anthropic)",
+          "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+          "type": "primaire"
+        }
+      ],
+      "advance_ids": [],
+      "goal_ids": []
+    },
+    {
+      "id": "gpt-6-2-astra",
+      "name": "GPT-6.2 Astra",
+      "org": "OpenAI",
+      "date": "2026-11-17",
+      "kind": "generaliste",
+      "field": "Langage, code & science",
+      "open_weights": false,
+      "reference": false,
+      "level": 5,
+      "level_basis": "estime",
+      "horizon_hours": null,
+      "summary": "Mise à jour de GPT-6 pour le travail professionnel exigeant.",
+      "highlight": "Premier modèle publié par OpenAI à atteindre le seuil « élevé » d'auto-amélioration de l'IA dans son cadre de sécurité. Premier au classement 3D jugé par des humains.",
+      "sources": [
+        {
+          "title": "Introducing GPT-6.2 Astra and Sol (OpenAI)",
+          "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+          "type": "primaire"
+        }
+      ],
+      "advance_ids": [],
+      "goal_ids": []
+    }
+  ],
+  "expected": [
+    {
+      "id": "ia-un-mois-de-travail",
+      "name": "Première IA autonome sur un mois de travail",
+      "org": "Tous les labos",
+      "basis": "pari",
+      "eta": "2027-04",
+      "expect": "Un modèle qui mène seul, une fois sur deux, une tâche d'expert d'un mois (≈ 167 h), selon METR.",
+      "reason": "METR mesure un doublement tous les 3,6 mois environ ; partir de 40 h en septembre 2026 donne 167 h au printemps 2027.",
+      "goal_ids": [
+        "ia-autonomie-mois"
+      ],
+      "sources": [
+        {
+          "title": "METR — point sur les capacités, 4e trimestre 2026",
+          "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+          "type": "primaire"
+        }
+      ]
+    },
+    {
+      "id": "grok-5",
+      "name": "Grok 5",
+      "org": "xAI",
+      "basis": "annonce",
+      "eta": "2027-02",
+      "expect": "Le grand modèle suivant de xAI, au niveau des meilleurs.",
+      "reason": "Annoncé « en entraînement » dès janvier 2026 et toujours pas sorti ; xAI a publié Grok 4.6 et 4.7 entre-temps.",
+      "sources": [
+        {
+          "title": "xAI Raises $20B Series E (xAI)",
+          "url": "https://x.ai/news/series-e",
+          "type": "primaire"
+        },
+        {
+          "title": "Grok 4.7 Model Card (xAI)",
+          "url": "https://media.x.ai/v1/website/4p7card-5eccc980.pdf",
+          "type": "primaire"
+        }
+      ],
+      "goal_ids": []
+    },
+    {
+      "id": "deepseek-v5",
+      "name": "DeepSeek V5",
+      "org": "DeepSeek",
+      "basis": "pari",
+      "eta": "2027-06",
+      "expect": "Le prochain grand modèle ouvert chinois, au niveau des modèles fermés de début 2027.",
+      "reason": "V3 en décembre 2024, V4 en avril 2026 ; depuis, les mises à jour s'enchaînent tous les un à deux mois.",
+      "sources": [
+        {
+          "title": "DeepSeek — journal des versions",
+          "url": "https://api-docs.deepseek.com/updates/",
+          "type": "primaire"
+        }
+      ],
+      "goal_ids": []
+    },
+    {
+      "id": "claude-6",
+      "name": "Claude 6",
+      "org": "Anthropic",
+      "basis": "pari",
+      "eta": "2027-06",
+      "expect": "Une nouvelle génération Claude, avec une autonomie de plusieurs semaines de travail.",
+      "reason": "Claude 4 en mai 2025, Claude 5 en juin 2026 : une génération par an environ, avec des versions intermédiaires tous les deux mois.",
+      "sources": [
+        {
+          "title": "Models (Anthropic)",
+          "url": "https://www.anthropic.com/news/models",
+          "type": "primaire"
+        }
+      ],
+      "goal_ids": []
+    },
+    {
+      "id": "ia-auto-amelioration-critique",
+      "name": "Première IA au seuil « critique » d'auto-amélioration",
+      "org": "OpenAI (et concurrents)",
+      "basis": "pari",
+      "eta": "2027-06",
+      "expect": "Un modèle classé au niveau le plus haut d'auto-amélioration de l'IA par le cadre de sécurité de son labo.",
+      "reason": "GPT-6.2 Astra a atteint le seuil « élevé » en novembre 2026, et GPT-6 Astra a été le premier modèle classé « critique » en cybersécurité : ces seuils tombent vite.",
+      "sources": [
+        {
+          "title": "Introducing GPT-6.2 Astra and Sol (OpenAI)",
+          "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+          "type": "primaire"
+        },
+        {
+          "title": "GPT-6 Astra System Card (OpenAI)",
+          "url": "https://deploymentsafety.openai.com/gpt-6-astra",
+          "type": "primaire"
+        }
+      ],
+      "goal_ids": []
+    },
+    {
+      "id": "modele-ouvert-frontiere",
+      "name": "Un modèle ouvert au niveau du meilleur modèle fermé",
+      "org": "DeepSeek, Moonshot, Alibaba, Mistral…",
+      "basis": "pari",
+      "eta": "2027-03",
+      "expect": "Des poids téléchargeables qui égalent le meilleur modèle fermé du moment sur les grands tests.",
+      "reason": "DeepSeek V4, Kimi K3, Qwen 3.8 et Mistral Large 4 sortent à quelques mois de la frontière, et l'écart se resserre à chaque génération.",
+      "sources": [
+        {
+          "title": "DeepSeek V4 Preview Release",
+          "url": "https://api-docs.deepseek.com/news/news260424/",
+          "type": "primaire"
+        }
+      ],
+      "goal_ids": []
+    },
+    {
+      "id": "gemini-5",
+      "name": "Gemini 5",
+      "org": "Google",
+      "basis": "pari",
+      "eta": "2027-08",
+      "expect": "La génération suivante de Gemini, avec un modèle robotique dérivé.",
+      "reason": "Gemini 3 en novembre 2025, Gemini 4 Argon fin septembre 2026 : un peu moins d'un an entre deux générations.",
+      "sources": [
+        {
+          "title": "Gemini 4 Argon (Google)",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/",
+          "type": "primaire"
+        }
+      ],
+      "goal_ids": []
+    },
+    {
+      "id": "gpt-7",
+      "name": "GPT-7",
+      "org": "OpenAI",
+      "basis": "pari",
+      "eta": "2027-09",
+      "expect": "La génération suivante d'OpenAI.",
+      "reason": "GPT-5 en août 2025, GPT-6 Astra en septembre 2026 : environ treize mois entre deux générations.",
+      "sources": [
+        {
+          "title": "GPT-6 Astra (OpenAI)",
+          "url": "https://openai.com/index/gpt-6-astra/",
+          "type": "primaire"
+        }
+      ],
+      "goal_ids": []
+    },
+    {
+      "id": "robot-dexterite-humaine",
+      "name": "Un robot aussi adroit qu'un humain de ses mains",
+      "org": "Google DeepMind, Figure, 1X, Tesla…",
+      "basis": "pari",
+      "eta": "2028-06",
+      "expect": "Un modèle robotique qui réussit les gestes fins du quotidien (visser, plier, ouvrir un sachet) presque à chaque fois.",
+      "reason": "Gemini Robotics 2 dévisse une ampoule 92 % du temps mais ne la revisse que 36 % du temps : les progrès sont rapides mais partent de bas.",
+      "goal_ids": [
+        "humanoide-domestique"
+      ],
+      "sources": [
+        {
+          "title": "Gemini Robotics 2 (Google DeepMind)",
+          "url": "https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/",
+          "type": "primaire"
+        }
+      ]
+    }
+  ]
+}

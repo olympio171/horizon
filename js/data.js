@@ -59,6 +59,28 @@ export const GOAL_STATUSES = {
   speculatif: 'Spéculatif'
 };
 
+// Échelle HORIZON des modèles d'IA : à quel niveau humain le modèle se compare dans son domaine.
+export const MODEL_LEVELS = {
+  1: { label: 'Jeune enfant', desc: 'Gestes ou phrases simples, erreurs fréquentes.' },
+  2: { label: 'Collégien', desc: 'Écrit et répond correctement aux questions courantes, raisonnement fragile.' },
+  3: { label: 'Bon étudiant', desc: 'Réussit des examens difficiles, comme celui du barreau.' },
+  4: { label: 'Expert', desc: 'Niveau doctorat dans sa spécialité, travail professionnel fiable.' },
+  5: { label: 'Élite mondiale', desc: 'Rivalise avec les meilleurs humains et produit des résultats nouveaux.' },
+  6: { label: "Au-delà de l'humain", desc: 'Fait mieux que tout humain dans son domaine.' }
+};
+
+export const MODEL_KINDS = {
+  generaliste: 'Généraliste',
+  specialiste: 'Spécialiste'
+};
+
+// D'où vient une sortie attendue.
+export const EXPECTED_BASIS = {
+  annonce: { label: 'Annoncé', desc: 'Le labo a annoncé le modèle, sans date de sortie tenue.' },
+  rumeur: { label: 'Rumeur', desc: "Rien d'officiel, mais une presse sérieuse en parle." },
+  pari: { label: 'Notre pari', desc: "Rien d'annoncé : pronostic techno-optimiste fondé sur le rythme des sorties." }
+};
+
 export const SOURCE_TYPES = {
   primaire: 'Sources primaires',
   presse: 'Presse',
@@ -82,10 +104,11 @@ async function fetchJson(path) {
 }
 
 export async function loadData() {
-  const [a, g, u] = await Promise.all([
+  const [a, g, u, md] = await Promise.all([
     fetchJson('data/advances.json'),
     fetchJson('data/goals.json'),
-    fetchJson('data/updates.json')
+    fetchJson('data/updates.json'),
+    fetchJson('data/models.json')
   ]);
   const advances = (a.advances || []).slice().sort((x, y) => y.date.localeCompare(x.date) || y.id.localeCompare(x.id));
   const goals = g.goals || [];
@@ -100,5 +123,17 @@ export async function loadData() {
       advByGoal.get(gi.goal_id).push({ advance: adv, note: gi.note });
     }
   }
-  return { advances, goals, runs, advById, goalById, advByGoal };
+  // Modèles d'IA : du plus récent au plus ancien ; sorties attendues : de la plus proche à la plus lointaine.
+  const models = (md.models || []).slice().sort((x, y) => y.date.localeCompare(x.date) || x.name.localeCompare(y.name));
+  const expected = (md.expected || []).slice().sort((x, y) => x.eta.localeCompare(y.eta) || x.name.localeCompare(y.name));
+  const modelById = new Map(models.map(x => [x.id, x]));
+  // Index inverse : objectif -> modèles et sorties attendues liés.
+  const modelsByGoal = new Map();
+  for (const m of [...models, ...expected]) {
+    for (const gid of m.goal_ids || []) {
+      if (!modelsByGoal.has(gid)) modelsByGoal.set(gid, []);
+      modelsByGoal.get(gid).push(m);
+    }
+  }
+  return { advances, goals, runs, advById, goalById, advByGoal, models, expected, modelById, modelsByGoal };
 }
