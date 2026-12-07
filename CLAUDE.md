@@ -35,6 +35,7 @@ git add -A && git commit -m "maj AAAA-MM-JJ : +N avancées, M statuts, K objecti
 - `js/app.js` — chargement des JSON, routeur par hash (`#/`, `#/chronologie`, `#/avancee/<id>`, `#/objectifs`, `#/objectif/<id>`, `#/ia`, `#/journal`, `#/methode`).
 - `js/data.js` — constantes (domaines, statuts, catégories, niveaux d'IA) et index des données (dont `models.json`).
 - `js/util.js` — échappement HTML, mini-Markdown, dates.
+- `js/theme.js` — bouton jour / nuit (`<html data-theme>`, posé avant affichage par un script dans `index.html`). Le thème nuit ne redéfinit que les variables CSS (`:root[data-theme="nuit"]`) : toute nouvelle couleur passe par une variable.
 - `js/components/` — `StatusBadge`, `DomainChip`, `Gauge`, `AdvanceCard`, `GoalCard`, `Filters`, `SparkBars`, `Timeline` ; `ai.js` : `ModelCard`, `LevelMeter`, `HorizonChart`, `ExpectedList`.
 - `js/views/` — une vue par page (`ia.js` : page « L'IA en ordres de grandeur »).
 - `data/models.json` — modèles d'IA (horizon METR, niveau 1 à 6) et sorties attendues (SPEC §5 bis).

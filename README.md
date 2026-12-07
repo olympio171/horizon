@@ -44,6 +44,7 @@ Consigne reçue : ne poser aucune question et, en cas de doute, prendre l'option
 - **Horizon METR** : on n'affiche que les valeurs publiées par METR. Les mesures de fin 2026 (GPT-6 Astra, Opus 5.5 ≈ 40 h) viennent d'une batterie de tests élargie avec une marge d'erreur énorme (de 12 h à plus de 1 000 h) ; c'est écrit sous le graphique. Les modèles sans mesure METR n'ont pas d'horizon.
 - **Sorties attendues** : seul Grok 5 est annoncé par son labo ; les autres sont nos paris, présentés comme tels, au mois près. Une entrée n'est jamais supprimée quand le modèle sort, pour qu'on voie si le pari était bon.
 - **Objectif « IA autonome sur un mois de travail »** : créé le 7 décembre 2026, historique reconstitué depuis les mesures METR datées (1 minute, 1 heure, 8 heures, 40 heures).
+- **Thème nuit** (demande du 7 décembre 2026) : par défaut, le site suit le réglage clair/sombre du téléphone ou de l'ordinateur ; le bouton « Nuit / Jour » impose un choix, mémorisé sur cet appareil seulement (aucun cookie, rien n'est envoyé).
 - **Liens 403** : certains éditeurs (Science, NEJM, PNAS, Wiley, APS) bloquent les robots. `validate.py --check-urls` les signale en avertissement ; leurs DOI ont été vérifiés via l'API de doi.org et Crossref.
 
 ## Ce qui reste à faire

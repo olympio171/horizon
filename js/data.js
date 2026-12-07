@@ -20,7 +20,7 @@ export const DOMAINS = {
 export const GOAL_DOMAINS = {
   ...DOMAINS,
   'sante': { label: 'Santé', short: 'Santé', color: '#16824a' },
-  'civilisation': { label: 'Civilisation', short: 'Civilisation', color: '#15130f' }
+  'civilisation': { label: 'Civilisation', short: 'Civilisation', color: 'var(--ink)' }
 };
 
 export const STATUSES = {

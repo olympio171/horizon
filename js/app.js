@@ -9,6 +9,9 @@ import { renderObjectif } from './views/objectif.js';
 import { renderJournal } from './views/journal.js';
 import { renderMethode } from './views/methode.js';
 import { renderIa } from './views/ia.js';
+import { initTheme } from './theme.js';
+
+initTheme();
 
 const main = document.getElementById('main');
 let DATA = null;

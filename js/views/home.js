@@ -55,11 +55,21 @@ function horizonArt() {
     const xb = SX + (i - 8) * 190;
     return `<line class="ha-ground" x1="${(SX + (xb - SX) * 0.06).toFixed(1)}" y1="${Y + 4}" x2="${xb}" y2="${Y + 70}" />`;
   }).join('');
+  // Étoiles : visibles seulement en thème nuit (positions fixes, tirage pseudo-aléatoire reproductible).
+  let seed = 7;
+  const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  const stars = [];
+  while (stars.length < 46) {
+    const x = rnd() * 1200, y = 6 + rnd() * (Y - 26), r = 0.7 + rnd() * rnd() * 1.9;
+    if (Math.hypot(x - SX, y - Y) < R + 44) continue;
+    stars.push(`<circle class="ha-star${stars.length % 5 === 0 ? ' tw' : ''}" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r.toFixed(2)}" style="animation-delay:${(rnd() * 4).toFixed(2)}s" />`);
+  }
   const flats = [105, 112, 123, 140, 166].map(y => `<line class="ha-ground" x1="0" x2="1200" y1="${y}" y2="${y}" />`).join('');
   const years = [[0, '2026'], [250, '2030'], [520, '2040'], [700, '2050'], [1196, '2100']].map(([x, y]) =>
     `<line class="ha-tick" x1="${x + 1}" x2="${x + 1}" y1="${Y - 9}" y2="${Y}" /><text class="ha-year" x="${x === 1196 ? x - 6 : x + 7}" y="${Y - 8}"${x === 1196 ? ' text-anchor="end"' : ''}>${y}</text>`).join('');
   return `
   <svg class="horizon-art" viewBox="0 0 1200 170" aria-hidden="true" focusable="false">
+    <g class="ha-stars">${stars.join('')}</g>
     <g class="ha-rays">${rays}</g>
     <path class="ha-sun" d="M${SX - R},${Y} a${R},${R} 0 0 1 ${2 * R},0 z" />
     ${flats}${rays3}

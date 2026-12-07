@@ -305,6 +305,8 @@ Les sorties de modèles d'IA ne sont **pas** des avancées (`advances.json` les 
 
 **Ambiance** : sombre, « tableau de bord d'observatoire / centre de contrôle de mission ». Élégant, lisible, pas de gadget. Typo soignée (Google Fonts autorisé, 2 familles maximum). Le design ne doit pas ressembler à un template générique.
 
+**Thème nuit** : bouton jour / nuit dans la barre du haut. Par défaut, le site suit le réglage clair/sombre de l'appareil ; un choix explicite est mémorisé dans le navigateur (`localStorage`). En nuit, seules les variables de couleur changent (encre claire sur fond bleu nuit, étoiles au-dessus de l'horizon de l'accueil).
+
 **Mobile d'abord** : mes potes le consulteront surtout sur téléphone.
 
 ### Pages
