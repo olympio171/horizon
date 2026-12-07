@@ -1,6 +1,6 @@
 // Modèles d'IA : niveau (échelle HORIZON), autonomie (horizon METR), carte de modèle,
 // courbe de l'autonomie et liste des sorties attendues.
-import { esc, fmtDate, hostOf } from '../util.js';
+import { esc, fmtDate, hostOf, todayParis } from '../util.js';
 import { MODEL_LEVELS, MODEL_KINDS, EXPECTED_BASIS } from '../data.js';
 
 const MONTHS_SHORT = ['janv.', 'févr.', 'mars', 'avr.', 'mai', 'juin', 'juil.', 'août', 'sept.', 'oct.', 'nov.', 'déc.'];
@@ -53,19 +53,27 @@ export function ModelCard(m, data, { compact = false } = {}) {
     ...advs.map(a => `<a href="#/avancee/${encodeURIComponent(a.id)}">Avancée : ${esc(a.title)}</a>`),
     ...goals.map(g => `<a href="#/objectif/${encodeURIComponent(g.id)}">Objectif : ${esc(g.name)}</a>`)
   ];
+  // Retrait annoncé ou effectif : la fiche reste, on dit seulement si on peut encore s'en servir.
+  const ret = m.retired;
+  const gone = ret && ret.date <= todayParis();
+  const succ = ret && ret.replaced_by ? data.modelById.get(ret.replaced_by) : null;
+  const retTag = ret ? `<span class="mc-retired">${gone ? 'retiré' : 'retrait le'} ${esc(fmtDate(ret.date))}</span>` : '';
+  const retNote = ret && !compact ? `<p class="mc-retnote">${esc(ret.note)}${succ ? ` <a href="#/ia?m=${encodeURIComponent(succ.id)}">Voir ${esc(succ.name)}</a>.` : ''}</p>` : '';
+  const sources = [...m.sources, ...(ret ? ret.sources || [] : [])];
   const horizon = m.horizon_hours != null ? `
     <p class="mc-horizon"><b>${esc(fmtHorizon(m.horizon_hours))}</b><span>de tâche d'expert menée seule<br>≈ ${esc(horizonAnalogy(m.horizon_hours))} de travail</span></p>` : '';
   return `
   <article class="model-card kind-${esc(m.kind)}${compact ? ' compact' : ''}" id="m-${esc(m.id)}">
     <p class="mc-meta"><time datetime="${esc(m.date)}">${esc(fmtDate(m.date))}</time><span>${esc(m.org)}</span></p>
     <h3 class="mc-name">${esc(m.name)}</h3>
-    <p class="mc-tags"><span class="mc-kind">${esc(MODEL_KINDS[m.kind] || m.kind)} · ${esc(m.field)}</span>${m.open_weights ? '<span class="mc-open">poids ouverts</span>' : ''}</p>
+    <p class="mc-tags"><span class="mc-kind">${esc(MODEL_KINDS[m.kind] || m.kind)} · ${esc(m.field)}</span>${m.open_weights ? '<span class="mc-open">poids ouverts</span>' : ''}${retTag}</p>
     ${LevelMeter(m.level, { basis: m.level_basis })}
     ${horizon}
     ${compact ? '' : `<p class="mc-summary">${esc(m.summary)}</p>`}
     <p class="mc-highlight">${esc(m.highlight)}</p>
+    ${retNote}
     ${!compact && links.length ? `<p class="mc-links">${links.join('')}</p>` : ''}
-    ${compact ? '' : `<details class="mc-src"><summary>Sources (${m.sources.length})</summary><ul>${m.sources.map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.title)}</a> <span class="host">${esc(hostOf(s.url))}</span></li>`).join('')}</ul></details>`}
+    ${compact ? '' : `<details class="mc-src"><summary>Sources (${sources.length})</summary><ul>${sources.map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.title)}</a> <span class="host">${esc(hostOf(s.url))}</span></li>`).join('')}</ul></details>`}
   </article>`;
 }
 

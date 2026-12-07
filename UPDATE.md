@@ -42,6 +42,7 @@ Les règles de fond (grille « majeur », statuts, format des données) sont dan
 - METR publie une nouvelle mesure : mettre à jour `horizon_hours` du modèle concerné, et l'objectif `ia-autonomie-mois` si un jalon est franchi.
 - Une sortie attendue a lieu : remplir `released` (date, `model_id`) et ajouter le modèle. **Ne jamais supprimer** l'entrée attendue.
 - Une date est annoncée par un labo : passer `basis` à `annonce` avec la source. On peut ajouter un nouveau `pari` (au mois près, raison courte) quand un grand modèle devient plausible.
+- Un labo retire ou annonce retirer un modèle (page « deprecations », notes de version) : ajouter `retired` avec la date et la source. Ne jamais supprimer le modèle.
 - Mettre à jour `last_updated`. Dans `updates.json`, utiliser le type `modeles` si seuls les modèles ont changé.
 
 ### 7. Valider

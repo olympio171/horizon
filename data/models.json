@@ -752,7 +752,101 @@
         }
       ],
       "advance_ids": [],
-      "goal_ids": []
+      "goal_ids": [],
+      "retired": {
+        "date": "2026-12-15",
+        "replaced_by": "gemini-4-carbon",
+        "note": "Déclaré obsolète par Google le 1er décembre 2026 : retiré de l'API Gemini et de Google AI Studio le 15 décembre, les requêtes basculent alors automatiquement sur Gemini 4 Carbon.",
+        "sources": [
+          {
+            "title": "Gemini deprecations (Google AI Studio)",
+            "url": "https://aistudio.google.com/docs/deprecations",
+            "type": "primaire"
+          },
+          {
+            "title": "Release notes, 1er décembre 2026 (Google AI Studio)",
+            "url": "https://aistudio.google.com/docs/changelog",
+            "type": "primaire"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gemini-4-carbon",
+      "name": "Gemini 4 Carbon",
+      "org": "Google",
+      "date": "2026-11-10",
+      "kind": "generaliste",
+      "field": "Langage, code & cybersécurité",
+      "open_weights": false,
+      "reference": false,
+      "level": 5,
+      "level_basis": "estime",
+      "horizon_hours": null,
+      "summary": "Le plus puissant des Gemini 4, construit sur Argon, pour les travaux longs et la cybersécurité. Annoncé le 28 octobre pour des défenseurs en cybersécurité, ouvert le 10 novembre aux développeurs et aux abonnés Ultra.",
+      "highlight": "Premier à l'indice Artificial Analysis à son annonce (59 points) ; 88,2 % au test de recherche de failles SEC-bench Pro, et deux fois moins d'affirmations non fondées qu'Argon.",
+      "advance_ids": [],
+      "goal_ids": [],
+      "sources": [
+        {
+          "title": "Gemini 4 Carbon: our next frontier model (Google)",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
+          "type": "primaire"
+        },
+        {
+          "title": "Gemini 4 Carbon is now available (Google)",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
+          "type": "primaire"
+        }
+      ]
+    },
+    {
+      "id": "gemini-4-hydrogen",
+      "name": "Gemini 4 Hydrogen",
+      "org": "Google",
+      "date": "2026-11-12",
+      "kind": "generaliste",
+      "field": "Langage & code, version rapide",
+      "open_weights": false,
+      "reference": false,
+      "level": 4,
+      "level_basis": "estime",
+      "horizon_hours": null,
+      "summary": "Le modèle rapide et bon marché de la génération Gemini 4, pensé pour le travail quotidien et les agents. Proposé à tous, y compris aux utilisateurs gratuits de l'application Gemini et de la recherche Google.",
+      "highlight": "Au niveau d'Argon (51 points contre 50 à l'indice Artificial Analysis) pour un prix plus bas, et 2,5 fois plus rapide que Gemini 3.8 Flash : le meilleur niveau d'octobre devient accessible gratuitement un mois plus tard.",
+      "advance_ids": [],
+      "goal_ids": [],
+      "sources": [
+        {
+          "title": "Introducing Gemini 4 Hydrogen (Google)",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+          "type": "primaire"
+        }
+      ]
+    },
+    {
+      "id": "gemini-4-neon",
+      "name": "Gemini 4 Neon",
+      "org": "Google",
+      "date": "2026-11-18",
+      "kind": "generaliste",
+      "field": "Langage, code & science",
+      "open_weights": false,
+      "reference": false,
+      "level": 5,
+      "level_basis": "estime",
+      "horizon_hours": null,
+      "summary": "Le modèle intermédiaire de Gemini 4, entre Carbon (le plus puissant) et Hydrogen (le plus rapide), pour le code, l'analyse en entreprise et la science. Réservé aux abonnés payants et aux développeurs.",
+      "highlight": "61 points à l'indice Artificial Analysis en réglage maximal (3e au classement général) et 84 % à RiemannBench (mathématiques), pour un coût par tâche 32 % plus bas que Carbon.",
+      "advance_ids": [],
+      "goal_ids": [],
+      "sources": [
+        {
+          "title": "Introducing Gemini 4 Neon (Google)",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+          "type": "primaire"
+        }
+      ]
     },
     {
       "id": "claude-fable-5-2",

@@ -260,6 +260,14 @@
         "ia-autonomie-mois"
       ],
       "note": "Nouveau suivi des modèles d'IA : 29 modèles (19 sortis en 2026 et 10 repères historiques) situés sur l'horizon temporel METR et une échelle de niveau humain, plus 9 sorties attendues pronostiquées. Nouvel objectif « IA autonome sur un mois de travail » (80 %, reconstitué depuis les mesures METR)."
+    },
+    {
+      "date": "2026-12-07",
+      "type": "modeles",
+      "added": [],
+      "status_changes": [],
+      "goals_changed": [],
+      "note": "Ajout de Gemini 4 Carbon (10 novembre), Hydrogen (12 novembre) et Neon (18 novembre), oubliés au premier passage. Gemini 4 Argon marqué en fin de vie : Google le retire de l'API et d'AI Studio le 15 décembre 2026 au profit de Carbon."
     }
   ]
 }

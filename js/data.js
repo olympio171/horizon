@@ -112,7 +112,9 @@ export async function loadData() {
   ]);
   const advances = (a.advances || []).slice().sort((x, y) => y.date.localeCompare(x.date) || y.id.localeCompare(x.id));
   const goals = g.goals || [];
-  const runs = (u.runs || []).slice().sort((x, y) => y.date.localeCompare(x.date));
+  // Plus récent d'abord ; à date égale, la dernière exécution ajoutée passe devant.
+  const runs = (u.runs || []).map((r, i) => ({ r, i }))
+    .sort((x, y) => y.r.date.localeCompare(x.r.date) || y.i - x.i).map(x => x.r);
   const advById = new Map(advances.map(x => [x.id, x]));
   const goalById = new Map(goals.map(x => [x.id, x]));
   // Index inverse : objectif -> avancées liées.

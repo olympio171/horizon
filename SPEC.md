@@ -297,6 +297,7 @@ Les sorties de modèles d'IA ne sont **pas** des avancées (`advances.json` les 
 **Règles :**
 - On ajoute les modèles **de frontière** (généralistes des grands labos et meilleurs modèles à poids ouverts) et les **spécialistes marquants** (science, météo, robotique, biologie…). Pas les variantes mineures.
 - `kind` : `generaliste` ou `specialiste`. `reference: true` pour les repères d'avant 2026 (AlphaGo, GPT-4…).
+- **Retrait** : quand un labo retire (ou annonce retirer) un modèle, on ajoute `"retired": { "date", "note", "replaced_by"?, "sources" }` (source primaire obligatoire, date éventuellement future si elle est annoncée). La fiche reste ; l'interface affiche « retrait le … » puis « retiré le … ».
 - Chaque modèle a au moins une source `primaire` (annonce du labo, fiche technique, article).
 - **Sorties attendues** : `eta` au mois près (`AAAA-MM`), `basis` = `annonce` (date ou existence annoncée par le labo, source obligatoire), `rumeur` (source obligatoire) ou `pari` (notre pronostic techno-optimiste, raison obligatoire). Quand le modèle sort, on remplit `released` et **on garde l'entrée** : on voit si le pari était bon.
 

@@ -421,6 +421,7 @@ def check_models(doc, adv_ids: set[str], goal_ids: set[str], today: str) -> None
         err("models.json", "doit contenir les listes « models » et « expected »")
         return
     seen = set()
+    model_ids = {m.get("id") for m in doc["models"] if isinstance(m, dict)}
     for i, m in enumerate(doc["models"]):
         where = f"modèle {m.get('id', i) if isinstance(m, dict) else i}"
         if not isinstance(m, dict):
@@ -453,6 +454,17 @@ def check_models(doc, adv_ids: set[str], goal_ids: set[str], today: str) -> None
             err(where, "horizon_hours doit être un nombre > 0 ou null")
         if h is not None and not any(isinstance(s, dict) and "metr.org" in str(s.get("url")) for s in m.get("sources", [])):
             err(where, "horizon_hours sans source METR")
+        ret = m.get("retired")
+        if ret is not None:
+            if not isinstance(ret, dict) or not valid_date(ret.get("date")) or not isinstance(ret.get("note"), str) or not ret["note"].strip():
+                err(where, "retired doit être {date, note, sources, replaced_by?}")
+            else:
+                if isinstance(m.get("date"), str) and ret["date"] < m["date"]:
+                    err(where, "retired.date avant la date de sortie")
+                rb = ret.get("replaced_by")
+                if rb is not None and rb not in model_ids:
+                    err(where, f"retired.replaced_by inconnu : {rb}")
+                check_sources(where + " (retrait)", ret.get("sources"))
         if m.get("reference") is False and isinstance(m.get("date"), str) and m["date"] < "2026-01-01":
             warn(where, "sortie d'avant 2026 qui n'est pas marquée comme repère (reference)")
         for a in m.get("advance_ids", []):

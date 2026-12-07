@@ -510,6 +510,8 @@ a.chip:hover { color: var(--sig-ink); }
 .mc-name { font: 900 clamp(1.6rem, 4.6vw, 2.1rem)/.95 var(--display); text-transform: uppercase; }
 .mc-tags { display: flex; flex-wrap: wrap; gap: 4px 10px; margin: 0; font: 500 .64rem var(--mono); text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
 .mc-open { color: var(--ok); border: 1px solid currentColor; padding: 1px 5px; }
+.mc-retired { color: var(--dead); border: 1px dashed currentColor; padding: 1px 5px; }
+.mc-retnote { font-size: .88rem; color: var(--muted); font-style: italic; margin: 0 0 .6em; }
 .mc-horizon { display: flex; align-items: center; gap: 12px; margin: 2px 0 0; padding: 8px 0; border-top: 1px solid var(--hair); border-bottom: 1px solid var(--hair); }
 .mc-horizon b { font: 900 2.4rem/.85 var(--display); color: var(--ink); white-space: nowrap; font-variant-numeric: tabular-nums; }
 .mc-horizon span { font: 500 .64rem/1.45 var(--mono); text-transform: uppercase; letter-spacing: .04em; color: var(--ink-2); }
